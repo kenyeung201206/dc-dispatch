@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T00:40:24.176Z",
+  "updatedAt": "2026-11-29T08:11:50.260Z",
   "topics": [
     {
       "id": "32912",
@@ -29,21 +29,12 @@
       "lastReplyAt": "2026-11-27T10:18:00.000Z"
     },
     {
-      "id": "32906",
-      "tag": "問題",
-      "title": "【問題】原型裝備",
-      "url": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32906",
-      "replies": 10,
-      "views": 1744,
-      "lastReplyAt": "2026-11-22T03:27:00.000Z"
-    },
-    {
       "id": "32920",
       "tag": "問題",
       "title": "【問題】使用E點數溝買技能改造模組 卻E點數一直減少東西卻沒在身上",
       "url": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32920",
-      "replies": 1,
-      "views": 7,
+      "replies": 2,
+      "views": 279,
       "lastReplyAt": "2026-11-28T15:18:00.000Z"
     }
   ]
