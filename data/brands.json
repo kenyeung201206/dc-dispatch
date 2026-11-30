@@ -320,6 +320,14 @@
    ],
    "icon": "/icons/brand/grupo-sombra-s-a.png",
    "auto": true
+  },
+  {
+   "en": "Ceska Vyroba S.R.O.",
+   "aliases": [
+    "Ceska Vyroba S.R.O."
+   ],
+   "icon": "/icons/brand/ceska-vyroba-s-r-o.png",
+   "auto": true
   }
  ],
  "sets": [

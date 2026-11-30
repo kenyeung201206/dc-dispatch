@@ -1,60 +1,60 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "missions": [
   {
    "place": "五角",
-   "reward": "中國光能",
-   "kind": "brand"
+   "reward": "政令",
+   "kind": "set"
   },
   {
    "place": "國防實驗室",
-   "reward": "霰彈槍",
-   "kind": "weapon"
+   "reward": "固線",
+   "kind": "set"
   },
   {
    "place": "區域聯盟體育館",
-   "reward": "Palisade Steelworks",
-   "kind": "brand"
+   "reward": "Ceska Vyroba S.R.O.",
+   "kind": "other"
   },
   {
    "place": "羅斯福島",
-   "reward": "打破平衡",
-   "kind": "set"
+   "reward": "毒蜥",
+   "kind": "brand"
   },
   {
    "place": "太空總署",
-   "reward": "碎心者",
-   "kind": "set"
+   "reward": "面罩",
+   "kind": "slot"
   }
  ],
  "vendor": [
-  "霰彈槍",
-  "Chest Pieces"
+  "步槍",
+  "面罩"
  ],
  "english": [
   {
    "place": "The Pentagon",
-   "reward": "China Light Industries"
+   "reward": "Ongoing Directive"
   },
   {
    "place": "DARPA Research Labs",
-   "reward": "Shotgun"
+   "reward": "Hard Wired"
   },
   {
    "place": "District Union Arena",
-   "reward": "Palisade Steelworks"
+   "reward": "Ceska Vyroba S.R.O."
   },
   {
    "place": "Roosevelt Island",
-   "reward": "Tipping Scales"
+   "reward": "Gila Guard"
   },
   {
    "place": "Space Administration HQ",
-   "reward": "Heartbreaker"
+   "reward": "Mask"
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-11-29T08:11:50.260Z"
+ "fetchedAt": "2026-11-30T11:12:21.169Z"
 }
