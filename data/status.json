@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-11-30T15:38:17.445Z",
-  "durationMs": 39904,
+  "lastRun": "2026-11-30T19:12:00.803Z",
+  "durationMs": 42911,
   "edition": {
-    "date": "2026-11-30",
-    "number": 27,
-    "items": 56,
-    "zhPending": 27
+    "date": "2026-12-01",
+    "number": 28,
+    "items": 47,
+    "zhPending": 28
   },
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "id": "ubisoft-en",
       "ok": true,
-      "items": 8
+      "items": 7
     },
     {
       "id": "ubisoft-zh-tw",
@@ -45,10 +45,10 @@
   "newTopics": 4,
   "recentNewTopics": [
     3,
-    3,
     2,
     2,
     5,
+    4,
     4
   ]
 }
