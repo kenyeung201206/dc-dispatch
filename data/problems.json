@@ -67,8 +67,9 @@
    "failedSteps": "Report problems",
    "signature": "Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: duplicate Chinese title in 2026-11-30.json: \"全境封锁2：Y8S4新装备组“战地将军”装备介绍、使用杂谈、配装思路分享及实战！\" on kr3s40, 16aazc8",
    "log": "refresh\tReport problems\t﻿2026-11-30T07:12:59.8911200Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: duplicate Chinese title in 2026-11-30.json: \"全境封锁2：Y8S4新装备组“战地将军”装备介绍、使用杂谈、配装思路分享及实战！\" on kr3s40, 16aazc8\n##[error]Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: duplicate Chinese title in 2026-11-30.json: \"全境封锁2：Y8S4新装备组“战地将军”装备介绍、使用杂谈、配装思路分享及实战！\" on kr3s40, 16aazc8\n##[error]Process completed with exit code 1.",
-   "status": "open",
-   "attempts": 0
+   "status": "fixed",
+   "attempts": 1,
+   "note": "重複標題已由其後的「重點整理」提交解決（kr3s40 已有獨立中文標題），現行 main 上 check-duplicate-titles 通過；該檢查本身已在機械人流程中把關。"
   }
  ]
 }
