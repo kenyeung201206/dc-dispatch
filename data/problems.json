@@ -1,61 +1,74 @@
 {
-  "_note": "Failed GitHub Actions runs, written by .github/workflows/retry.yml. The self-repair routine (docs/SELF_REPAIR.md) fixes open ones and sets status to fixed or needs-owner with a note.",
-  "problems": [
-    {
-      "id": "202611180939-2",
-      "workflow": "CI",
-      "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/44339723231",
-      "at": "2026-11-18T09:39:27.627Z",
-      "lastSeen": "2026-11-18T15:48:33.589Z",
-      "seen": 2,
-      "failedSteps": "Dependency audit",
-      "signature": "Process completed with exit code 1.",
-      "log": "build\tDependency audit\t﻿2026-11-18T15:48:16.1007394Z ##[group]Run pnpm audit --prod --audit-level high\npnpm audit --prod --audit-level high\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n┌─────────────────────┬───────────────────────────────────────────────────────────────────────┐\n│ high                │ picomatch vulnerable to ReDoS through single-branch repeated extglobs │\n├─────────────────────┼───────────────────────────────────────────────────────────────────────┤\n│ Package             │ picomatch                                                             │\n├─────────────────────┼───────────────────────────────────────────────────────────────────────┤\n│ Vulnerable versions │ <=4.0.7                                                               │\n├─────────────────────┼───────────────────────────────────────────────────────────────────────┤\n│ Patched versions    │ None                                                                  │\n├─────────────────────┼───────────────────────────────────────────────────────────────────────┤\n│ Paths               │ .>astro>unstorage>anymatch>picomatch                                  │\n│                     │                                                                       │\n│                     │ .>astro>@astrojs/markdown-satteri>@astrojs/internal-helpers>picomatch │\n│                     │                                                                       │\n│                     │ .>astro>vitefu>vite>picomatch                                         │\n│                     │                                                                       │\n│                     │ ... Found 12 paths, run `pnpm why picomatch` for more information     │\n├─────────────────────┼───────────────────────────────────────────────────────────────────────┤\n│ More info           │ https://github.com/advisories/GHSA-fc5q-39xc-vjpf                     │\n└─────────────────────┴───────────────────────────────────────────────────────────────────────┘\n2 vulnerabilities found\nSeverity: 1 moderate | 1 high\n##[error]Process completed with exit code 1.",
-      "status": "needs-owner",
-      "attempts": 1,
-      "note": "依賴審計失敗：picomatch（<=4.0.7，GHSA-fc5q-39xc-vjpf，ReDoS）為 high，但目前沒有已修補版本（npm 最新即 4.0.7），經 astro 等多條間接依賴引入。要通過只能忽略此公告或放寬 CI 的 audit 步驟（需改 .github/workflows/），我無權自行處理。請決定：暫時忽略該公告（例如 pnpm auditConfig.ignoreGhsas），或等上游發布修補版本。"
-    },
-    {
-      "id": "202611251813-3",
-      "workflow": "Daily edition",
-      "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/45672534222",
-      "at": "2026-11-25T18:13:46.892Z",
-      "lastSeen": "2026-11-25T18:13:46.892Z",
-      "seen": 1,
-      "failedSteps": "Report problems",
-      "signature": "Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-to-one",
-      "log": "refresh\tReport problems\t﻿2026-11-25T18:13:27.5099802Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-to-one\n##[error]Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-to-one\n##[error]Process completed with exit code 1.",
-      "status": "needs-owner",
-      "attempts": 1,
-      "note": "今日新增的奇特武器「August」（突擊步槍，Spearfall PTS）在 data/translations.zh.json 的 exotics 中沒有中文名，zh.test.ts 因此失敗。我找不到來源確認的官方繁中名稱（巴哈與玩家影片標題都直接用英文 August），依規定不能自行編造。請確認譯名後加入 exotics.August.name；若官方就是保留英文，需決定是否調整測試對保留英文名稱的要求。"
-    },
-    {
-      "id": "202611260411-4",
-      "workflow": "Daily edition",
-      "url": "",
-      "at": "2026-11-26T04:11:07.813Z",
-      "lastSeen": "2026-11-26T04:11:07.813Z",
-      "seen": 1,
-      "failedSteps": "update volume",
-      "signature": "Low update volume: new topics in the last updates 3, 3, 8, 1, 2, 2 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
-      "log": "Low update volume: new topics in the last updates 3, 3, 8, 1, 2, 2 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
-      "status": "fixed",
-      "attempts": 1,
-      "note": "所有來源（Steam、Ubisoft、巴哈）均正常運作，影片搜尋與跳過清單亦無異常；近期新題材偏少只是新聞淡季（無新內容），非程式問題，無需修改。"
-    },
-    {
-      "id": "202611290411-5",
-      "workflow": "Daily edition",
-      "url": "",
-      "at": "2026-11-29T04:11:41.767Z",
-      "lastSeen": "2026-11-29T04:11:41.767Z",
-      "seen": 1,
-      "failedSteps": "update volume",
-      "signature": "Low update volume: new topics in the last updates 3, 5, 4, 1, 1, 2 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
-      "log": "Low update volume: new topics in the last updates 3, 5, 4, 1, 1, 2 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
-      "status": "needs-owner",
-      "attempts": 1,
-      "note": "新增題材偏少：巴哈來源今次回傳 HTTP 403（疑似擋掉雲端 IP），影片來源多是只有閒聊、沒有說明的直播，寫手按規則略過（見 skipped-stories.json），這是正確行為。要補量需放寬來源或改巴哈抓取方式（可能要繞過封鎖），我不能自行處理，請在下次對話決定。"
-    }
-  ]
+ "_note": "Failed GitHub Actions runs, written by .github/workflows/retry.yml. The self-repair routine (docs/SELF_REPAIR.md) fixes open ones and sets status to fixed or needs-owner with a note.",
+ "problems": [
+  {
+   "id": "202611180939-2",
+   "workflow": "CI",
+   "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/44339723231",
+   "at": "2026-11-18T09:39:27.627Z",
+   "lastSeen": "2026-11-18T15:48:33.589Z",
+   "seen": 2,
+   "failedSteps": "Dependency audit",
+   "signature": "Process completed with exit code 1.",
+   "log": "build\tDependency audit\t﻿2026-11-18T15:48:16.1007394Z ##[group]Run pnpm audit --prod --audit-level high\npnpm audit --prod --audit-level high\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n┌─────────────────────┬───────────────────────────────────────────────────────────────────────┐\n│ high                │ picomatch vulnerable to ReDoS through single-branch repeated extglobs │\n├─────────────────────┼───────────────────────────────────────────────────────────────────────┤\n│ Package             │ picomatch                                                             │\n├─────────────────────┼───────────────────────────────────────────────────────────────────────┤\n│ Vulnerable versions │ <=4.0.7                                                               │\n├─────────────────────┼───────────────────────────────────────────────────────────────────────┤\n│ Patched versions    │ None                                                                  │\n├─────────────────────┼───────────────────────────────────────────────────────────────────────┤\n│ Paths               │ .>astro>unstorage>anymatch>picomatch                                  │\n│                     │                                                                       │\n│                     │ .>astro>@astrojs/markdown-satteri>@astrojs/internal-helpers>picomatch │\n│                     │                                                                       │\n│                     │ .>astro>vitefu>vite>picomatch                                         │\n│                     │                                                                       │\n│                     │ ... Found 12 paths, run `pnpm why picomatch` for more information     │\n├─────────────────────┼───────────────────────────────────────────────────────────────────────┤\n│ More info           │ https://github.com/advisories/GHSA-fc5q-39xc-vjpf                     │\n└─────────────────────┴───────────────────────────────────────────────────────────────────────┘\n2 vulnerabilities found\nSeverity: 1 moderate | 1 high\n##[error]Process completed with exit code 1.",
+   "status": "needs-owner",
+   "attempts": 1,
+   "note": "依賴審計失敗：picomatch（<=4.0.7，GHSA-fc5q-39xc-vjpf，ReDoS）為 high，但目前沒有已修補版本（npm 最新即 4.0.7），經 astro 等多條間接依賴引入。要通過只能忽略此公告或放寬 CI 的 audit 步驟（需改 .github/workflows/），我無權自行處理。請決定：暫時忽略該公告（例如 pnpm auditConfig.ignoreGhsas），或等上游發布修補版本。"
+  },
+  {
+   "id": "202611251813-3",
+   "workflow": "Daily edition",
+   "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/45672534222",
+   "at": "2026-11-25T18:13:46.892Z",
+   "lastSeen": "2026-11-25T18:13:46.892Z",
+   "seen": 1,
+   "failedSteps": "Report problems",
+   "signature": "Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-to-one",
+   "log": "refresh\tReport problems\t﻿2026-11-25T18:13:27.5099802Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-to-one\n##[error]Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-to-one\n##[error]Process completed with exit code 1.",
+   "status": "needs-owner",
+   "attempts": 1,
+   "note": "今日新增的奇特武器「August」（突擊步槍，Spearfall PTS）在 data/translations.zh.json 的 exotics 中沒有中文名，zh.test.ts 因此失敗。我找不到來源確認的官方繁中名稱（巴哈與玩家影片標題都直接用英文 August），依規定不能自行編造。請確認譯名後加入 exotics.August.name；若官方就是保留英文，需決定是否調整測試對保留英文名稱的要求。"
+  },
+  {
+   "id": "202611260411-4",
+   "workflow": "Daily edition",
+   "url": "",
+   "at": "2026-11-26T04:11:07.813Z",
+   "lastSeen": "2026-11-26T04:11:07.813Z",
+   "seen": 1,
+   "failedSteps": "update volume",
+   "signature": "Low update volume: new topics in the last updates 3, 3, 8, 1, 2, 2 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
+   "log": "Low update volume: new topics in the last updates 3, 3, 8, 1, 2, 2 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
+   "status": "fixed",
+   "attempts": 1,
+   "note": "所有來源（Steam、Ubisoft、巴哈）均正常運作，影片搜尋與跳過清單亦無異常；近期新題材偏少只是新聞淡季（無新內容），非程式問題，無需修改。"
+  },
+  {
+   "id": "202611290411-5",
+   "workflow": "Daily edition",
+   "url": "",
+   "at": "2026-11-29T04:11:41.767Z",
+   "lastSeen": "2026-11-29T04:11:41.767Z",
+   "seen": 1,
+   "failedSteps": "update volume",
+   "signature": "Low update volume: new topics in the last updates 3, 5, 4, 1, 1, 2 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
+   "log": "Low update volume: new topics in the last updates 3, 5, 4, 1, 1, 2 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
+   "status": "needs-owner",
+   "attempts": 1,
+   "note": "新增題材偏少：巴哈來源今次回傳 HTTP 403（疑似擋掉雲端 IP），影片來源多是只有閒聊、沒有說明的直播，寫手按規則略過（見 skipped-stories.json），這是正確行為。要補量需放寬來源或改巴哈抓取方式（可能要繞過封鎖），我不能自行處理，請在下次對話決定。"
+  },
+  {
+   "id": "202611300713-5",
+   "workflow": "Daily edition",
+   "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/46371827864",
+   "at": "2026-11-30T07:13:22.074Z",
+   "lastSeen": "2026-11-30T07:13:22.074Z",
+   "seen": 1,
+   "failedSteps": "Report problems",
+   "signature": "Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: duplicate Chinese title in 2026-11-30.json: \"全境封锁2：Y8S4新装备组“战地将军”装备介绍、使用杂谈、配装思路分享及实战！\" on kr3s40, 16aazc8",
+   "log": "refresh\tReport problems\t﻿2026-11-30T07:12:59.8911200Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: duplicate Chinese title in 2026-11-30.json: \"全境封锁2：Y8S4新装备组“战地将军”装备介绍、使用杂谈、配装思路分享及实战！\" on kr3s40, 16aazc8\n##[error]Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: duplicate Chinese title in 2026-11-30.json: \"全境封锁2：Y8S4新装备组“战地将军”装备介绍、使用杂谈、配装思路分享及实战！\" on kr3s40, 16aazc8\n##[error]Process completed with exit code 1.",
+   "status": "open",
+   "attempts": 0
+  }
+ ]
 }
