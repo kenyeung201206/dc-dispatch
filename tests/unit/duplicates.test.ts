@@ -11,6 +11,12 @@ describe('every story has its own Chinese title (2026-11-16: four known issues s
     const items = [{ id: 'a', headline_zhHant: 'pending' }, { id: 'b', headline_zhHant: 'pending' }, { id: 'c', headline_zhHant: '已知問題：A' }, { id: 'd', headline_zhHant: '已知問題：B' }];
     expect(duplicateTitles(items, {})).toEqual([]);
   });
+  it('a written Chinese title overrides an identical untranslated source title (re-uploaded video)', () => {
+    const raw = '全境封锁2：Y8S4新装备组装备介绍';
+    const items = [{ id: 'a', headline_zhHant: raw }, { id: 'b', headline_zhHant: raw }];
+    expect(duplicateTitles(items, {})).toHaveLength(1);
+    expect(duplicateTitles(items, { a: { headline: 'Y8S4 新裝備組介紹' } })).toEqual([]);
+  });
 });
 
 describe('safe-mode report names the duplicate check', async () => {
