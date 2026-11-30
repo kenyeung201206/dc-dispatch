@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-11-30T03:31:12.808Z",
-  "durationMs": 44554,
+  "lastRun": "2026-11-30T07:12:29.709Z",
+  "durationMs": 40542,
   "edition": {
     "date": "2026-11-30",
     "number": 27,
-    "items": 54,
-    "zhPending": 31
+    "items": 56,
+    "zhPending": 32
   },
   "sources": [
     {
@@ -42,13 +42,19 @@
     "youtubeQuotaUnits": 677,
     "costUsd": 0
   },
-  "newTopics": 3,
+  "newTopics": 2,
   "recentNewTopics": [
-    3,
     4,
     4,
     4,
     3,
-    3
-  ]
+    3,
+    2
+  ],
+  "degraded": {
+    "at": "2026-11-30T07:12:33.869Z",
+    "failed": [
+      "duplicate Chinese title in 2026-11-30.json: \"全境封锁2：Y8S4新装备组“战地将军”装备介绍、使用杂谈、配装思路分享及实战！\" on kr3s40, 16aazc8"
+    ]
+  }
 }
