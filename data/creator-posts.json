@@ -18,7 +18,8 @@
     "UgkxXD9szFD-_3Gb_rApxdbKjzZ3sd2b8U7I",
     "Ugkx3e2zGvVnduzWdNZJHFYV6PxFURKnik1T",
     "UgkxoZqDhYx6dqAw-mHXpcd7jIRuqSRfDEa9",
-    "Ugkxb6HbXEtfJrqoi_iBYc8fqx-S71ymhI-l"
+    "Ugkxb6HbXEtfJrqoi_iBYc8fqx-S71ymhI-l",
+    "UgkxW5yL2ZWcIuj8g9PjLNDsXumtJgJ_Nl2E"
   ],
   "creator": {
     "name": "灰帽特工 Gray Hat Agent",
@@ -234,6 +235,25 @@
     }
   ],
   "posts": [
+    {
+      "id": "post-mtjgj_nl2e",
+      "title_zhHant": "新一輪的兌換碼來了",
+      "title_en": "新一輪的兌換碼來了",
+      "text_zhHant": "兌換時間：11月26日 - 1月7日 兌換碼： 兌換網址:",
+      "text_en": "兌換時間：11月26日 - 1月7日 兌換碼： 兌換網址:",
+      "category": "community",
+      "publishedAt": "2026-11-30",
+      "codes": [
+        {
+          "code": "V8N-C3L-6WY-F5D"
+        }
+      ],
+      "link": "https://redeem.ubisoft.com/thedivision2/en-GB",
+      "postUrl": "https://www.youtube.com/post/UgkxW5yL2ZWcIuj8g9PjLNDsXumtJgJ_Nl2E",
+      "seen": "2026-11-30",
+      "until": "2027-01-14",
+      "auto": true
+    },
     {
       "id": "post-ruqsrfdea9",
       "title_zhHant": "「老兵獎勵」將於明日回歸",
