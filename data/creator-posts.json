@@ -19,7 +19,8 @@
     "Ugkx3e2zGvVnduzWdNZJHFYV6PxFURKnik1T",
     "UgkxoZqDhYx6dqAw-mHXpcd7jIRuqSRfDEa9",
     "Ugkxb6HbXEtfJrqoi_iBYc8fqx-S71ymhI-l",
-    "UgkxW5yL2ZWcIuj8g9PjLNDsXumtJgJ_Nl2E"
+    "UgkxW5yL2ZWcIuj8g9PjLNDsXumtJgJ_Nl2E",
+    "UgkxsX-9KGorjVruxluHjEj6SCUROpJ_NV2P"
   ],
   "creator": {
     "name": "灰帽特工 Gray Hat Agent",
@@ -50,6 +51,22 @@
           "postUrl": "https://www.youtube.com/post/Ugkxb6HbXEtfJrqoi_iBYc8fqx-S71ymhI-l",
           "seen": "2026-11-26",
           "publishedAt": "2026-11-26"
+        },
+        {
+          "n": 2,
+          "steps_zhHant": [
+            "佔領位於西波託馬克公園區域的任意控制點",
+            "完成兩個資源護送白區活動",
+            "完成兩個流亡者陣營的宣傳廣播白區活動"
+          ],
+          "steps_en": [
+            "佔領位於西波託馬克公園區域的任意控制點",
+            "完成兩個資源護送白區活動",
+            "完成兩個流亡者陣營的宣傳廣播白區活動"
+          ],
+          "postUrl": "https://www.youtube.com/post/UgkxsX-9KGorjVruxluHjEj6SCUROpJ_NV2P",
+          "seen": "2026-12-01",
+          "publishedAt": "2026-12-01"
         }
       ]
     },

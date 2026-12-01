@@ -2,27 +2,27 @@
  "date": "2026-12-01",
  "missions": [
   {
-   "place": "Wall Street",
-   "reward": "Urban Lookout",
+   "place": "華爾街",
+   "reward": "城鎮",
    "kind": "brand"
   },
   {
-   "place": "羅斯福島",
+   "place": "羅斯福",
    "reward": "電力",
    "kind": "brand"
   },
   {
-   "place": "DCD Headquarters",
+   "place": "疾管局",
    "reward": "本影",
    "kind": "set"
   },
   {
-   "place": "Air & Space Museum",
+   "place": "太空博物館",
    "reward": "政令",
    "kind": "set"
   },
   {
-   "place": "區域聯盟體育館",
+   "place": "體育館",
    "reward": "戰地將軍",
    "kind": "set"
   }
