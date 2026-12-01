@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-12-01T17:13:13.703Z",
-  "durationMs": 49765,
+  "lastRun": "2026-12-01T21:12:08.885Z",
+  "durationMs": 53073,
   "edition": {
     "date": "2026-12-02",
     "number": 29,
-    "items": 46,
-    "zhPending": 27
+    "items": 48,
+    "zhPending": 28
   },
   "sources": [
     {
@@ -21,7 +21,7 @@
     {
       "id": "ubisoft-zh-tw",
       "ok": true,
-      "items": 7
+      "items": 6
     },
     {
       "id": "bahamut",
@@ -42,13 +42,13 @@
     "youtubeQuotaUnits": 677,
     "costUsd": 0
   },
-  "newTopics": 3,
+  "newTopics": 2,
   "recentNewTopics": [
-    4,
     3,
     4,
     3,
     6,
-    3
+    3,
+    2
   ]
 }
