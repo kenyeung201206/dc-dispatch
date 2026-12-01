@@ -56,7 +56,8 @@
    "en": "Česká Výroba",
    "aliases": [
     "捷克",
-    "Česká Výroba"
+    "Česká Výroba",
+    "Ceska Vyroba S.R.O."
    ],
    "icon": "/icons/brand/ceska.png"
   },
@@ -124,8 +125,10 @@
   {
    "en": "Grupo Sombra",
    "aliases": [
+    "影子",
     "影子軍團",
-    "Grupo Sombra"
+    "Grupo Sombra",
+    "Grupo Sombra S.A."
    ],
    "icon": "/icons/brand/grupo-sombra.png"
   },
@@ -141,7 +144,8 @@
    "en": "Hana-U",
    "aliases": [
     "哈瑙",
-    "Hana-U"
+    "Hana-U",
+    "Hana-U Corporation"
    ],
    "icon": "/icons/brand/hana-u.png"
   },
@@ -303,31 +307,6 @@
     "Urban Lookout"
    ],
    "icon": "/icons/brand/urban-lookout.png"
-  },
-  {
-   "en": "Hana-U Corporation",
-   "aliases": [
-    "Hana-U Corporation"
-   ],
-   "icon": "/icons/brand/hana-u-corporation.png",
-   "auto": true
-  },
-  {
-   "en": "Grupo Sombra S.A.",
-   "aliases": [
-    "影子",
-    "Grupo Sombra S.A."
-   ],
-   "icon": "/icons/brand/grupo-sombra-s-a.png",
-   "auto": true
-  },
-  {
-   "en": "Ceska Vyroba S.R.O.",
-   "aliases": [
-    "Ceska Vyroba S.R.O."
-   ],
-   "icon": "/icons/brand/ceska-vyroba-s-r-o.png",
-   "auto": true
   }
  ],
  "sets": [
@@ -548,6 +527,7 @@
   {
    "en": "Core Strength",
    "aliases": [
+    "核心力量",
     "Core Strength"
    ],
    "icon": "/icons/set/core-strength.png",

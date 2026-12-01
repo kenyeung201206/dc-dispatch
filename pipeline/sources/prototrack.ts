@@ -12,7 +12,15 @@ export const PROTOTRACK_TXT = 'https://prototrack.gg/target-loot/target-loot-cur
 export const PROTOTRACK_PAGE = 'https://prototrack.gg/target-loot/target-loot.php';
 
 /** "Negotiators Dilemma" = "Negotiator's Dilemma", "Kneepad" = "Kneepads", "SMGs" = "SMG". */
-export const nameKey = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '').replace(/s$/, '');
+export const nameKey = (s: string) =>
+  s
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '') // Česká Výroba = Ceska Vyroba
+    .toLowerCase()
+    // Company endings: "Ceska Vyroba S.R.O.", "Golan Gear Ltd", "Zwiadowka Sp. z o.o", "Hana-U Corporation" (2026-12-01).
+    .replace(/[\s,]+(?:s\.?\s?r\.?\s?o|s\.?\s?p\.?\s?a|s\.?\s?a|sp\.?\s*z\.?\s*o\.?\s*o|ltd|inc|llc|gmbh|ab|corp|corporation)\.?\s*$/, '')
+    .replace(/[^a-z0-9]/g, '')
+    .replace(/s$/, '');
 const key = nameKey;
 /** Mission names as 巴哈's daily post writes them (data/places.json; the robot learns new ones). */
 const PLACE: Record<string, string> = Object.fromEntries(

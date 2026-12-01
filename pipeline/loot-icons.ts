@@ -9,7 +9,8 @@ import sharp from 'sharp';
 import { USER_AGENT } from './config.ts';
 import { assertAllowedUrl, politeGet } from './http.ts';
 import { log } from './log.ts';
-import { knownReward, PROTOTRACK_PAGE } from './sources/prototrack.ts';
+import { knownReward, nameKey, PROTOTRACK_PAGE } from './sources/prototrack.ts';
+import termNames from '../data/term-names.json' with { type: 'json' };
 
 const BRANDS_FILE = 'data/brands.json';
 type Entry = { en: string; aliases: string[]; icon: string | null; auto?: boolean };
@@ -70,7 +71,9 @@ export async function addMissingIcons(names: string[]): Promise<string[]> {
       const icon = `/icons/${hit.folder}/${slug(name)}.png`;
       await mkdir(`public/icons/${hit.folder}`, { recursive: true });
       await writeFile(`public${icon}`, await toIcon(await getImage(hit.url)));
-      brands[hit.list].push({ en: name, aliases: [name], icon, auto: true });
+      // Already confirmed in the term list (巴哈, the owner…)? Use that Chinese name straight away.
+      const zh = termNames.terms.find((t) => nameKey(t.en) === nameKey(name))?.zh;
+      brands[hit.list].push({ en: name, aliases: zh ? [zh, name] : [name], icon, auto: true });
       added.push(name);
       log('info', 'loot icon added (needs a Chinese name)', { name, icon });
     } catch (err) {
