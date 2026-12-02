@@ -1,60 +1,60 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "missions": [
   {
    "place": "華爾街",
-   "reward": "城鎮",
-   "kind": "brand"
+   "reward": "奧提茲",
+   "kind": "set"
   },
   {
-   "place": "羅斯福",
-   "reward": "電力",
+   "place": "羅斯福島",
+   "reward": "Palisade Steelworks",
    "kind": "brand"
   },
   {
    "place": "疾管局",
-   "reward": "本影",
-   "kind": "set"
+   "reward": "阿爾拉蒂",
+   "kind": "brand"
   },
   {
    "place": "太空博物館",
-   "reward": "政令",
+   "reward": "大師",
    "kind": "set"
   },
   {
-   "place": "體育館",
-   "reward": "戰地將軍",
-   "kind": "set"
+   "place": "區域聯盟體育館",
+   "reward": "霰彈槍",
+   "kind": "weapon"
   }
  ],
  "vendor": [
-  "突擊步槍",
-  "護膝"
+  "輕機槍",
+  "手套"
  ],
  "english": [
   {
    "place": "Wall Street",
-   "reward": "Urban Lookout"
+   "reward": "Ortiz Exuro"
   },
   {
    "place": "Roosevelt Island",
-   "reward": "Electrique"
+   "reward": "Palisade Steelworks"
   },
   {
    "place": "DCD Headquarters",
-   "reward": "Umbra Initiative"
+   "reward": "Airaldi Holdings"
   },
   {
    "place": "Air & Space Museum",
-   "reward": "Ongoing Directive"
+   "reward": "Virtuoso"
   },
   {
    "place": "District Union Arena",
-   "reward": "Field General"
+   "reward": "Shotgun"
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-01T09:11:27.426Z"
+ "fetchedAt": "2026-12-02T08:11:51.595Z"
 }
