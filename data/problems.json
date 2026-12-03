@@ -109,8 +109,9 @@
    "failedSteps": "Report problems",
    "signature": "Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: duplicate Chinese title in 2026-12-03.json: \"全境封鎖2 新傳奇 觀點博物館\" on xnntqn, lcgu1r",
    "log": "refresh\tReport problems\t﻿2026-12-03T11:12:45.9637296Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: duplicate Chinese title in 2026-12-03.json: \"全境封鎖2 新傳奇 觀點博物館\" on xnntqn, lcgu1r\n##[error]Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: duplicate Chinese title in 2026-12-03.json: \"全境封鎖2 新傳奇 觀點博物館\" on xnntqn, lcgu1r\n##[error]Process completed with exit code 1.",
-   "status": "open",
-   "attempts": 0
+   "status": "fixed",
+   "attempts": 1,
+   "note": "同一頻道同標題的重複影片（lcgu1r 與 xnntqn），已將 lcgu1r 列入 skipped-stories 當重複略過；寫手指引 docs/BRIEF_WRITER.md 已加上此規則，check-duplicate-titles 已通過。"
   }
  ]
 }

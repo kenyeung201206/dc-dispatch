@@ -43,6 +43,9 @@ Chinese 「重點整理」 for stories that don't have one yet, then pushes. A p
      claims about results, numbers or opinions it doesn't state. Videos are the site's most-read section and the
      robot already picked the best few (owner, 2026-11-15), so keep them unless there is truly nothing to say.
    - Can't read the source (blocked, empty) → skip that story this run.
+   - A video with **exactly the same title** as another story of the same channel (re-upload or the stream plus its
+     upload) → add it to `data/skipped-stories.json` as a duplicate, keeping the better-informed one; otherwise
+     `check-duplicate-titles.ts` fails (2026-12-03 小豬玩遊戲 "觀點博物館").
    - Read it, but there is **nothing to summarise**: the title names no topic either (e.g. just 「直播」/"LIVE chill
      stream", a gamer ID, emojis), or the title is not Chinese or English → add it to `data/skipped-stories.json`:
      `"<id>": { "reason": "short Traditional Chinese reason", "at": "<ISO time>" }`. The site and the robot drop
