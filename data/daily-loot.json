@@ -1,60 +1,60 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "missions": [
   {
    "place": "華爾街",
-   "reward": "奧提茲",
+   "reward": "政令",
    "kind": "set"
   },
   {
    "place": "羅斯福島",
-   "reward": "戍衛",
+   "reward": "冷漠",
    "kind": "brand"
   },
   {
    "place": "疾管局",
-   "reward": "阿爾拉蒂",
-   "kind": "brand"
-  },
-  {
-   "place": "太空博物館",
-   "reward": "大師",
+   "reward": "打破平衡",
    "kind": "set"
   },
   {
-   "place": "區域聯盟體育館",
+   "place": "太空博物館",
    "reward": "霰彈槍",
    "kind": "weapon"
+  },
+  {
+   "place": "區域聯盟體育館",
+   "reward": "影子",
+   "kind": "brand"
   }
  ],
  "vendor": [
-  "輕機槍",
-  "手套"
+  "步槍",
+  "Chest Pieces"
  ],
  "english": [
   {
    "place": "Wall Street",
-   "reward": "Ortiz Exuro"
+   "reward": "Ongoing Directive"
   },
   {
    "place": "Roosevelt Island",
-   "reward": "Palisade Steelworks"
+   "reward": "Lengmo"
   },
   {
    "place": "DCD Headquarters",
-   "reward": "Airaldi Holdings"
+   "reward": "Tipping Scales"
   },
   {
    "place": "Air & Space Museum",
-   "reward": "Virtuoso"
+   "reward": "Shotgun"
   },
   {
    "place": "District Union Arena",
-   "reward": "Shotgun"
+   "reward": "Grupo Sombra S.A."
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-02T08:11:51.595Z"
+ "fetchedAt": "2026-12-03T10:11:12.074Z"
 }
