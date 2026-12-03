@@ -20162,6 +20162,61 @@
         "影片沒有附上說明文字，內容細節以影片本身為準"
       ],
       "written": "2026-12-03"
+    },
+    "wbzhyv": {
+      "points": [
+        "玩家影片（非官方）：展示 Apex Protocol（頂點協議）配 Pestilence 的配裝，說明文字稱啟動 Smart Cover 且配裝疊滿時，每跳（tick）傷害超過 300 萬",
+        "影片介紹完整配裝，並談到作者還想做的 Prototype 升級",
+        "影片也比較 Apex Protocol 與 Concentrated Company 兩種搭配用在 Pestilence 上的差別",
+        "說明列出的裝備：Pestilence、Stack Broker、四件 Apex Protocol、Backbone、The Sacrifice；專長為 Technician"
+      ],
+      "tables": [
+        {
+          "title": "影片章節",
+          "columns": [
+            "時間",
+            "內容"
+          ],
+          "rows": [
+            [
+              "00:00",
+              "Teaser"
+            ],
+            [
+              "00:31",
+              "Build Overview"
+            ],
+            [
+              "02:20",
+              "Pestilence Apex Protocol Build"
+            ],
+            [
+              "05:57",
+              "Apex Protocol 詳細說明"
+            ],
+            [
+              "08:55",
+              "與 Concentrated Company 的簡短比較"
+            ]
+          ]
+        }
+      ],
+      "written": "2026-12-04"
+    },
+    "uk4uge": {
+      "points": [
+        "影片介紹（依標題）：玩家影片，日期標為 2026/12/3，內容是 Y8S4 傳奇難度「觀點博物館」的通關，片長標示 12 分 20 秒",
+        "標題指出隊伍配置為兩名火系、一名餘燼、一名輔助四分衛",
+        "作者在說明中表示這樣的配置打起來挺舒服"
+      ],
+      "written": "2026-12-04"
+    },
+    "1hst9kr": {
+      "points": [
+        "影片介紹（依標題）：玩家影片，內容是在全境封鎖 2 新傳奇難度的華盛頓大飯店，測試坦克型配裝",
+        "標題表示作者覺得這次坦裝測試很有趣；影片沒有附說明文字，細節以影片本身為準"
+      ],
+      "written": "2026-12-04"
     }
   }
 }
