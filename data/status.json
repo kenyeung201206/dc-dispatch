@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-12-03T11:12:13.267Z",
-  "durationMs": 43024,
+  "lastRun": "2026-12-03T15:12:46.962Z",
+  "durationMs": 40642,
   "edition": {
     "date": "2026-12-03",
     "number": 30,
-    "items": 59,
-    "zhPending": 34
+    "items": 58,
+    "zhPending": 31
   },
   "sources": [
     {
@@ -42,19 +42,13 @@
     "youtubeQuotaUnits": 677,
     "costUsd": 0
   },
-  "newTopics": 3,
+  "newTopics": 4,
   "recentNewTopics": [
-    5,
     3,
     2,
     3,
     4,
-    3
-  ],
-  "degraded": {
-    "at": "2026-12-03T11:12:18.048Z",
-    "failed": [
-      "duplicate Chinese title in 2026-12-03.json: \"全境封鎖2 新傳奇 觀點博物館\" on xnntqn, lcgu1r"
-    ]
-  }
+    3,
+    4
+  ]
 }
