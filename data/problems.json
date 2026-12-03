@@ -98,6 +98,19 @@
    "status": "fixed",
    "attempts": 1,
    "note": "月曆頁改為由新到舊排列月份（12 月在 11 月前），測試用 .last() 點到 11-30 而非最新一期。已改為直接點指向首頁的最新期連結，與日期、月份數量無關。"
+  },
+  {
+   "id": "202612031113-8",
+   "workflow": "Daily edition",
+   "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/47093422681",
+   "at": "2026-12-03T11:13:01.541Z",
+   "lastSeen": "2026-12-03T11:13:01.541Z",
+   "seen": 1,
+   "failedSteps": "Report problems",
+   "signature": "Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: duplicate Chinese title in 2026-12-03.json: \"全境封鎖2 新傳奇 觀點博物館\" on xnntqn, lcgu1r",
+   "log": "refresh\tReport problems\t﻿2026-12-03T11:12:45.9637296Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: duplicate Chinese title in 2026-12-03.json: \"全境封鎖2 新傳奇 觀點博物館\" on xnntqn, lcgu1r\n##[error]Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: duplicate Chinese title in 2026-12-03.json: \"全境封鎖2 新傳奇 觀點博物館\" on xnntqn, lcgu1r\n##[error]Process completed with exit code 1.",
+   "status": "open",
+   "attempts": 0
   }
  ]
 }
