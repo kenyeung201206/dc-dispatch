@@ -847,7 +847,6 @@
     "UC_EClz3RVYncLGMxdHo8_EQ": {
       "name": "FragSavage",
       "videos": [
-        "1gycTuHtVM4",
         "6Y6FG5617IE",
         "VXwHZ7y0LWU",
         "v6q6zbV0u_M",
@@ -856,7 +855,8 @@
         "r09ZwjC9e_E",
         "rXdAaYkD39w",
         "kvtMojGJVHc",
-        "8DiLVLPBwRM"
+        "8DiLVLPBwRM",
+        "vn_R9v9Ntas"
       ],
       "firstSeen": "2026-11-14T05:20:56.435Z"
     },
@@ -3820,16 +3820,16 @@
     "UCO6st1aohdGkPYJw2lS-tjA": {
       "name": "小豬玩遊戲",
       "videos": [
-        "yxpHPiRWZUM",
-        "wIOnGVTynf8",
-        "tS4OkvWg_34",
-        "BIE8zlTJ3TY",
-        "JGjdYyi2kWk",
-        "zl_BQuQaWSI",
         "1D1mR_I_YQs",
         "WDLgK64WbEM",
         "8g44NLJav_c",
-        "8WGFF90Ydp8"
+        "8WGFF90Ydp8",
+        "_UXmUy0zN9E",
+        "6zuwXcVxxB0",
+        "r4bqDwlOuJE",
+        "18mkutZjmv8",
+        "dzpwJkiQ6iI",
+        "ehtzt1tawjw"
       ],
       "firstSeen": "2026-11-15T18:37:29.803Z",
       "zh": true
@@ -4647,7 +4647,6 @@
     "UC7Lw5FK7kxnZTa4MIKhFBrg": {
       "name": "Vortex SHD",
       "videos": [
-        "lZERxc_cVhc",
         "kweHKYeDZaI",
         "W_a1oQspO9o",
         "gapdMgimG7s",
@@ -4656,7 +4655,8 @@
         "hfinIYSYOvo",
         "QagxqH859vo",
         "EZW8nuxVqFE",
-        "jmVr0-fIlPs"
+        "jmVr0-fIlPs",
+        "4wFkn1QghNo"
       ],
       "firstSeen": "2026-11-16T17:06:28.026Z"
     },
@@ -13637,6 +13637,13 @@
         "L5lNReLCEMw"
       ],
       "firstSeen": "2026-12-03T15:12:06.320Z"
+    },
+    "UCJUEf0weyCwjcXszqmYjmyw": {
+      "name": "FCExplained",
+      "videos": [
+        "Ypp7bT3r1c0"
+      ],
+      "firstSeen": "2026-12-03T19:12:01.035Z"
     }
   },
   "favourites": [
