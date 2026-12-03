@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-12-03T07:41:15.864Z",
-  "durationMs": 58093,
+  "lastRun": "2026-12-03T11:12:13.267Z",
+  "durationMs": 43024,
   "edition": {
     "date": "2026-12-03",
     "number": 30,
-    "items": 55,
-    "zhPending": 33
+    "items": 59,
+    "zhPending": 34
   },
   "sources": [
     {
@@ -26,7 +26,7 @@
     {
       "id": "bahamut",
       "ok": true,
-      "items": 14
+      "items": 15
     },
     {
       "id": "bahamut-hot",
@@ -42,13 +42,19 @@
     "youtubeQuotaUnits": 677,
     "costUsd": 0
   },
-  "newTopics": 4,
+  "newTopics": 3,
   "recentNewTopics": [
-    8,
     5,
     3,
     2,
     3,
-    4
-  ]
+    4,
+    3
+  ],
+  "degraded": {
+    "at": "2026-12-03T11:12:18.048Z",
+    "failed": [
+      "duplicate Chinese title in 2026-12-03.json: \"全境封鎖2 新傳奇 觀點博物館\" on xnntqn, lcgu1r"
+    ]
+  }
 }

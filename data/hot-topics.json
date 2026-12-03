@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:40:17.771Z",
+  "updatedAt": "2026-12-03T11:11:30.243Z",
   "topics": [
     {
       "id": "32912",
@@ -9,15 +9,6 @@
       "replies": 42,
       "views": 1670,
       "lastReplyAt": "2026-12-02T15:02:00.000Z"
-    },
-    {
-      "id": "32936",
-      "tag": "問題",
-      "title": "【問題】步槍設計圖 射速 問題",
-      "url": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32936",
-      "replies": 14,
-      "views": 472,
-      "lastReplyAt": "2026-12-02T16:40:17.771Z"
     },
     {
       "id": "32917",
@@ -45,6 +36,15 @@
       "replies": 7,
       "views": 609,
       "lastReplyAt": "2026-12-01T15:01:00.000Z"
+    },
+    {
+      "id": "32920",
+      "tag": "問題",
+      "title": "【問題】使用E點數溝買技能改造模組 卻E點數一直減少東西卻沒在身上",
+      "url": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32920",
+      "replies": 3,
+      "views": 654,
+      "lastReplyAt": "2026-11-28T15:18:00.000Z"
     }
   ]
 }
