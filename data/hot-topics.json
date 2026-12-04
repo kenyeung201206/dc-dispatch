@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:11:18.317Z",
+  "updatedAt": "2026-12-04T13:11:57.199Z",
   "topics": [
     {
       "id": "32912",
@@ -16,17 +16,8 @@
       "title": "【閒聊】Y8S4 戰矛沒有殞落 殞落的是單人玩家",
       "url": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32950",
       "replies": 37,
-      "views": 904,
-      "lastReplyAt": "2026-12-04T03:11:18.317Z"
-    },
-    {
-      "id": "32917",
-      "tag": "問題",
-      "title": "【問題】奇特武器重新分配問題",
-      "url": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32917",
-      "replies": 11,
-      "views": 706,
-      "lastReplyAt": "2026-11-27T10:18:00.000Z"
+      "views": 1156,
+      "lastReplyAt": "2026-12-04T03:11:57.199Z"
     },
     {
       "id": "32927",
@@ -34,7 +25,7 @@
       "title": "【討論】關於全境2威脅度機制",
       "url": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32927",
       "replies": 9,
-      "views": 823,
+      "views": 879,
       "lastReplyAt": "2026-12-01T14:56:00.000Z"
     },
     {
@@ -45,6 +36,15 @@
       "replies": 7,
       "views": 609,
       "lastReplyAt": "2026-12-01T15:01:00.000Z"
+    },
+    {
+      "id": "32935",
+      "tag": "問題",
+      "title": "【問題】Y8S4新賽季升級模式的政令修改器選擇？",
+      "url": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32935",
+      "replies": 5,
+      "views": 454,
+      "lastReplyAt": "2026-12-02T16:02:00.000Z"
     }
   ]
 }
