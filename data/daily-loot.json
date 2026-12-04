@@ -1,60 +1,60 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "missions": [
   {
    "place": "華爾街",
-   "reward": "政令",
-   "kind": "set"
+   "reward": "阿爾拉蒂",
+   "kind": "brand"
   },
   {
    "place": "羅斯福島",
-   "reward": "冷漠",
+   "reward": "彼得羅夫",
    "kind": "brand"
   },
   {
    "place": "疾管局",
-   "reward": "打破平衡",
+   "reward": "餘燼引擎",
    "kind": "set"
   },
   {
    "place": "太空博物館",
-   "reward": "霰彈槍",
-   "kind": "weapon"
+   "reward": "閃耀猴子",
+   "kind": "brand"
   },
   {
    "place": "區域聯盟體育館",
-   "reward": "影子",
-   "kind": "brand"
+   "reward": "突襲者",
+   "kind": "set"
   }
  ],
  "vendor": [
-  "步槍",
-  "Chest Pieces"
+  "突擊步槍",
+  "背包"
  ],
  "english": [
   {
    "place": "Wall Street",
-   "reward": "Ongoing Directive"
+   "reward": "Airaldi Holdings"
   },
   {
    "place": "Roosevelt Island",
-   "reward": "Lengmo"
+   "reward": "Petrov Defense Group"
   },
   {
    "place": "DCD Headquarters",
-   "reward": "Tipping Scales"
+   "reward": "Ember Engine"
   },
   {
    "place": "Air & Space Museum",
-   "reward": "Shotgun"
+   "reward": "Shiny Monkey Gear"
   },
   {
    "place": "District Union Arena",
-   "reward": "Grupo Sombra S.A."
+   "reward": "Strikers Battlegear"
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-03T10:11:12.074Z"
+ "fetchedAt": "2026-12-04T09:11:18.317Z"
 }
