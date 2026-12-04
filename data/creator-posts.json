@@ -20,7 +20,8 @@
     "UgkxoZqDhYx6dqAw-mHXpcd7jIRuqSRfDEa9",
     "Ugkxb6HbXEtfJrqoi_iBYc8fqx-S71ymhI-l",
     "UgkxW5yL2ZWcIuj8g9PjLNDsXumtJgJ_Nl2E",
-    "UgkxsX-9KGorjVruxluHjEj6SCUROpJ_NV2P"
+    "UgkxsX-9KGorjVruxluHjEj6SCUROpJ_NV2P",
+    "Ugkx4715VXBJi1YHe37RrHqeC0W2qBiVjn_r"
   ],
   "creator": {
     "name": "灰帽特工 Gray Hat Agent",
@@ -252,6 +253,19 @@
     }
   ],
   "posts": [
+    {
+      "id": "post-w2qbivjn_r",
+      "title_zhHant": "特工們，自從「第 8 年第 4 季：矛落」（Y8S4 Spearfall）推出以",
+      "title_en": "特工們，自從「第 8 年第 4 季：矛落」（Y8S4 Spearfall）推出以",
+      "text_zhHant": "今天，我們將說明首波因應調整措施。這些更新旨在改善玩家討論度最高、且較為棘手的部分，同時保留遊戲應有的挑戰性與長期目標。 摘要 下調賽季敵方修正條件（Modifiers）的強度 提升「升級」（Escalation）獎勵 調整玩家評級（Player Rating）的獲取數值 修正「傳奇」（Legendary）難度下，掠奪者（Marauders）、迷你坦克（Mini Tanks）及「白牙」（White Tusk）技能裝置（Skill Proxies）的難度係數問題 將「傳奇」難度下「白牙」部隊投擲手榴彈的準備時間延長一倍 增加「傳奇」難度控制點（Control Points）的「原型點數」（Prototype Credits）獎勵 PTS（公開測試伺服器）回饋 首先，感謝所有參與 PTS 並撥冗提供回饋的玩家。 回顧 PTS 期間以及「第 8 年第 4 季：矛落」上線後收到的意見，玩家確實指出了我們今天將要探討的許多問題。此外，「矛落」導入了數個相互關聯的大型系統；即便經過 PTS 測試，也難以全面預見這些系統在實際大規模運作下的綜合表現。因此，部分環節所需的調整幅度超出了我們的預期。本文",
+      "text_en": "今天，我們將說明首波因應調整措施。這些更新旨在改善玩家討論度最高、且較為棘手的部分，同時保留遊戲應有的挑戰性與長期目標。 摘要 下調賽季敵方修正條件（Modifiers）的強度 提升「升級」（Escalation）獎勵 調整玩家評級（Player Rating）的獲取數值 修正「傳奇」（Legendary）難度下，掠奪者（Marauders）、迷你坦克（Mini Tanks）及「白牙」（White Tusk）技能裝置（Skill Proxies）的難度係數問題 將「傳奇」難度下「白牙」部隊投擲手榴彈的準備時間延長一倍 增加「傳奇」難度控制點（Control Points）的「原型點數」（Prototype Credits）獎勵 PTS（公開測試伺服器）回饋 首先，感謝所有參與 PTS 並撥冗提供回饋的玩家。 回顧 PTS 期間以及「第 8 年第 4 季：矛落」上線後收到的意見，玩家確實指出了我們今天將要探討的許多問題。此外，「矛落」導入了數個相互關聯的大型系統；即便經過 PTS 測試，也難以全面預見這些系統在實際大規模運作下的綜合表現。因此，部分環節所需的調整幅度超出了我們的預期。本文",
+      "category": "builds",
+      "publishedAt": "2026-12-04",
+      "postUrl": "https://www.youtube.com/post/Ugkx4715VXBJi1YHe37RrHqeC0W2qBiVjn_r",
+      "seen": "2026-12-04",
+      "until": "2026-12-25",
+      "auto": true
+    },
     {
       "id": "post-mtjgj_nl2e",
       "title_zhHant": "新一輪的兌換碼來了",
