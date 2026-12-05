@@ -20996,6 +20996,173 @@
         "影片本身沒有附說明文字，詳細內容請看影片"
       ],
       "written": "2026-12-05"
+    },
+    "de6odg": {
+      "points": [
+        "社群影片（Caesar 23 Gaming）：介紹以 Harmony 套裝搭配 Core Strength 的配裝，宣稱可同時兼顧護甲與傷害",
+        "配裝核心：Harmony、Capacitor、Quickstep，搭配 NinjaBike Messenger 背包與 Core Strength 四件（Training Mask、Marathon Holster、Weighted Vest）",
+        "說明指出六件裝備中有四件為 Expertise 0，不需要 SHD Watch、Expertise 與改裝，每個賽季都能當基礎配裝，單人或組隊皆可",
+        "Core Exercise 搭配 Inner Core，讓每個核心提供三種屬性；NinjaBike 背包一件就能同時完成三個套裝加成",
+        "缺點：護甲擊殺回復是這套配裝唯一的回復手段",
+        "武器與兩個技能（Assault Turret 炮塔、Striker Drone 無人機）彼此互相加成"
+      ],
+      "tables": [
+        {
+          "title": "說明列出的配裝數值",
+          "columns": [
+            "項目",
+            "數值"
+          ],
+          "rows": [
+            [
+              "Weapon Damage（武器傷害，總量）",
+              "380K"
+            ],
+            [
+              "Weapon Damage（%）",
+              "139%"
+            ],
+            [
+              "Rifle Damage（步槍傷害）",
+              "66%"
+            ],
+            [
+              "Crit Chance（暴擊機率）",
+              "56%"
+            ],
+            [
+              "Crit Damage（暴擊傷害）",
+              "116%"
+            ],
+            [
+              "Armor（護甲）",
+              "2.2M"
+            ],
+            [
+              "Armor on Kill（擊殺護甲）",
+              "216K"
+            ]
+          ]
+        },
+        {
+          "title": "Core Exercise／Inner Core 帶來的額外加成（Weighted Vest）",
+          "columns": [
+            "項目",
+            "數值"
+          ],
+          "rows": [
+            [
+              "額外 Weapon Damage",
+              "36%"
+            ],
+            [
+              "額外 Armor",
+              "816K"
+            ],
+            [
+              "Skill Efficiency",
+              "84%"
+            ]
+          ]
+        },
+        {
+          "title": "配裝清單",
+          "columns": [
+            "部位",
+            "裝備"
+          ],
+          "rows": [
+            [
+              "套裝",
+              "Harmony"
+            ],
+            [
+              "副武器",
+              "Capacitor"
+            ],
+            [
+              "手槍",
+              "Quickstep"
+            ],
+            [
+              "背包",
+              "NinjaBike Messenger Backpack"
+            ],
+            [
+              "Core Strength 四件",
+              "Training Mask、Marathon Holster、Weighted Vest"
+            ],
+            [
+              "Eagle's Grasp",
+              "Zwiadowka"
+            ],
+            [
+              "Fox's Prayer",
+              "Overlord、Prototype"
+            ],
+            [
+              "技能",
+              "Assault Turret、Striker Drone"
+            ],
+            [
+              "專長",
+              "Gunner"
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "影片章節涵蓋進攻與防禦數值、副武器與手槍、Gunner 與 Technician 的比較、NinjaBike 背包與 Core Strength 套裝的說明，適合想用現成基礎配裝的玩家參考。"
+      ],
+      "written": "2026-12-05"
+    },
+    "6vjip8": {
+      "points": [
+        "社群影片（EllisDee789）：介紹 Pestilence 搭配 Tipping Scales 與 Memento 背包的坦克配裝，標題寫 300% Retaliation",
+        "說明指這套配裝強調持續的瘟疫傷害、高生存力與積極的 LMG 打法，適合高階 Escalation、傳奇任務與 Retaliation",
+        "主武器 Pestilence 的「Plague of the Outcasts」以持續傷害為主，長時間戰鬥威力會逐漸提高",
+        "專長為 Gunner；技能為 Banshee Pulse（使敵人失去方向、壓制衝鋒）與 Reviver Hive（緊急自我復活）"
+      ],
+      "tables": [
+        {
+          "title": "配裝清單",
+          "columns": [
+            "部位",
+            "裝備與效果"
+          ],
+          "rows": [
+            [
+              "主武器",
+              "Pestilence"
+            ],
+            [
+              "副武器",
+              "Lexington（具名突擊步槍），遠距離高傷害"
+            ],
+            [
+              "手槍",
+              "Quickstep，移動速度 +20%"
+            ],
+            [
+              "胸甲",
+              "Equalizer，搭配 Perfect Obliterate，持續開火最高 +24% 武器傷害"
+            ],
+            [
+              "背包",
+              "Memento：武器傷害 +30%、護甲回復 3%、技能效率 15%、擊殺護甲 60%，三種核心（技能階級、武器傷害、護甲）"
+            ],
+            [
+              "套裝",
+              "4 件 Tipping Scales：LMG 傷害 +30%、彈匣容量 +30%、Full Throttle 最高 +200% 暴擊傷害與 +25% 武器操控（含換彈速度）"
+            ],
+            [
+              "專長",
+              "Gunner：Banshee Pulse、擊殺回復護甲、彈藥回復"
+            ]
+          ]
+        }
+      ],
+      "written": "2026-12-05"
     }
   }
 }
