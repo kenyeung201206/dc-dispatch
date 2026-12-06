@@ -21576,6 +21576,67 @@
         }
       ],
       "written": "2026-12-06"
+    },
+    "nxgrie": {
+      "points": [
+        "社群影片（短片）：創作者 Vortex SHD 展示 Tipping Scales 四件套配裝，搭配腐蝕外殼（Corrosive Shell）與 Redline Overdrive 啟動時的火力",
+        "說明欄列出的配裝：GR9 輕機槍搭配 Frenzy、Overdog 手套與四件 Tipping Scales",
+        "說明欄提醒：錄製時有活動加成，活動結束後傷害與表現可能不同",
+        "完整配裝請看創作者另一支「5 款必試配裝」影片"
+      ],
+      "written": "2026-12-06"
+    },
+    "bryvaj": {
+      "points": [
+        "社群影片：創作者以 Pestilence Tipping Scales 配裝，在羅斯福島（Roosevelt Island）T4 戰鬥升級中對戰流氓特工",
+        "核心思路：堆疊爆擊傷害，利用 Pestilence 的 Plague of the Outcasts 持續傷害（DOT）擴散壓制敵群，並以誘餌與控制仇恨維持生存",
+        "武器：Pestilence 奇特輕機槍、Lexington 專屬突擊步槍（Optimist）、Quickstep 專屬手槍（Sports Mode）",
+        "裝備：四件 Tipping Scales（含背包）、Exodus 手套、取自 Unit Alloys 的 Equalizer 胸甲；技能為 Decoy 與 Revive Hive",
+        "說明欄另含折扣碼等推廣內容"
+      ],
+      "tables": [
+        {
+          "title": "說明欄提到的數值",
+          "columns": [
+            "項目",
+            "效果"
+          ],
+          "rows": [
+            [
+              "Quickstep（Sports Mode）",
+              "移動速度 +20%"
+            ],
+            [
+              "Tipping Scales 四件套",
+              "彈匣容量 +30%、輕機槍傷害 +30%"
+            ],
+            [
+              "Full Throttle",
+              "最多武器操控 +25%、爆擊傷害 +200%"
+            ],
+            [
+              "Tipping Scales 背包",
+              "Full Throttle 爆擊傷害最高提升至 350%"
+            ],
+            [
+              "Exodus 手套",
+              "護甲破裂時放煙霧彈，使敵人 2 秒看不到你；脫離戰鬥後護甲與生命完全回復"
+            ],
+            [
+              "Equalizer 胸甲",
+              "射速 +5%；Perfect Obliterate 最多武器傷害 +24%"
+            ]
+          ]
+        }
+      ],
+      "written": "2026-12-06"
+    },
+    "18oyeio": {
+      "points": [
+        "影片介紹（依標題）：全境封鎖 2 的任務影片，標題列出三個地點／內容：攻擊醫療營、華盛頓紀念碑、世紀末日控制點",
+        "這支影片沒有說明欄文字可參考，內容僅依標題概述，實際玩法與結果請以影片為準"
+      ],
+      "written": "2026-12-06"
     }
   }
 }
