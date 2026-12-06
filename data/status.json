@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-12-06T00:12:04.012Z",
-  "durationMs": 49695,
+  "lastRun": "2026-12-06T03:19:38.661Z",
+  "durationMs": 46369,
   "edition": {
     "date": "2026-12-06",
     "number": 33,
-    "items": 51,
-    "zhPending": 30
+    "items": 54,
+    "zhPending": 32
   },
   "sources": [
     {
@@ -25,13 +25,17 @@
     },
     {
       "id": "bahamut",
-      "ok": true,
-      "items": 14
+      "ok": false,
+      "items": 0,
+      "note": "Error: HTTP 403",
+      "failingSince": "2026-12-06T03:18:52.292Z"
     },
     {
       "id": "bahamut-hot",
-      "ok": true,
-      "items": 5
+      "ok": false,
+      "items": 0,
+      "note": "Error: 巴哈 board page not fetched this run",
+      "failingSince": "2026-12-06T03:18:52.292Z"
     }
   ],
   "videos": {
@@ -45,9 +49,9 @@
   "newTopics": 3,
   "recentNewTopics": [
     3,
-    3,
     2,
     5,
+    3,
     3,
     3
   ]
