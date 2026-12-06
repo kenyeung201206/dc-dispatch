@@ -1,60 +1,60 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "missions": [
   {
    "place": "華爾街",
-   "reward": "護膝",
-   "kind": "slot"
-  },
-  {
-   "place": "羅斯福島",
-   "reward": "大師",
-   "kind": "set"
-  },
-  {
-   "place": "疾管局",
-   "reward": "彼得羅夫",
+   "reward": "中國光能",
    "kind": "brand"
   },
   {
+   "place": "羅斯福島",
+   "reward": "技能配件",
+   "kind": "other"
+  },
+  {
+   "place": "疾管局",
+   "reward": "裝備模組",
+   "kind": "other"
+  },
+  {
    "place": "太空博物館",
-   "reward": "槍套",
+   "reward": "手套",
    "kind": "slot"
   },
   {
    "place": "區域聯盟體育館",
-   "reward": "茲維多",
+   "reward": "戍衛",
    "kind": "brand"
   }
  ],
  "vendor": [
-  "突擊步槍",
-  "槍套"
+  "步槍",
+  "手套"
  ],
  "english": [
   {
    "place": "Wall Street",
-   "reward": "Kneepad"
+   "reward": "China Light Industries"
   },
   {
    "place": "Roosevelt Island",
-   "reward": "Virtuoso"
+   "reward": "Skill Mods"
   },
   {
    "place": "DCD Headquarters",
-   "reward": "Petrov Defense Group"
+   "reward": "Gear Mods"
   },
   {
    "place": "Air & Space Museum",
-   "reward": "Holster"
+   "reward": "Gloves"
   },
   {
    "place": "District Union Arena",
-   "reward": "Zwiadowka Sp. z o.o"
+   "reward": "Palisade Steelworks"
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-05T09:07:32.632Z"
+ "fetchedAt": "2026-12-06T08:53:39.427Z"
 }
