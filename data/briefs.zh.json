@@ -21884,6 +21884,91 @@
         "說明欄沒有可用內容，細節需看影片本身"
       ],
       "written": "2026-12-06"
+    },
+    "1w4wxky": {
+      "points": [
+        "影片介紹（依標題）：這是玩家上傳的 YouTube 影片，不是官方消息",
+        "影片以猜謎方式介紹一把極度稀有的具名輕機槍",
+        "說明欄稱這把槍不僅稀有也相當實用，不少玩家可能聽過卻沒見過",
+        "具體是哪一把槍，說明欄沒有透露，需看影片本身"
+      ],
+      "written": "2026-12-07"
+    },
+    "16t2zt0": {
+      "points": [
+        "影片介紹（依標題）：這是玩家上傳的 YouTube 短片，不是官方消息",
+        "標題指在暗區（Dark Zone）遇到特工叛變，只好成群圍著打",
+        "說明欄沒有可用內容，細節需看影片本身"
+      ],
+      "written": "2026-12-07"
+    },
+    "1fr3jzl": {
+      "points": [
+        "影片介紹：玩家 EllisDee789 的 YouTube 狙擊配裝影片，主打一擊必殺的 DPS 配裝，不是官方消息",
+        "主武器為奇特 Mk20 SSR「Prima Donna」，天賦「You Can Look... But You Can't Touch」",
+        "搭配 Aces & Eights（王牌）、Iron Will 奇特胸甲，以及 Perfect Rifleman 與 Perfect Concussion 等天賦",
+        "說明欄也列出 Reviver Hive 與 Tactician Drone 兩項技能；影片標題另提到 Grand Washington Hotel LEGENDARY 難度"
+      ],
+      "tables": [
+        {
+          "title": "Prima Donna（奇特 Mk20 SSR）",
+          "columns": [
+            "項目",
+            "數值"
+          ],
+          "rows": [
+            [
+              "未戰鬥時獲得層數",
+              "10 層"
+            ],
+            [
+              "每層增傷（Amplified Damage）",
+              "+12.5%"
+            ],
+            [
+              "承受傷害時",
+              "消耗 1 層，完全修復所受傷害"
+            ],
+            [
+              "層數回復",
+              "每 3 秒 1 層"
+            ]
+          ]
+        },
+        {
+          "title": "其他配裝重點",
+          "columns": [
+            "項目",
+            "效果"
+          ],
+          "rows": [
+            [
+              "The Artist's Tool（Perfect Rifleman + ACOG 4.0x）",
+              "爆頭 +11% 武器傷害，持續 5 秒，最多 +66%；倍鏡 +50% 最佳射程"
+            ],
+            [
+              "Quickstep（Sport Mode）",
+              "移動速度 +20%"
+            ],
+            [
+              "Aces & Eights",
+              "精確步槍 +30%、步槍 +30%、爆頭傷害 +30%、武器操控 +30%；湊成牌型後下幾發 +75% 增傷"
+            ],
+            [
+              "Aces & Eights 牌型",
+              "Four of a Kind 4 發、Full House 3 發、Aces & Eights 2 發"
+            ],
+            [
+              "Melon Baller（Perfect Concussion）",
+              "爆頭 5 秒內 +20% 總武器傷害；爆頭擊殺 10 秒內 +15%"
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Iron Will 的效果是每 2 秒讓下一發身體射擊算作爆頭傷害（PvE），因此不一定要真的打中頭部。"
+      ],
+      "written": "2026-12-07"
     }
   }
 }
