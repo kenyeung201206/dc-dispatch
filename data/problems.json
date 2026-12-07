@@ -112,6 +112,19 @@
    "status": "fixed",
    "attempts": 1,
    "note": "同一頻道同標題的重複影片（lcgu1r 與 xnntqn），已將 lcgu1r 列入 skipped-stories 當重複略過；寫手指引 docs/BRIEF_WRITER.md 已加上此規則，check-duplicate-titles 已通過。"
+  },
+  {
+   "id": "202612070112-9",
+   "workflow": "Daily edition",
+   "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/47727281848",
+   "at": "2026-12-07T01:12:21.786Z",
+   "lastSeen": "2026-12-07T01:12:21.786Z",
+   "seen": 1,
+   "failedSteps": "Report problems",
+   "signature": "NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: unknown check (see the run log)",
+   "log": "refresh\tReport problems\t﻿2026-12-07T01:12:08.0293886Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: unknown check (see the run log)\n##[error]NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: unknown check (see the run log)\n##[error]Process completed with exit code 1.",
+   "status": "open",
+   "attempts": 0
   }
  ]
 }
