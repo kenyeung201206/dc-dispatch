@@ -21,7 +21,8 @@
     "Ugkxb6HbXEtfJrqoi_iBYc8fqx-S71ymhI-l",
     "UgkxW5yL2ZWcIuj8g9PjLNDsXumtJgJ_Nl2E",
     "UgkxsX-9KGorjVruxluHjEj6SCUROpJ_NV2P",
-    "Ugkx4715VXBJi1YHe37RrHqeC0W2qBiVjn_r"
+    "Ugkx4715VXBJi1YHe37RrHqeC0W2qBiVjn_r",
+    "UgkxL5XqTm-0mZE4YJP64BZwZLHDOxR_LhoM"
   ],
   "creator": {
     "name": "灰帽特工 Gray Hat Agent",
@@ -253,6 +254,19 @@
     }
   ],
   "posts": [
+    {
+      "id": "post-hdoxr_lhom",
+      "title_zhHant": "維護警報",
+      "title_en": "維護警報",
+      "text_zhHant": "📅 12月7日，星期一 🕐 下午4:30分 ⏳ 預計停機維護時長為 6 小時 🔸本次維護內容包括： - 針對藍圖的常規修復 - 玩家評分 (Player Rating) 取得機制調整 - 削弱敵方詞綴 (Hostile Modifiers) - 重新平衡「升級」(Escalation) 模式的難度縮放機制 - 增強「升級」模式的獎勵 - 調整「傳奇」(Legendary) 難度開放世界 (OW) 獎勵 - 修復並平衡「傳奇」難度下的 NPC 完整的更新清單將於明天維護期間公佈。",
+      "text_en": "📅 12月7日，星期一 🕐 下午4:30分 ⏳ 預計停機維護時長為 6 小時 🔸本次維護內容包括： - 針對藍圖的常規修復 - 玩家評分 (Player Rating) 取得機制調整 - 削弱敵方詞綴 (Hostile Modifiers) - 重新平衡「升級」(Escalation) 模式的難度縮放機制 - 增強「升級」模式的獎勵 - 調整「傳奇」(Legendary) 難度開放世界 (OW) 獎勵 - 修復並平衡「傳奇」難度下的 NPC 完整的更新清單將於明天維護期間公佈。",
+      "category": "updates",
+      "publishedAt": "2026-12-06",
+      "postUrl": "https://www.youtube.com/post/UgkxL5XqTm-0mZE4YJP64BZwZLHDOxR_LhoM",
+      "seen": "2026-12-07",
+      "until": "2026-12-27",
+      "auto": true
+    },
     {
       "id": "post-w2qbivjn_r",
       "title_zhHant": "特工們，自從「第 8 年第 4 季：矛落」（Y8S4 Spearfall）推出以",
