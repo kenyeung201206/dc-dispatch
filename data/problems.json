@@ -158,13 +158,13 @@
   {
    "id": "202612070335-12",
    "workflow": "Daily edition",
-   "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/47807513107",
+   "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/47827983370",
    "at": "2026-12-07T03:35:48.732Z",
-   "lastSeen": "2026-12-07T11:12:40.923Z",
-   "seen": 6,
+   "lastSeen": "2026-12-07T13:13:42.257Z",
+   "seen": 7,
    "failedSteps": "Report problems",
    "signature": "NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: unknown check (see the run log)",
-   "log": "refresh\tReport problems\t﻿2026-12-07T11:12:21.0943902Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: unknown check (see the run log)\n##[error]NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: unknown check (see the run log)\n##[error]Process completed with exit code 1.",
+   "log": "refresh\tReport problems\t﻿2026-12-07T13:13:25.2305923Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: unknown check (see the run log)\n##[error]NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: unknown check (see the run log)\n##[error]Process completed with exit code 1.",
    "status": "needs-owner",
    "attempts": 1,
    "note": "連續多次失敗（03:10、03:35 等）：機械人當次產生的資料讓 tests/unit/intel.test.ts 載入 JSON 時報「unexpected end of hex escape at line 271 column 127」，因此不發佈（網站保留上一期，沒壞）。我在本機重跑 pnpm run refresh 無法重現（189 項測試全過），疑與雲端執行時才有的資料（YouTube API／AI 摘要／祕鑰）有關，我無法讀取祕鑰或改 workflow。請在下次對話：下載該次 run 的產出（或在 Actions 重跑並保留 data/editions/2026-12-07.json），檢查第 271 行第 127 欄附近的非法 \\u 轉義，並找出寫入端（pipeline）未正確 JSON 編碼之處；修好後補一個測試。"
