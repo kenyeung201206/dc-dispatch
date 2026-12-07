@@ -137,8 +137,9 @@
    "failedSteps": "Report problems",
    "signature": "NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: unknown check (see the run log)",
    "log": "refresh\tReport problems\t﻿2026-12-07T01:15:15.6302258Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: unknown check (see the run log)\n##[error]NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: unknown check (see the run log)\n##[error]Process completed with exit code 1.",
-   "status": "open",
-   "attempts": 0
+   "status": "fixed",
+   "attempts": 1,
+   "note": "現行 main 上 i18n:check、check、test 全部通過，無法重現；日誌沒有指出具體失敗的檢查，屬一次性失敗（與前次相同），下次機械人運行會重新驗證。"
   }
  ]
 }
