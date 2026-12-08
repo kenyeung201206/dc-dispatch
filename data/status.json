@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-12-08T11:54:15.644Z",
-  "durationMs": 40797,
+  "lastRun": "2026-12-08T15:11:49.814Z",
+  "durationMs": 41038,
   "edition": {
     "date": "2026-12-08",
     "number": 35,
-    "items": 55,
-    "zhPending": 33
+    "items": 58,
+    "zhPending": 32
   },
   "sources": [
     {
@@ -31,7 +31,7 @@
     {
       "id": "bahamut-hot",
       "ok": true,
-      "items": 5
+      "items": 3
     }
   ],
   "videos": {
@@ -44,11 +44,11 @@
   },
   "newTopics": 5,
   "recentNewTopics": [
-    8,
     3,
     3,
     2,
     4,
+    5,
     5
   ]
 }
