@@ -22,7 +22,8 @@
     "UgkxW5yL2ZWcIuj8g9PjLNDsXumtJgJ_Nl2E",
     "UgkxsX-9KGorjVruxluHjEj6SCUROpJ_NV2P",
     "Ugkx4715VXBJi1YHe37RrHqeC0W2qBiVjn_r",
-    "UgkxL5XqTm-0mZE4YJP64BZwZLHDOxR_LhoM"
+    "UgkxL5XqTm-0mZE4YJP64BZwZLHDOxR_LhoM",
+    "Ugkx0SRjbD1TDgQnnERjK5Qtb5QPqUu_Sm4q"
   ],
   "creator": {
     "name": "灰帽特工 Gray Hat Agent",
@@ -69,6 +70,22 @@
           "postUrl": "https://www.youtube.com/post/UgkxsX-9KGorjVruxluHjEj6SCUROpJ_NV2P",
           "seen": "2026-12-01",
           "publishedAt": "2026-12-01"
+        },
+        {
+          "n": 3,
+          "steps_zhHant": [
+            "擊殺20名鬣狗陣營敵人",
+            "完成疾管局總部副本",
+            "擊殺五名具名真實之子"
+          ],
+          "steps_en": [
+            "擊殺20名鬣狗陣營敵人",
+            "完成疾管局總部副本",
+            "擊殺五名具名真實之子"
+          ],
+          "postUrl": "https://www.youtube.com/post/Ugkx0SRjbD1TDgQnnERjK5Qtb5QPqUu_Sm4q",
+          "seen": "2026-12-08",
+          "publishedAt": "2026-12-08"
         }
       ]
     },
