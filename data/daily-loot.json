@@ -1,60 +1,60 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "missions": [
   {
-   "place": "華爾街",
-   "reward": "火繩槍",
+   "place": "Stranded Tanker",
+   "reward": "5.11 戰術",
    "kind": "brand"
   },
   {
-   "place": "羅斯福島",
-   "reward": "彼得羅夫",
+   "place": "ViewPoint Museum",
+   "reward": "臨界點",
+   "kind": "set"
+  },
+  {
+   "place": "Jefferson Trade Center",
+   "reward": "騎士",
+   "kind": "set"
+  },
+  {
+   "place": "銀行",
+   "reward": "烏茲娜 ‧ 蓋蒂卡",
    "kind": "brand"
   },
   {
    "place": "疾管局",
-   "reward": "天命",
-   "kind": "brand"
-  },
-  {
-   "place": "太空博物館",
-   "reward": "突擊步槍",
-   "kind": "weapon"
-  },
-  {
-   "place": "區域聯盟體育館",
-   "reward": "固線",
-   "kind": "set"
+   "reward": "槍套",
+   "kind": "slot"
   }
  ],
  "vendor": [
-  "精準步槍",
-  "槍套"
+  "步槍",
+  "Chest Pieces"
  ],
  "english": [
   {
-   "place": "Wall Street",
-   "reward": "Brazos de Arcabuz"
+   "place": "Stranded Tanker",
+   "reward": "5.11 Tactical"
   },
   {
-   "place": "Roosevelt Island",
-   "reward": "Petrov Defense Group"
+   "place": "ViewPoint Museum",
+   "reward": "Breaking Point"
+  },
+  {
+   "place": "Jefferson Trade Center",
+   "reward": "Cavalier"
+  },
+  {
+   "place": "Bank Headquarters",
+   "reward": "Uzina Getica"
   },
   {
    "place": "DCD Headquarters",
-   "reward": "Providence Defense"
-  },
-  {
-   "place": "Air & Space Museum",
-   "reward": "Assault Rifle"
-  },
-  {
-   "place": "District Union Arena",
-   "reward": "Hard Wired"
+   "reward": "Holster"
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-07T15:35:05.030Z"
+ "fetchedAt": "2026-12-08T08:11:18.337Z"
 }
