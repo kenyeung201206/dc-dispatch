@@ -1,60 +1,60 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "missions": [
   {
    "place": "油輪",
-   "reward": "5.11 戰術",
-   "kind": "brand"
+   "reward": "奧提茲",
+   "kind": "set"
   },
   {
    "place": "觀點博物館",
-   "reward": "臨界點",
-   "kind": "set"
+   "reward": "中國光能",
+   "kind": "brand"
   },
   {
    "place": "貿易中心",
-   "reward": "騎士",
-   "kind": "set"
+   "reward": "彼得羅夫",
+   "kind": "brand"
   },
   {
    "place": "銀行",
-   "reward": "烏茲娜 ‧ 蓋蒂卡",
+   "reward": "Edelweiss GPz",
    "kind": "brand"
   },
   {
    "place": "疾管局",
-   "reward": "槍套",
-   "kind": "slot"
+   "reward": "Aegis",
+   "kind": "set"
   }
  ],
  "vendor": [
-  "步槍",
-  "Chest Pieces"
+  "霰彈槍",
+  "槍套"
  ],
  "english": [
   {
    "place": "Stranded Tanker",
-   "reward": "5.11 Tactical"
+   "reward": "Ortiz Exuro"
   },
   {
    "place": "ViewPoint Museum",
-   "reward": "Breaking Point"
+   "reward": "China Light Industries"
   },
   {
    "place": "Jefferson Trade Center",
-   "reward": "Cavalier"
+   "reward": "Petrov Defense Group"
   },
   {
    "place": "Bank Headquarters",
-   "reward": "Uzina Getica"
+   "reward": "Edelweiss GPz"
   },
   {
    "place": "DCD Headquarters",
-   "reward": "Holster"
+   "reward": "Aegis"
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-08T08:11:18.337Z"
+ "fetchedAt": "2026-12-09T08:11:16.013Z"
 }
