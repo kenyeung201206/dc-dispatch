@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-12-09T11:11:57.270Z",
-  "durationMs": 44218,
+  "lastRun": "2026-12-09T15:12:08.533Z",
+  "durationMs": 43633,
   "edition": {
     "date": "2026-12-09",
     "number": 36,
-    "items": 59,
-    "zhPending": 34
+    "items": 60,
+    "zhPending": 33
   },
   "sources": [
     {
@@ -31,7 +31,7 @@
     {
       "id": "bahamut-hot",
       "ok": true,
-      "items": 3
+      "items": 2
     }
   ],
   "videos": {
@@ -42,13 +42,13 @@
     "youtubeQuotaUnits": 677,
     "costUsd": 0
   },
-  "newTopics": 4,
+  "newTopics": 3,
   "recentNewTopics": [
-    4,
     3,
     4,
     3,
     3,
-    4
+    4,
+    3
   ]
 }
