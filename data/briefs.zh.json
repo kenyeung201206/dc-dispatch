@@ -23547,6 +23547,75 @@
         "說明欄沒有更多內容，細節請看影片。"
       ],
       "written": "2026-12-10"
+    },
+    "rs94t5": {
+      "points": [
+        "影片介紹（依標題）：玩家 EllisDee789 展示一套「藍屏（Bluescreen）」搭配 Tipping Scales 套裝的 DPS 配裝，目標是傳奇難度、高階升級戰與終局 PvE。",
+        "主武器是 Bluescreen 奇特 LMG，搭配 Lexington 步槍（Optimist 天賦）與 Quickstep 手槍（Sport Mode，裝備時移動速度 +20%）。",
+        "四件 Tipping Scales（含背包）提供 +30% 彈匣容量、+30% LMG 傷害、最高 +25% 武器操控，以及持續開火時最高 +200% 爆擊傷害。",
+        "背包天賦 Snowball 讓每層爆擊傷害加成由 4% 提高到 7%；胸甲為 Equalizer 命名裝備（Perfect Obliterate），手套為 Exodus 奇特手套（護甲破裂時放煙霧彈脫戰，護甲與血量完全恢復）。",
+        "專長為 Gunner（Minigun），技能為 Decoy 與 Reviver Hive。此為玩家影片，影片說明另附贊助折扣連結。"
+      ],
+      "tables": [
+        {
+          "title": "配裝一覽",
+          "columns": [
+            "部位",
+            "內容",
+            "重點"
+          ],
+          "rows": [
+            [
+              "主武器",
+              "Bluescreen 奇特 LMG",
+              "附帶 Pulse、Disrupt、Disorient 效果"
+            ],
+            [
+              "副武器",
+              "Lexington 步槍（Optimist）",
+              "彈匣越空傷害越高"
+            ],
+            [
+              "手槍",
+              "Quickstep（Sport Mode）",
+              "移動速度 +20%"
+            ],
+            [
+              "套裝",
+              "Tipping Scales 4 件（含背包）",
+              "+30% 彈匣、+30% LMG 傷害、最高 +25% 武器操控、最高 +200% 爆擊傷害"
+            ],
+            [
+              "背包",
+              "Tipping Scales（Snowball）",
+              "每層爆擊傷害 4% → 7%"
+            ],
+            [
+              "胸甲",
+              "Equalizer 命名（Perfect Obliterate）",
+              "爆擊疊加提高武器傷害"
+            ],
+            [
+              "手套",
+              "Exodus 奇特手套",
+              "護甲破裂時脫戰並完全恢復"
+            ],
+            [
+              "專長／技能",
+              "Gunner（Minigun）；Decoy、Reviver Hive",
+              "Decoy 吸引仇恨，Reviver Hive 用於救人"
+            ]
+          ]
+        }
+      ],
+      "written": "2026-12-10"
+    },
+    "l3ynrn": {
+      "points": [
+        "影片介紹（依標題）：這是 DAGclip 頻道的一支短影片（#shorts），標題提到《The Division Resurgence》中的一套配裝讓某人很生氣。",
+        "說明欄只提示點選上方「相關影片」連結看完整解析，並列出頻道的配裝與農取內容，沒有更多細節。"
+      ],
+      "written": "2026-12-10"
     }
   }
 }
