@@ -23,7 +23,8 @@
     "UgkxsX-9KGorjVruxluHjEj6SCUROpJ_NV2P",
     "Ugkx4715VXBJi1YHe37RrHqeC0W2qBiVjn_r",
     "UgkxL5XqTm-0mZE4YJP64BZwZLHDOxR_LhoM",
-    "Ugkx0SRjbD1TDgQnnERjK5Qtb5QPqUu_Sm4q"
+    "Ugkx0SRjbD1TDgQnnERjK5Qtb5QPqUu_Sm4q",
+    "UgkxAMWKT23TVPJKwbXvJHt_Y625bOo2O8lJ"
   ],
   "creator": {
     "name": "灰帽特工 Gray Hat Agent",
@@ -271,6 +272,19 @@
     }
   ],
   "posts": [
+    {
+      "id": "post-25boo2o8lj",
+      "title_zhHant": "一年一度的全境封鎖生存節開始啦",
+      "title_en": "一年一度的全境封鎖生存節開始啦",
+      "text_zhHant": "活動時間: 12月10日至12月15日 活動內容: 於全境封鎖一代中生存模式成功撤離 活動獎勵: 單次成功撤離:臂章 背包掛飾 五次成功撤離:限定服裝 三次或以上成功撤離:全境封鎖2生存者DLC測試資格 感興趣的特工們不要錯過哦!",
+      "text_en": "活動時間: 12月10日至12月15日 活動內容: 於全境封鎖一代中生存模式成功撤離 活動獎勵: 單次成功撤離:臂章 背包掛飾 五次成功撤離:限定服裝 三次或以上成功撤離:全境封鎖2生存者DLC測試資格 感興趣的特工們不要錯過哦!",
+      "category": "franchise",
+      "publishedAt": "2026-12-10",
+      "postUrl": "https://www.youtube.com/post/UgkxAMWKT23TVPJKwbXvJHt_Y625bOo2O8lJ",
+      "seen": "2026-12-10",
+      "until": "2026-12-31",
+      "auto": true
+    },
     {
       "id": "post-hdoxr_lhom",
       "title_zhHant": "維護警報",
