@@ -1,60 +1,60 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "missions": [
   {
    "place": "油輪",
-   "reward": "奧提茲",
-   "kind": "set"
+   "reward": "面罩",
+   "kind": "slot"
   },
   {
    "place": "觀點博物館",
-   "reward": "中國光能",
-   "kind": "brand"
-  },
-  {
-   "place": "貿易中心",
    "reward": "彼得羅夫",
    "kind": "brand"
   },
   {
+   "place": "貿易中心",
+   "reward": "城鎮",
+   "kind": "brand"
+  },
+  {
    "place": "銀行",
-   "reward": "Edelweiss GPz",
+   "reward": "阿爾卑斯",
    "kind": "brand"
   },
   {
    "place": "疾管局",
-   "reward": "Aegis",
-   "kind": "set"
+   "reward": "哈瑙",
+   "kind": "brand"
   }
  ],
  "vendor": [
-  "霰彈槍",
-  "槍套"
+  "精準步槍",
+  "面罩"
  ],
  "english": [
   {
    "place": "Stranded Tanker",
-   "reward": "Ortiz Exuro"
+   "reward": "Mask"
   },
   {
    "place": "ViewPoint Museum",
-   "reward": "China Light Industries"
-  },
-  {
-   "place": "Jefferson Trade Center",
    "reward": "Petrov Defense Group"
   },
   {
+   "place": "Jefferson Trade Center",
+   "reward": "Urban Lookout"
+  },
+  {
    "place": "Bank Headquarters",
-   "reward": "Edelweiss GPz"
+   "reward": "Alps Summit Armaments"
   },
   {
    "place": "DCD Headquarters",
-   "reward": "Aegis"
+   "reward": "Hana-U Corporation"
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-09T08:11:16.013Z"
+ "fetchedAt": "2026-12-10T08:11:25.461Z"
 }
