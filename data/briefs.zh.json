@@ -24053,6 +24053,62 @@
         "作者提醒：一定要先找出榴彈兵並擊殺，之後基本上就好打了。"
       ],
       "written": "2026-12-11"
+    },
+    "1oc4nef": {
+      "points": [
+        "影片介紹（說明欄）：作者展示傳奇難度、高階 Escalation（戰鬥升級）與終局 PvE 用的 Bluescreen「Tipping Scales」DPS 配裝。",
+        "武器：Bluescreen 奇特 LMG（附加 Pulse、Disrupt、Disorient 效果）、Lexington AR（Optimist 天賦）、Quickstep 手槍（Sport Mode，裝備時移動速度 +20%）。",
+        "防具：四件 Tipping Scales（含背包）、Equalizer 命名胸甲（Perfect Obliterate）、Exodus 奇特手套（護甲破裂時放煙霧彈脫戰，讓護甲與生命完全恢復）。",
+        "技能與專長：Gunner 專長（Minigun）、Decoy、Reviver Hive。"
+      ],
+      "tables": [
+        {
+          "title": "四件 Tipping Scales 加成（作者說明）",
+          "columns": [
+            "項目",
+            "數值"
+          ],
+          "rows": [
+            [
+              "彈匣容量",
+              "+30%"
+            ],
+            [
+              "LMG 傷害",
+              "+30%"
+            ],
+            [
+              "武器操控",
+              "最高 +25%"
+            ],
+            [
+              "持續開火時暴擊傷害",
+              "最高 +200%"
+            ],
+            [
+              "背包 Snowball 每層暴擊傷害",
+              "4% → 7%"
+            ]
+          ]
+        }
+      ],
+      "written": "2026-12-11"
+    },
+    "qt2arg": {
+      "points": [
+        "官方風格短影片（Shorts）：Jessica 介紹 Bullet King 配裝。",
+        "配裝使用 Tipping Scales、Overdogs 與 Turmoil。",
+        "說明欄註明：影片中的裝備畫面為 AI 生成，僅供示意。"
+      ],
+      "written": "2026-12-11"
+    },
+    "nd58ol": {
+      "points": [
+        "影片介紹（依標題）：這是一支繁體中文的全境封鎖2 遊玩影片，內容為漫遊式遊玩。",
+        "標題列出的內容包括：聯邦急難地下碉堡、國土戰略局工程師、拯救瑪雅沃許。",
+        "說明欄沒有提供更多資訊，因此細節（過程、結果）此處不作說明。"
+      ],
+      "written": "2026-12-11"
     }
   }
 }
