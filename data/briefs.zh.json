@@ -23947,6 +23947,112 @@
         }
       ],
       "written": "2026-12-11"
+    },
+    "1q5fy79": {
+      "points": [
+        "影片介紹（依標題）：這是一支《全境封鎖 2》的配裝影片，主題為 Ember Engine（餘燼引擎）CC 配裝，使用 PS5 遊玩。",
+        "說明欄為韓文簡介，並寫明平台為 PlayStation 5（支援跨平台），提到的賽季為第 8 年第 4 季 Spearfall。",
+        "說明欄其餘多為訂閱與頻道推廣；影片實際的裝備、數值與表現，說明欄沒有交代。"
+      ],
+      "written": "2026-12-11"
+    },
+    "1meaa04": {
+      "points": [
+        "玩家影片介紹（說明欄）：作者分享 Spearfall 賽季的 Field General（戰地將軍）治療者配裝，在傳奇難度任務、真實小隊中使用。",
+        "作者稱：每次助攻擊殺，全隊獲得自身護甲總值 200% 的額外護甲，且每 60 秒全隊免費獲得一個護甲包。",
+        "玩法：跟著隊友集火，只需協助擊殺被標記的敵人，不必補最後一擊；保持近距離，因為霰彈槍會推動背包天賦，Scorpio 也需要持續命中才能疊層。",
+        "在大規模推進前放下 Hive 並引爆，作者表示小隊會獲得過量護盾、冷卻重置，之後立刻發射化學彈。",
+        "技能為 Reinforcer Chem Launcher 加 Restorer Hive；專長需 Technician（達成技能等級 6）。"
+      ],
+      "tables": [
+        {
+          "title": "配裝重點（作者說明）",
+          "columns": [
+            "部位",
+            "項目",
+            "說明"
+          ],
+          "rows": [
+            [
+              "面罩",
+              "Hail Mary Visor（Field General）",
+              "修復技能；技能加速配件"
+            ],
+            [
+              "胸甲",
+              "Tackle Chest Guard（Field General）",
+              "修復技能；技能加速配件；天賦 Blitz"
+            ],
+            [
+              "槍套",
+              "Leg Whip Holster（Field General）",
+              "修復技能"
+            ],
+            [
+              "護膝",
+              "End Zone Kneepads（Field General）",
+              "修復技能"
+            ],
+            [
+              "手套",
+              "BTSU Datagloves（奇特）",
+              "技能加速、修復技能；天賦 Transference Overclock"
+            ],
+            [
+              "背包",
+              "The Setup（Uzina Getica）",
+              "修復技能、技能加速；技能加速配件；天賦 Perfectly Opportunistic"
+            ],
+            [
+              "替代背包",
+              "Alps Summit",
+              "修復技能 +18%，搭配 Opportunistic"
+            ],
+            [
+              "核心",
+              "技能等級 ×4、武器傷害 ×2",
+              "武器傷害兩件可換護甲，自身護甲越高、全隊獲得越多"
+            ],
+            [
+              "原型強化",
+              "Synesthesia ×5、Amalgam ×1",
+              "—"
+            ],
+            [
+              "主武器",
+              "Scorpio（Septic Shock）",
+              "—"
+            ],
+            [
+              "副武器",
+              "Stack Broker（Sledgehammer）",
+              "來自賽季活動"
+            ],
+            [
+              "手槍",
+              "自由選擇",
+              "作者推薦 Quickstep 或 TDI \"Kard\" Custom"
+            ],
+            [
+              "技能",
+              "Reinforcer Chem Launcher、Restorer Hive",
+              "—"
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "說明欄的章節含「小隊與單人的坦白看法」，內容未在說明欄中寫出。"
+      ],
+      "written": "2026-12-11"
+    },
+    "1r54j49": {
+      "points": [
+        "玩家影片介紹（說明欄）：單人挑戰傳奇難度控制點「淹水防洪堤」，使用談判者（Negotiator）搭配藍螢幕（Blue Screen）。",
+        "作者的心得：打來打去，還是這個掩體蹲著側探頭最好打。",
+        "作者提醒：一定要先找出榴彈兵並擊殺，之後基本上就好打了。"
+      ],
+      "written": "2026-12-11"
     }
   }
 }
