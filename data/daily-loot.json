@@ -1,60 +1,60 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "missions": [
   {
    "place": "油輪",
-   "reward": "面罩",
-   "kind": "slot"
+   "reward": "芬里斯",
+   "kind": "brand"
   },
   {
    "place": "觀點博物館",
-   "reward": "彼得羅夫",
-   "kind": "brand"
+   "reward": "衝鋒槍",
+   "kind": "weapon"
   },
   {
    "place": "貿易中心",
-   "reward": "城鎮",
-   "kind": "brand"
+   "reward": "精準步槍",
+   "kind": "weapon"
   },
   {
    "place": "銀行",
-   "reward": "阿爾卑斯",
-   "kind": "brand"
+   "reward": "戰地將軍",
+   "kind": "set"
   },
   {
    "place": "疾管局",
-   "reward": "哈瑙",
-   "kind": "brand"
+   "reward": "手套",
+   "kind": "slot"
   }
  ],
  "vendor": [
-  "精準步槍",
-  "面罩"
+  "衝鋒槍",
+  "槍套"
  ],
  "english": [
   {
    "place": "Stranded Tanker",
-   "reward": "Mask"
+   "reward": "Fenris Group AB"
   },
   {
    "place": "ViewPoint Museum",
-   "reward": "Petrov Defense Group"
+   "reward": "SMG"
   },
   {
    "place": "Jefferson Trade Center",
-   "reward": "Urban Lookout"
+   "reward": "Marksman Rifle"
   },
   {
    "place": "Bank Headquarters",
-   "reward": "Alps Summit Armaments"
+   "reward": "Field General"
   },
   {
    "place": "DCD Headquarters",
-   "reward": "Hana-U Corporation"
+   "reward": "Gloves"
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-10T08:11:25.461Z"
+ "fetchedAt": "2026-12-11T09:11:02.254Z"
 }
