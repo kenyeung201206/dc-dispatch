@@ -1,60 +1,60 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "missions": [
   {
    "place": "油輪",
-   "reward": "芬里斯",
+   "reward": "貝爾斯通",
    "kind": "brand"
   },
   {
    "place": "觀點博物館",
-   "reward": "衝鋒槍",
-   "kind": "weapon"
+   "reward": "臨界點",
+   "kind": "set"
   },
   {
    "place": "貿易中心",
-   "reward": "精準步槍",
-   "kind": "weapon"
+   "reward": "騎士",
+   "kind": "set"
   },
   {
    "place": "銀行",
-   "reward": "戰地將軍",
+   "reward": "裝配工",
    "kind": "set"
   },
   {
    "place": "疾管局",
-   "reward": "手套",
-   "kind": "slot"
+   "reward": "烈焰",
+   "kind": "set"
   }
  ],
  "vendor": [
-  "衝鋒槍",
-  "槍套"
+  "突擊步槍",
+  "背包"
  ],
  "english": [
   {
    "place": "Stranded Tanker",
-   "reward": "Fenris Group AB"
+   "reward": "Belstone Armory"
   },
   {
    "place": "ViewPoint Museum",
-   "reward": "SMG"
+   "reward": "Breaking Point"
   },
   {
    "place": "Jefferson Trade Center",
-   "reward": "Marksman Rifle"
+   "reward": "Cavalier"
   },
   {
    "place": "Bank Headquarters",
-   "reward": "Field General"
+   "reward": "Rigger"
   },
   {
    "place": "DCD Headquarters",
-   "reward": "Gloves"
+   "reward": "Hotshot"
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-11T09:11:02.254Z"
+ "fetchedAt": "2026-12-12T11:11:11.092Z"
 }
