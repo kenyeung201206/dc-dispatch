@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-13T09:08:43.012Z",
-  "durationMs": 43924,
+  "lastRun": "2026-12-13T12:12:35.936Z",
+  "durationMs": 46036,
   "edition": {
     "date": "2026-12-13",
     "number": 40,
@@ -21,17 +21,21 @@
     {
       "id": "ubisoft-zh-tw",
       "ok": true,
-      "items": 7
+      "items": 6
     },
     {
       "id": "bahamut",
-      "ok": true,
-      "items": 15
+      "ok": false,
+      "items": 0,
+      "note": "Error: HTTP 403",
+      "failingSince": "2026-12-13T12:11:49.900Z"
     },
     {
       "id": "bahamut-hot",
-      "ok": true,
-      "items": 2
+      "ok": false,
+      "items": 0,
+      "note": "Error: 巴哈 board page not fetched this run",
+      "failingSince": "2026-12-13T12:11:49.900Z"
     }
   ],
   "videos": {
@@ -44,11 +48,11 @@
   },
   "newTopics": 2,
   "recentNewTopics": [
-    4,
     2,
     2,
     6,
     4,
+    2,
     2
   ]
 }
