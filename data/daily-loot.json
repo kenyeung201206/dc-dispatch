@@ -1,60 +1,60 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "missions": [
   {
    "place": "油輪",
-   "reward": "貝爾斯通",
-   "kind": "brand"
-  },
-  {
-   "place": "觀點博物館",
    "reward": "臨界點",
    "kind": "set"
   },
   {
+   "place": "觀點博物館",
+   "reward": "技能配件",
+   "kind": "other"
+  },
+  {
    "place": "貿易中心",
-   "reward": "騎士",
-   "kind": "set"
+   "reward": "影子",
+   "kind": "brand"
   },
   {
    "place": "銀行",
-   "reward": "裝配工",
-   "kind": "set"
+   "reward": "阿爾卑斯",
+   "kind": "brand"
   },
   {
    "place": "疾管局",
-   "reward": "烈焰",
+   "reward": "戰地將軍",
    "kind": "set"
   }
  ],
  "vendor": [
-  "突擊步槍",
-  "背包"
+  "步槍",
+  "面罩"
  ],
  "english": [
   {
    "place": "Stranded Tanker",
-   "reward": "Belstone Armory"
-  },
-  {
-   "place": "ViewPoint Museum",
    "reward": "Breaking Point"
   },
   {
+   "place": "ViewPoint Museum",
+   "reward": "Skill Mods"
+  },
+  {
    "place": "Jefferson Trade Center",
-   "reward": "Cavalier"
+   "reward": "Grupo Sombra S.A."
   },
   {
    "place": "Bank Headquarters",
-   "reward": "Rigger"
+   "reward": "Alps Summit Armaments"
   },
   {
    "place": "DCD Headquarters",
-   "reward": "Hotshot"
+   "reward": "Field General"
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-12T11:11:11.092Z"
+ "fetchedAt": "2026-12-13T09:07:59.088Z"
 }
