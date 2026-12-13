@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
   "editionNumber": 41,
-  "generatedAt": "2026-12-13T20:11:11.908Z",
+  "generatedAt": "2026-12-13T22:19:39.516Z",
   "meta": {
     "season_en": "Red Horizon",
     "season_zhHant": "Red Horizon 賽季",
@@ -52,7 +52,7 @@
       "title_orig": "Winter Event 2026 Livestream",
       "lang_orig": "en",
       "publishedAt": "2026-12-11T17:00:11.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "missions",
       "tags": [
         "event"
@@ -78,7 +78,7 @@
       "title_orig": "Survive Fest Returns",
       "lang_orig": "en",
       "publishedAt": "2026-12-08T16:45:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "missions",
       "tags": [
         "event"
@@ -131,6 +131,34 @@
       "status": "new"
     },
     {
+      "id": "srj2f9",
+      "sourceId": "youtube",
+      "sourceName": "FragSavage",
+      "sourceUrl": "https://www.youtube.com/watch?v=8fRxXOjEypI",
+      "title_orig": "This BUFFED Lady Death & Hunters Fury Build is BRUTAL...700% Damage & Survivability (Division 2)",
+      "lang_orig": "en",
+      "publishedAt": "2026-12-13T18:00:09.000Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
+      "category": "builds",
+      "tags": [
+        "event",
+        "video"
+      ],
+      "importance": 59,
+      "confidence": "community",
+      "headline_en": "This BUFFED Lady Death & Hunters Fury Build is BRUTAL...700% Damage & Survivability (Division 2)",
+      "headline_zhHant": "pending",
+      "summary_en": "🔥 SAVE 5% AT ATK GEAR: Use code FRAGSAVAGE or my affiliate link: ☕ SUPPORT THE CHANNEL: This BUFFED Lady Death Hunter’s Fury Build Is…",
+      "summary_zhHant": "pending",
+      "summaryKind": "extract",
+      "alsoReportedBy": [],
+      "media": [],
+      "videoId": "8fRxXOjEypI",
+      "relatedIds": [],
+      "firstSeenAt": "2026-12-13T22:19:39.516Z",
+      "status": "new"
+    },
+    {
       "id": "18wdik4",
       "sourceId": "ubisoft-en",
       "sourceName": "Ubisoft",
@@ -138,7 +166,7 @@
       "title_orig": "The Division 2: Spearfall",
       "lang_orig": "en",
       "publishedAt": "2026-11-25T15:45:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "missions",
       "tags": [
         "season"
@@ -174,7 +202,7 @@
       "title_orig": "The Division 2: Spearfall Season Launch Twitch Drops",
       "lang_orig": "en",
       "publishedAt": "2026-11-26T17:00:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "community",
       "tags": [
         "twitch-drops",
@@ -282,6 +310,33 @@
       "status": "new"
     },
     {
+      "id": "wma5ag",
+      "sourceId": "youtube",
+      "sourceName": "Si Yu H",
+      "sourceUrl": "https://www.youtube.com/watch?v=PxSUOjuwcW8",
+      "title_orig": "全境封鎖2-傳奇聯盟體育館Tom Clancy's The Division 2_20261212",
+      "lang_orig": "zh",
+      "publishedAt": "2026-12-13T16:56:05.000Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
+      "category": "community",
+      "tags": [
+        "video"
+      ],
+      "importance": 54,
+      "confidence": "community",
+      "headline_en": "pending",
+      "headline_zhHant": "全境封鎖2-傳奇聯盟體育館Tom Clancy's The Division 2_20261212",
+      "summary_en": "pending",
+      "summary_zhHant": "全境封鎖2-傳奇聯盟體育館Tom Clancy's The Division 2_20261212",
+      "summaryKind": "extract",
+      "alsoReportedBy": [],
+      "media": [],
+      "videoId": "PxSUOjuwcW8",
+      "relatedIds": [],
+      "firstSeenAt": "2026-12-13T22:19:39.516Z",
+      "status": "new"
+    },
+    {
       "id": "ryi043",
       "sourceId": "youtube",
       "sourceName": "槍文兩光遊戲頻道",
@@ -370,7 +425,7 @@
       "title_orig": "【心得】Y8S4 高續戰菁防突襲 配裝分享 單刷傳奇華盛頓飯店 22:27",
       "lang_orig": "zh",
       "publishedAt": "2026-12-13T02:35:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "updates",
       "tags": [],
       "importance": 50,
@@ -394,7 +449,7 @@
       "title_orig": "【心得】Y8S4 獲得額外原型天賦熵轉的方法 12/13更新",
       "lang_orig": "zh",
       "publishedAt": "2026-12-12T11:16:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "updates",
       "tags": [],
       "importance": 49,
@@ -418,7 +473,7 @@
       "title_orig": "Celebrating Our Agents With Veteran Rewards",
       "lang_orig": "en",
       "publishedAt": "2026-11-25T03:45:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "missions",
       "tags": [],
       "importance": 48,
@@ -448,7 +503,7 @@
       "title_orig": "【心得】Y8S4 單刷傳奇/T4副本 配裝分享 12/10更新 T4副本實戰",
       "lang_orig": "zh",
       "publishedAt": "2026-12-11T01:15:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "updates",
       "tags": [],
       "importance": 46,
@@ -507,7 +562,7 @@
       "title_orig": "【情報】Survive Fest Returns 生存祭回歸 公告翻譯",
       "lang_orig": "zh",
       "publishedAt": "2026-12-08T19:18:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "updates",
       "tags": [],
       "importance": 41,
@@ -531,7 +586,7 @@
       "title_orig": "The Division 2: Steam Awards 2026",
       "lang_orig": "en",
       "publishedAt": "2026-11-23T17:00:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "missions",
       "tags": [
         "crossplay",
@@ -560,7 +615,7 @@
       "title_orig": "Vote for The Division 2 in the Steam Awards 2026!",
       "lang_orig": "en",
       "publishedAt": "2026-11-25T14:03:29.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "missions",
       "tags": [
         "crossplay",
@@ -588,10 +643,10 @@
       "title_orig": "【情報】【已開機】關機維護公告 - 2026/12/07(一)",
       "lang_orig": "zh",
       "publishedAt": "2026-12-07T13:27:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "updates",
       "tags": [],
-      "importance": 39,
+      "importance": 38,
       "confidence": "community",
       "headline_en": "pending",
       "headline_zhHant": "【情報】【已開機】關機維護公告 - 2026/12/07(一)",
@@ -612,7 +667,7 @@
       "title_orig": "【心得】Y8S4 玩一周心得",
       "lang_orig": "zh",
       "publishedAt": "2026-12-07T09:28:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "updates",
       "tags": [],
       "importance": 38,
@@ -636,7 +691,7 @@
       "title_orig": "Spearfall PTS Patch Notes",
       "lang_orig": "en",
       "publishedAt": "2026-11-12T16:00:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "glitch-watch",
       "tags": [
         "known-issue"
@@ -671,7 +726,7 @@
       "title_orig": "Spearfall PTS Patch Notes",
       "lang_orig": "en",
       "publishedAt": "2026-11-12T16:00:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "glitch-watch",
       "tags": [
         "known-issue"
@@ -706,7 +761,7 @@
       "title_orig": "Spearfall PTS Patch Notes",
       "lang_orig": "en",
       "publishedAt": "2026-11-12T16:00:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "glitch-watch",
       "tags": [
         "known-issue"
@@ -741,7 +796,7 @@
       "title_orig": "【心得】貼臉打傳奇：99%減傷+無限彈藥+5%回甲（更新：野團傳奇動物園）",
       "lang_orig": "zh",
       "publishedAt": "2026-12-04T17:07:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "updates",
       "tags": [],
       "importance": 32,
@@ -765,7 +820,7 @@
       "title_orig": "Spearfall PTS Patch Notes",
       "lang_orig": "en",
       "publishedAt": "2026-11-12T16:00:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "glitch-watch",
       "tags": [
         "known-issue"
@@ -800,7 +855,7 @@
       "title_orig": "Spearfall PTS Patch Notes",
       "lang_orig": "en",
       "publishedAt": "2026-11-12T16:00:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "glitch-watch",
       "tags": [
         "known-issue"
@@ -835,7 +890,7 @@
       "title_orig": "Spearfall PTS Patch Notes",
       "lang_orig": "en",
       "publishedAt": "2026-11-12T16:00:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "glitch-watch",
       "tags": [
         "known-issue"
@@ -870,7 +925,7 @@
       "title_orig": "Spearfall PTS Patch Notes",
       "lang_orig": "en",
       "publishedAt": "2026-11-12T16:00:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "glitch-watch",
       "tags": [
         "known-issue"
@@ -905,7 +960,7 @@
       "title_orig": "Spearfall PTS Patch Notes",
       "lang_orig": "en",
       "publishedAt": "2026-11-12T16:00:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "glitch-watch",
       "tags": [
         "known-issue"
@@ -940,7 +995,7 @@
       "title_orig": "Spearfall PTS Patch Notes",
       "lang_orig": "en",
       "publishedAt": "2026-11-12T16:00:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "glitch-watch",
       "tags": [
         "known-issue"
@@ -975,7 +1030,7 @@
       "title_orig": "Spearfall PTS Patch Notes",
       "lang_orig": "en",
       "publishedAt": "2026-11-12T16:00:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "glitch-watch",
       "tags": [
         "known-issue"
@@ -1010,7 +1065,7 @@
       "title_orig": "【攻略】全境封鎖2_SOLO傳奇華盛頓大飯店_6紅完美效率第一庇護坦_58m31s",
       "lang_orig": "zh",
       "publishedAt": "2026-12-01T09:26:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "builds",
       "tags": [],
       "importance": 25,
@@ -1034,7 +1089,7 @@
       "title_orig": "【情報】槍枝跟臂章的兌換碼",
       "lang_orig": "zh",
       "publishedAt": "2026-12-01T03:32:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "updates",
       "tags": [],
       "importance": 25,
@@ -1058,7 +1113,7 @@
       "title_orig": "Spearfall PTS Patch Notes",
       "lang_orig": "en",
       "publishedAt": "2026-11-12T16:00:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "glitch-watch",
       "tags": [
         "known-issue"
@@ -1093,7 +1148,7 @@
       "title_orig": "Spearfall PTS Patch Notes",
       "lang_orig": "en",
       "publishedAt": "2026-11-12T16:00:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "glitch-watch",
       "tags": [
         "known-issue"
@@ -1128,7 +1183,7 @@
       "title_orig": "【心得】高容錯率6紅通關5大傳奇裝_完美效率第一追悼庇護6紅坦",
       "lang_orig": "zh",
       "publishedAt": "2026-11-30T08:49:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "builds",
       "tags": [],
       "importance": 23,
@@ -1152,7 +1207,7 @@
       "title_orig": "Spearfall PTS Patch Notes",
       "lang_orig": "en",
       "publishedAt": "2026-11-12T16:00:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "glitch-watch",
       "tags": [
         "known-issue"
@@ -1187,7 +1242,7 @@
       "title_orig": "【情報】TU30 / Y8S4 Spearfall 戰矛殞落 Patchnote翻譯 | 裝備平衡性更新 | 資深特工獎勵 | 原型設計圖",
       "lang_orig": "zh",
       "publishedAt": "2026-11-28T11:52:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "updates",
       "tags": [],
       "importance": 22,
@@ -1211,7 +1266,7 @@
       "title_orig": "【情報】*劇透注意* Y8S4/TU30 獵捕行動 Spearfall 戰矛殞落 偵查任務 每週統整",
       "lang_orig": "zh",
       "publishedAt": "2026-11-26T09:59:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "updates",
       "tags": [],
       "importance": 22,
@@ -1235,7 +1290,7 @@
       "title_orig": "Spearfall PTS Patch Notes",
       "lang_orig": "en",
       "publishedAt": "2026-11-12T16:00:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "glitch-watch",
       "tags": [
         "known-issue"
@@ -1270,7 +1325,7 @@
       "title_orig": "Spearfall PTS Patch Notes",
       "lang_orig": "en",
       "publishedAt": "2026-11-12T16:00:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "glitch-watch",
       "tags": [
         "known-issue"
@@ -1305,7 +1360,7 @@
       "title_orig": "Spearfall PTS Patch Notes",
       "lang_orig": "en",
       "publishedAt": "2026-11-12T16:00:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "glitch-watch",
       "tags": [
         "known-issue"
@@ -1340,7 +1395,7 @@
       "title_orig": "Spearfall PTS Patch Notes",
       "lang_orig": "en",
       "publishedAt": "2026-11-12T16:00:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "glitch-watch",
       "tags": [
         "known-issue"
@@ -1375,7 +1430,7 @@
       "title_orig": "Spearfall PTS Patch Notes",
       "lang_orig": "en",
       "publishedAt": "2026-11-12T16:00:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "glitch-watch",
       "tags": [
         "known-issue"
@@ -1410,7 +1465,7 @@
       "title_orig": "Spearfall PTS Patch Notes",
       "lang_orig": "en",
       "publishedAt": "2026-11-12T16:00:00.000Z",
-      "fetchedAt": "2026-12-13T20:11:11.908Z",
+      "fetchedAt": "2026-12-13T22:19:39.516Z",
       "category": "glitch-watch",
       "tags": [
         "known-issue"
@@ -1442,22 +1497,22 @@
     {
       "sourceId": "steam-news",
       "ok": true,
-      "checkedAt": "2026-12-13T20:11:11.908Z"
+      "checkedAt": "2026-12-13T22:19:39.516Z"
     },
     {
       "sourceId": "ubisoft-en",
       "ok": true,
-      "checkedAt": "2026-12-13T20:11:11.908Z"
+      "checkedAt": "2026-12-13T22:19:39.516Z"
     },
     {
       "sourceId": "ubisoft-zh-tw",
       "ok": true,
-      "checkedAt": "2026-12-13T20:11:11.908Z"
+      "checkedAt": "2026-12-13T22:19:39.516Z"
     },
     {
       "sourceId": "bahamut",
       "ok": true,
-      "checkedAt": "2026-12-13T20:11:11.908Z"
+      "checkedAt": "2026-12-13T22:19:39.516Z"
     }
   ]
 }
