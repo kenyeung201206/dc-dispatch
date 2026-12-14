@@ -290,6 +290,16 @@
    "en": "Nordland",
    "zh": "諾德蘭",
    "source": "巴哈 32955 (Survive Fest Returns 生存祭回歸 公告翻譯)"
+  },
+  {
+   "en": "Unit Alloys",
+   "zh": "特種合金",
+   "source": "data/brands.json 別名"
+  },
+  {
+   "en": "Striker's Battlegear",
+   "zh": "突襲者",
+   "source": "data/brands.json 別名"
   }
  ]
 }
