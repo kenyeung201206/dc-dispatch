@@ -1,60 +1,60 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "missions": [
   {
    "place": "油輪",
-   "reward": "臨界點",
+   "reward": "精密組裝",
    "kind": "set"
   },
   {
    "place": "觀點博物館",
-   "reward": "技能配件",
-   "kind": "other"
+   "reward": "毒蜥",
+   "kind": "brand"
   },
   {
    "place": "貿易中心",
-   "reward": "影子",
+   "reward": "哈瑙",
    "kind": "brand"
   },
   {
    "place": "銀行",
-   "reward": "阿爾卑斯",
+   "reward": "貝哲陶夫",
    "kind": "brand"
   },
   {
    "place": "疾管局",
-   "reward": "戰地將軍",
-   "kind": "set"
+   "reward": "城鎮",
+   "kind": "brand"
   }
  ],
  "vendor": [
-  "步槍",
-  "面罩"
+  "手槍",
+  "手套"
  ],
  "english": [
   {
    "place": "Stranded Tanker",
-   "reward": "Breaking Point"
+   "reward": "Measured Assembly"
   },
   {
    "place": "ViewPoint Museum",
-   "reward": "Skill Mods"
+   "reward": "Gila Guard"
   },
   {
    "place": "Jefferson Trade Center",
-   "reward": "Grupo Sombra S.A."
+   "reward": "Hana-U Corporation"
   },
   {
    "place": "Bank Headquarters",
-   "reward": "Alps Summit Armaments"
+   "reward": "Badger Tuff"
   },
   {
    "place": "DCD Headquarters",
-   "reward": "Field General"
+   "reward": "Urban Lookout"
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-13T09:07:59.088Z"
+ "fetchedAt": "2026-12-14T08:11:21.855Z"
 }
