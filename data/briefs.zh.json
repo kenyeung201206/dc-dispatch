@@ -25654,6 +25654,139 @@
         "說明欄只有頻道簡介（葡萄牙語），提到頻道專注於配裝、武器與終局攻略，沒有交代影片中的具體武器或數據。"
       ],
       "written": "2026-12-14"
+    },
+    "4evr6t": {
+      "points": [
+        "影片介紹（依標題）：這是一支短影片（Shorts），標題提問這套配裝能否應付「Legendary」難度，屬配裝（build）類內容。",
+        "說明欄只有頻道簡介（葡萄牙語），提到頻道專注於配裝、武器與終局攻略，沒有交代影片中的具體裝備或數據。"
+      ],
+      "written": "2026-12-14"
+    },
+    "1h73oql": {
+      "points": [
+        "影片介紹：玩家 EllisDee789 的配裝示範，在「Stranded Tanker」T4 Escalation 中使用以 PRIMA DONNA 為主武器的一擊狙擊配裝，說明欄稱敵人一出現即可被擊倒。",
+        "主武器 PRIMA DONNA 為奇特 Mk20 SSR：離戰時獲得 10 層，每層 +12.5% 增幅傷害；受傷時消耗 1 層以完全修復該次傷害，每 3 秒回復 1 層。",
+        "搭配 Aces & Eights 手牌（完成一手後，接下來的射擊獲得 75% 增幅傷害）、Iron Will 奇特胸甲（每 2 秒讓下一次身體射擊在 PvE 中算作爆頭）與 Melon Baller 等，整體走爆頭傷害路線。",
+        "說明欄另有折扣碼推廣（屬廣告）。"
+      ],
+      "tables": [
+        {
+          "title": "主要裝備與效果（依說明欄）",
+          "columns": [
+            "裝備",
+            "效果"
+          ],
+          "rows": [
+            [
+              "PRIMA DONNA（奇特 Mk20 SSR）",
+              "離戰 10 層，每層 +12.5% 增幅傷害；受傷消耗 1 層完全修復，每 3 秒回 1 層"
+            ],
+            [
+              "THE ARTIST'S TOOL",
+              "Perfect Rifleman；爆頭 +11% 武器傷害，持續 5 秒，最多疊至 +66%；ACOG 4.0x 倍鏡 +50% 最佳射程"
+            ],
+            [
+              "QUICKSTEP",
+              "Sport Mode：移動速度 +20%"
+            ],
+            [
+              "ACES & EIGHTS",
+              "+30% 精準步槍傷害、+30% 步槍傷害、+30% 爆頭傷害、+30% 武器操控；完成手牌後 75% 增幅傷害"
+            ],
+            [
+              "Aces & Eights 手牌",
+              "Four of a Kind：4 發增幅射擊；Full House：3 發；Aces & Eights：2 發"
+            ],
+            [
+              "IRON WILL（奇特胸甲）",
+              "每 2 秒讓下一次身體射擊在 PvE 算作爆頭"
+            ],
+            [
+              "MELON BALLER",
+              "Perfect Concussion：爆頭 5 秒內 +20% 總武器傷害；爆頭擊殺 10 秒內 +15% 總武器傷害"
+            ]
+          ]
+        }
+      ],
+      "written": "2026-12-14"
+    },
+    "198i17p": {
+      "points": [
+        "影片介紹：這是一支 Legendary 難度的 Control Point 配裝玩法影片，主題為 Synesthesia 混合 Striker 配裝，是先前混合 Striker 影片的小幅更新版。",
+        "創作者認為 Quantum 目前表現普通，65% 傷害減免在 Heroic 尚可，但更高難度敵人傷害太高、難以靠它承傷；據其所讀，開發團隊考慮讓它隨藍色核心縮放，最高可達 95%，創作者則認為固定 95% 或 90% 較好。",
+        "因此改走控場：敵人被泡沫或電擊就無法還擊，並以 Synesthesia（每發子彈有機率縮短冷卻 0.2 秒）取代 1 個 Quantum 與 1 個 Paradox。",
+        "專長為 Gunner，技能為 Riot Foam 與 Howl Pulse（說明欄文字在中途被截斷，以下僅列出可見部分）。"
+      ],
+      "tables": [
+        {
+          "title": "配裝部位（依說明欄）",
+          "columns": [
+            "部位",
+            "裝備",
+            "詞綴／強化",
+            "圖紙加成"
+          ],
+          "rows": [
+            [
+              "面具",
+              "Striker（護甲核心）",
+              "Synesthesia｜暴擊機率｜Protection from Elite 模組",
+              "Blight Ward：+38K 護甲"
+            ],
+            [
+              "胸甲",
+              "Striker（護甲核心）",
+              "Synesthesia｜暴擊機率｜Protection from Elite 模組",
+              "Last Bastion：+38K 護甲"
+            ],
+            [
+              "背包",
+              "Memento",
+              "Protection from Elite 模組",
+              "無"
+            ],
+            [
+              "手套",
+              "Deathgrips",
+              "Quantum｜擊殺回復武器護甲／暴擊機率",
+              "Optimizer：+暴擊傷害、+強化效率"
+            ],
+            [
+              "槍套",
+              "Striker（護甲核心）",
+              "Paradox｜暴擊機率",
+              "Ready Response：+38K 護甲"
+            ],
+            [
+              "護膝",
+              "Striker",
+              "Quantum｜強化效率",
+              "Tuner：+38K 護甲、+強化效率"
+            ]
+          ]
+        },
+        {
+          "title": "武器",
+          "columns": [
+            "欄位",
+            "武器",
+            "詞綴／圖紙"
+          ],
+          "rows": [
+            [
+              "主武器",
+              "Eagle Bearer",
+              "—"
+            ],
+            [
+              "副武器",
+              "Stack Broker（ACS-12）",
+              "Paradox｜對掩體外目標傷害｜Brazen；圖紙 Exposure：對掩體外目標傷害 +7%"
+            ]
+          ]
+        }
+      ],
+      "written": "2026-12-14"
     }
   }
 }
