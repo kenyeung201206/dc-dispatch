@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-12-14T18:11:54.729Z",
-  "durationMs": 44770,
+  "lastRun": "2026-12-14T22:12:17.408Z",
+  "durationMs": 46368,
   "edition": {
     "date": "2026-12-15",
     "number": 42,
-    "items": 43,
-    "zhPending": 27
+    "items": 45,
+    "zhPending": 30
   },
   "sources": [
     {
@@ -46,8 +46,8 @@
   "recentNewTopics": [
     3,
     3,
-    3,
     4,
+    3,
     3,
     3
   ]
