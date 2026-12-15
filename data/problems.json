@@ -140,6 +140,19 @@
    "status": "fixed",
    "attempts": 1,
    "note": "目前 main 上已無此重複：19zitfi 不在 2026-12-15 版面，check-duplicate-titles 通過；該次執行未發布（網站保留上一個良好版本），之後的更新已自行排除。"
+  },
+  {
+   "id": "202612151512-11",
+   "workflow": "Daily edition",
+   "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/49572422445",
+   "at": "2026-12-15T15:12:24.107Z",
+   "lastSeen": "2026-12-15T15:12:24.107Z",
+   "seen": 1,
+   "failedSteps": "Report problems",
+   "signature": "NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: duplicate Chinese title in 2026-12-15.json: \"全境封鎖2 T4 擱淺郵輪\" on 19zitfi, 1qmavkc",
+   "log": "refresh\tReport problems\t﻿2026-12-15T15:12:06.5957158Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: duplicate Chinese title in 2026-12-15.json: \"全境封鎖2 T4 擱淺郵輪\" on 19zitfi, 1qmavkc\n##[error]NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: duplicate Chinese title in 2026-12-15.json: \"全境封鎖2 T4 擱淺郵輪\" on 19zitfi, 1qmavkc\n##[error]Process completed with exit code 1.",
+   "status": "open",
+   "attempts": 0
   }
  ]
 }
