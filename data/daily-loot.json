@@ -1,60 +1,60 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "missions": [
   {
-   "place": "油輪",
-   "reward": "精密組裝",
+   "place": "地下聯通道",
+   "reward": "影子",
+   "kind": "brand"
+  },
+  {
+   "place": "白橡木",
+   "reward": "奧提茲 : 修復",
    "kind": "set"
   },
   {
-   "place": "觀點博物館",
-   "reward": "毒蜥",
+   "place": "華盛頓飯店",
+   "reward": "女皇",
    "kind": "brand"
   },
   {
    "place": "貿易中心",
-   "reward": "哈瑙",
-   "kind": "brand"
+   "reward": "核心力量",
+   "kind": "set"
   },
   {
-   "place": "銀行",
-   "reward": "貝哲陶夫",
-   "kind": "brand"
-  },
-  {
-   "place": "疾管局",
-   "reward": "城鎮",
-   "kind": "brand"
+   "place": "聯邦緊急地堡",
+   "reward": "背包",
+   "kind": "slot"
   }
  ],
  "vendor": [
-  "手槍",
-  "手套"
+  "輕機槍",
+  "槍套"
  ],
  "english": [
   {
-   "place": "Stranded Tanker",
-   "reward": "Measured Assembly"
+   "place": "Pathway Park",
+   "reward": "Grupo Sombra S.A."
   },
   {
-   "place": "ViewPoint Museum",
-   "reward": "Gila Guard"
+   "place": "Camp White Oak",
+   "reward": "Ortiz: Reficere"
+  },
+  {
+   "place": "Grand Washington Hotel",
+   "reward": "Empress International"
   },
   {
    "place": "Jefferson Trade Center",
-   "reward": "Hana-U Corporation"
+   "reward": "Core Strength"
   },
   {
-   "place": "Bank Headquarters",
-   "reward": "Badger Tuff"
-  },
-  {
-   "place": "DCD Headquarters",
-   "reward": "Urban Lookout"
+   "place": "Federal Emergency Bunker",
+   "reward": "Backpack"
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-14T08:11:21.855Z"
+ "fetchedAt": "2026-12-15T11:11:06.939Z"
 }

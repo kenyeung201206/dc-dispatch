@@ -24,7 +24,8 @@
     "Ugkx4715VXBJi1YHe37RrHqeC0W2qBiVjn_r",
     "UgkxL5XqTm-0mZE4YJP64BZwZLHDOxR_LhoM",
     "Ugkx0SRjbD1TDgQnnERjK5Qtb5QPqUu_Sm4q",
-    "UgkxAMWKT23TVPJKwbXvJHt_Y625bOo2O8lJ"
+    "UgkxAMWKT23TVPJKwbXvJHt_Y625bOo2O8lJ",
+    "UgkxkJuvnhSQYLIsaS4MLh5SrLNpsjexG_pR"
   ],
   "creator": {
     "name": "灰帽特工 Gray Hat Agent",
@@ -87,6 +88,22 @@
           "postUrl": "https://www.youtube.com/post/Ugkx0SRjbD1TDgQnnERjK5Qtb5QPqUu_Sm4q",
           "seen": "2026-12-08",
           "publishedAt": "2026-12-08"
+        },
+        {
+          "n": 4,
+          "steps_zhHant": [
+            "擊殺5名黑色獠牙精英敵人",
+            "完成兩次位於西波托馬克公園區域的戰爭獵犬運輸隊地圖活動",
+            "完成位於西波托馬克公園的指定懸賞"
+          ],
+          "steps_en": [
+            "擊殺5名黑色獠牙精英敵人",
+            "完成兩次位於西波托馬克公園區域的戰爭獵犬運輸隊地圖活動",
+            "完成位於西波托馬克公園的指定懸賞"
+          ],
+          "postUrl": "https://www.youtube.com/post/UgkxkJuvnhSQYLIsaS4MLh5SrLNpsjexG_pR",
+          "seen": "2026-12-15",
+          "publishedAt": "2026-12-15"
         }
       ]
     },
