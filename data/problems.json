@@ -30,20 +30,6 @@
    "note": "今日新增的奇特武器「August」（突擊步槍，Spearfall PTS）在 data/translations.zh.json 的 exotics 中沒有中文名，zh.test.ts 因此失敗。我找不到來源確認的官方繁中名稱（巴哈與玩家影片標題都直接用英文 August），依規定不能自行編造。請確認譯名後加入 exotics.August.name；若官方就是保留英文，需決定是否調整測試對保留英文名稱的要求。"
   },
   {
-   "id": "202611260411-4",
-   "workflow": "Daily edition",
-   "url": "",
-   "at": "2026-11-26T04:11:07.813Z",
-   "lastSeen": "2026-11-26T04:11:07.813Z",
-   "seen": 1,
-   "failedSteps": "update volume",
-   "signature": "Low update volume: new topics in the last updates 3, 3, 8, 1, 2, 2 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
-   "log": "Low update volume: new topics in the last updates 3, 3, 8, 1, 2, 2 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
-   "status": "fixed",
-   "attempts": 1,
-   "note": "所有來源（Steam、Ubisoft、巴哈）均正常運作，影片搜尋與跳過清單亦無異常；近期新題材偏少只是新聞淡季（無新內容），非程式問題，無需修改。"
-  },
-  {
    "id": "202611290411-5",
    "workflow": "Daily edition",
    "url": "",
@@ -56,48 +42,6 @@
    "status": "needs-owner",
    "attempts": 1,
    "note": "新增題材偏少：巴哈來源今次回傳 HTTP 403（疑似擋掉雲端 IP），影片來源多是只有閒聊、沒有說明的直播，寫手按規則略過（見 skipped-stories.json），這是正確行為。要補量需放寬來源或改巴哈抓取方式（可能要繞過封鎖），我不能自行處理，請在下次對話決定。"
-  },
-  {
-   "id": "202611300713-5",
-   "workflow": "Daily edition",
-   "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/46371827864",
-   "at": "2026-11-30T07:13:22.074Z",
-   "lastSeen": "2026-11-30T07:13:22.074Z",
-   "seen": 1,
-   "failedSteps": "Report problems",
-   "signature": "Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: duplicate Chinese title in 2026-11-30.json: \"全境封锁2：Y8S4新装备组“战地将军”装备介绍、使用杂谈、配装思路分享及实战！\" on kr3s40, 16aazc8",
-   "log": "refresh\tReport problems\t﻿2026-11-30T07:12:59.8911200Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: duplicate Chinese title in 2026-11-30.json: \"全境封锁2：Y8S4新装备组“战地将军”装备介绍、使用杂谈、配装思路分享及实战！\" on kr3s40, 16aazc8\n##[error]Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: duplicate Chinese title in 2026-11-30.json: \"全境封锁2：Y8S4新装备组“战地将军”装备介绍、使用杂谈、配装思路分享及实战！\" on kr3s40, 16aazc8\n##[error]Process completed with exit code 1.",
-   "status": "fixed",
-   "attempts": 1,
-   "note": "重複標題已由其後的「重點整理」提交解決（kr3s40 已有獨立中文標題），現行 main 上 check-duplicate-titles 通過；該檢查本身已在機械人流程中把關。"
-  },
-  {
-   "id": "202611302319-6",
-   "workflow": "Publish write-ups",
-   "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/46534712144",
-   "at": "2026-11-30T23:19:25.214Z",
-   "lastSeen": "2026-11-30T23:24:55.360Z",
-   "seen": 2,
-   "failedSteps": "Deploy to Cloudflare Pages",
-   "signature": "✘ [ERROR] Deployment failed!",
-   "log": "publish\tDeploy to Cloudflare Pages\t﻿2026-11-30T23:21:07.2850452Z ##[group]Run if [ -z \"$CLOUDFLARE_API_TOKEN\" ] || [ -z \"$CLOUDFLARE_ACCOUNT_ID\" ]; then\nif [ -z \"$CLOUDFLARE_API_TOKEN\" ] || [ -z \"$CLOUDFLARE_ACCOUNT_ID\" ]; then\n  echo \"::warning::Cloudflare secrets not set — not deployed.\"\n  exit 0\nfi\nfor attempt in 1 2 3; do\n  if pnpm exec wrangler pages deploy dist --project-name=\"dc-dispatch\" --branch=main --commit-dirty=true; then exit 0; fi\n  echo \"::warning::Deploy rejected (attempt $attempt)\"; [ \"$attempt\" = 3 ] || sleep $((attempt * 30 + (attempt - 1) * 30))\ndone\necho \"::error::Cloudflare rejected the deploy 3 times.\"; exit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  CLOUDFLARE_API_TOKEN: ***\n  CLOUDFLARE_ACCOUNT_ID: ***\n ⛅️ wrangler 4.151.3\n────────────────────\n✨ Compiled Worker successfully\nUploading... (6039/6039)\n✨ Success! Uploaded 0 files (6039 already uploaded) (0.75 sec)\n✨ Uploading _headers\n✨ Uploading Functions bundle\n🌎 Deploying...\n✘ [ERROR] Deployment failed!\n  \tFailed to publish your Function. Got error: Unknown internal error occurred.\n🪵  Logs were written to \"/home/runner/.config/.wrangler/logs/wrangler-2026-11-30_23-21-07_791.log\"\n##[warning]Deploy rejected (attempt 1)\n ⛅️ wrangler 4.151.3 (update available 4.169.1)\n───────────────────────────────────────────────\n✨ Compiled Worker successfully\nUploading... (6039/6039)\n✨ Success! Uploaded 0 files (6039 already uploaded) (0.71 sec)\n✨ Uploading _headers\n✨ Uploading Functions bundle\n🌎 Deploying...\n✘ [ERROR] Deployment failed!\n  \tFailed to publish your Function. Got error: Unknown internal error occurred.\n🪵  Logs were written to \"/home/runner/.config/.wrangler/logs/wrangler-2026-11-30_23-22-18_820.log\"\n##[warning]Deploy rejected (attempt 2)\n ⛅️ wrangler 4.151.3 (update available 4.169.1)\n───────────────────────────────────────────────\n✨ Compiled Worker successfully\nUploading... (6039/6039)\n✨ Success! Uploaded 0 files (6039 already uploaded) (0.68 sec)\n✨ Uploading _headers\n✨ Uploading Functions bundle\n🌎 Deploying...\n✘ [ERROR] Deployment failed!\n  \tFailed to publish your Function. Got error: Unknown internal error occurred.\n🪵  Logs were written to \"/home/runner/.config/.wrangler/logs/wrangler-2026-11-30_23-24-11_715.log\"\n##[warning]Deploy rejected (attempt 3)\n##[error]Cloudflare rejected the deploy 3 times.\n##[error]Process completed with exit code 1.",
-   "status": "fixed",
-   "attempts": 1,
-   "note": "Cloudflare 回報「Unknown internal error」（服務端暫時故障，非程式問題）；同一時段另一次發佈（23:13）已成功部署，網站正常，無需修改。"
-  },
-  {
-   "id": "202612010207-7",
-   "workflow": "CI",
-   "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/46557984496",
-   "at": "2026-12-01T02:07:52.353Z",
-   "lastSeen": "2026-12-01T02:07:52.353Z",
-   "seen": 1,
-   "failedSteps": "Run pnpm run test:e2e",
-   "signature": "11 × locator resolved to <html lang=\"zh-Hant-TW\" data-theme=\"night\" data-astro-cid-hkbrpulz=\"\">…</html>",
-   "log": "    Expected pattern: /\\/zh-hant\\/$/\n    Received string:  \"http://localhost:4322/zh-hant/edition/2026-11-30/\"\n    Timeout: 5000ms\n    Call log:\n      - Expect \"toHaveURL\" with timeout 5000ms\n        11 × locator resolved to <html lang=\"zh-Hant-TW\" data-theme=\"night\" data-astro-cid-hkbrpulz=\"\">…</html>\n           - unexpected value \"http://localhost:4322/zh-hant/edition/2026-11-30/\"\n      57 |   await page.goto('/zh-hant/archive/');\n      58 |   await page.locator('.day.has').last().click();\n    > 59 |   await expect(page).toHaveURL(/\\/zh-hant\\/$/);\n         |                      ^\n      60 | });\n      61 |\n      62 | test('patch tracker lists title updates with number changes', async ({ page }) => {\n        at /home/runner/work/dc-dispatch/dc-dispatch/tests/e2e/navigation.spec.ts:59:22\n    Error Context: test-results/navigation-archive-calendar-links-to-the-latest-edition-desktop-webkit/error-context.md\n  3) [iphone] › tests/e2e/navigation.spec.ts:56:1 › archive calendar links to the latest edition ───\n    Error: expect(page).toHaveURL(expected) failed\n    Expected pattern: /\\/zh-hant\\/$/\n    Received string:  \"http://localhost:4322/zh-hant/edition/2026-11-30/\"\n    Timeout: 5000ms\n    Call log:\n      - Expect \"toHaveURL\" with timeout 5000ms\n        11 × locator resolved to <html lang=\"zh-Hant-TW\" data-theme=\"night\" data-astro-cid-hkbrpulz=\"\">…</html>\n           - unexpected value \"http://localhost:4322/zh-hant/edition/2026-11-30/\"\n      57 |   await page.goto('/zh-hant/archive/');\n      58 |   await page.locator('.day.has').last().click();\n    > 59 |   await expect(page).toHaveURL(/\\/zh-hant\\/$/);\n         |                      ^\n      60 | });\n      61 |\n      62 | test('patch tracker lists title updates with number changes', async ({ page }) => {\n        at /home/runner/work/dc-dispatch/dc-dispatch/tests/e2e/navigation.spec.ts:59:22\n    Error Context: test-results/navigation-archive-calendar-links-to-the-latest-edition-iphone/error-context.md\n  4) [pixel] › tests/e2e/navigation.spec.ts:56:1 › archive calendar links to the latest edition ────\n    Error: expect(page).toHaveURL(expected) failed\n    Expected pattern: /\\/zh-hant\\/$/\n    Received string:  \"http://localhost:4322/zh-hant/edition/2026-11-30/\"\n    Timeout: 5000ms\n    Call log:\n      - Expect \"toHaveURL\" with timeout 5000ms\n        13 × locator resolved to <html lang=\"zh-Hant-TW\" data-theme=\"night\" data-astro-cid-hkbrpulz=\"\">…</html>\n           - unexpected value \"http://localhost:4322/zh-hant/edition/2026-11-30/\"\n      57 |   await page.goto('/zh-hant/archive/');\n      58 |   await page.locator('.day.has').last().click();\n    > 59 |   await expect(page).toHaveURL(/\\/zh-hant\\/$/);\n         |                      ^\n      60 | });\n      61 |\n      62 | test('patch tracker lists title updates with number changes', async ({ page }) => {\n        at /home/runner/work/dc-dispatch/dc-dispatch/tests/e2e/navigation.spec.ts:59:22\n    Error Context: test-results/navigation-archive-calendar-links-to-the-latest-edition-pixel/error-context.md\n  5) [phone-360] › tests/e2e/navigation.spec.ts:56:1 › archive calendar links to the latest edition\n    Error: expect(page).toHaveURL(expected) failed\n    Expected pattern: /\\/zh-hant\\/$/\n    Received string:  \"http://localhost:4322/zh-hant/edition/2026-11-30/\"\n    Timeout: 5000ms\n    Call log:\n      - Expect \"toHaveURL\" with timeout 5000ms\n        12 × locator resolved to <html lang=\"zh-Hant-TW\" data-theme=\"night\" data-astro-cid-hkbrpulz=\"\">…</html>\n           - unexpected value \"http://localhost:4322/zh-hant/edition/2026-11-30/\"\n      57 |   await page.goto('/zh-hant/archive/');\n      58 |   await page.locator('.day.has').last().click();\n    > 59 |   await expect(page).toHaveURL(/\\/zh-hant\\/$/);\n         |                      ^\n      60 | });\n      61 |\n      62 | test('patch tracker lists title updates with number changes', async ({ page }) => {\n        at /home/runner/work/dc-dispatch/dc-dispatch/tests/e2e/navigation.spec.ts:59:22\n    Error Context: test-results/navigation-archive-calendar-links-to-the-latest-edition-phone-360/error-context.md\n  5 failed\n    [desktop-chromium] › tests/e2e/navigation.spec.ts:56:1 › archive calendar links to the latest edition\n    [desktop-webkit] › tests/e2e/navigation.spec.ts:56:1 › archive calendar links to the latest edition\n    [iphone] › tests/e2e/navigation.spec.ts:56:1 › archive calendar links to the latest edition ────\n    [pixel] › tests/e2e/navigation.spec.ts:56:1 › archive calendar links to the latest edition ─────\n    [phone-360] › tests/e2e/navigation.spec.ts:56:1 › archive calendar links to the latest edition ─\n  135 skipped\n  280 passed (3.7m)\n[ELIFECYCLE] Command failed with exit code 1.\n##[error]Process completed with exit code 1.",
-   "status": "fixed",
-   "attempts": 1,
-   "note": "月曆頁改為由新到舊排列月份（12 月在 11 月前），測試用 .last() 點到 11-30 而非最新一期。已改為直接點指向首頁的最新期連結，與日期、月份數量無關。"
   },
   {
    "id": "202612031113-8",
@@ -168,6 +112,19 @@
    "status": "needs-owner",
    "attempts": 1,
    "note": "連續多次失敗（03:10、03:35 等）：機械人當次產生的資料讓 tests/unit/intel.test.ts 載入 JSON 時報「unexpected end of hex escape at line 271 column 127」，因此不發佈（網站保留上一期，沒壞）。我在本機重跑 pnpm run refresh 無法重現（189 項測試全過），疑與雲端執行時才有的資料（YouTube API／AI 摘要／祕鑰）有關，我無法讀取祕鑰或改 workflow。請在下次對話：下載該次 run 的產出（或在 Actions 重跑並保留 data/editions/2026-12-07.json），檢查第 271 行第 127 欄附近的非法 \\u 轉義，並找出寫入端（pipeline）未正確 JSON 編碼之處；修好後補一個測試。"
+  },
+  {
+   "id": "202612150800-13",
+   "workflow": "Daily edition",
+   "url": "",
+   "at": "2026-12-15T08:00:08.201Z",
+   "lastSeen": "2026-12-15T08:00:08.201Z",
+   "seen": 1,
+   "failedSteps": "update volume",
+   "signature": "Low update volume: new topics in the last updates 3, 3, 3, 2, 2, 2 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
+   "log": "Low update volume: new topics in the last updates 3, 3, 3, 2, 2, 2 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
+   "status": "open",
+   "attempts": 0
   }
  ]
 }
