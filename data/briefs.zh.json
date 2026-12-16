@@ -26222,6 +26222,110 @@
         "影片說明沒有其他文字，僅依標題介紹"
       ],
       "written": "2026-12-16"
+    },
+    "1nw1vdu": {
+      "points": [
+        "影片介紹（依標題）：這是一支《全境封鎖 2》的短影片，介紹以 Power Spike 為主的「機器人殺手」配裝",
+        "影片說明指出：Perfect Technophobia 對機械敵人與敵方技能裝置造成 50% 增幅傷害",
+        "測試地點為航太博物館（Air and Space Museum），難度為英勇（Heroic）",
+        "影片說明表示完整配裝解說在相關影片中"
+      ],
+      "tables": [
+        {
+          "title": "配裝清單（依影片說明）",
+          "columns": [
+            "欄位",
+            "內容"
+          ],
+          "rows": [
+            [
+              "武器",
+              "Power Spike（命名步槍）"
+            ],
+            [
+              "面具",
+              "Forward Observer（奇特面具）"
+            ],
+            [
+              "裝備組",
+              "Aces & Eights（4 件）"
+            ],
+            [
+              "護膝",
+              "Fox's Prayer"
+            ],
+            [
+              "專長",
+              "Sharpshooter（神射手）"
+            ],
+            [
+              "技能",
+              "Jammer Pulse + Reviver Hive"
+            ]
+          ]
+        }
+      ],
+      "written": "2026-12-16"
+    },
+    "g5m1tm": {
+      "points": [
+        "影片介紹：創作者在銀行總部（Bank Headquarters）T4 戰鬥升級中，展示以 Big Alejandro 為核心的 Tipping Scales DPS 配裝",
+        "配裝目標：疊加大量暴擊傷害，靠持續射擊提升輸出，搭配高射速 LMG",
+        "Big Alejandro 的掩體射手：在掩體內每發子彈 +1% 武器傷害，最高 100%；加成持續 15 秒，掩體內擊殺會刷新",
+        "換彈、換武器或脫離戰鬥時加成消失",
+        "說明另提到一支 Pestilence Tipping Scales 坦克配裝影片"
+      ],
+      "tables": [
+        {
+          "title": "配裝重點（依影片說明）",
+          "columns": [
+            "項目",
+            "內容"
+          ],
+          "rows": [
+            [
+              "exotic LMG",
+              "Big Alejandro"
+            ],
+            [
+              "步槍",
+              "Lexington（命名），搭配 Optimist"
+            ],
+            [
+              "手槍",
+              "Quickstep（命名），搭配 Sports Mode，+20% 移動速度"
+            ],
+            [
+              "裝備組",
+              "Tipping Scales 4 件（含胸甲與背包）：+30% 彈匣容量、+30% LMG 傷害"
+            ],
+            [
+              "Full Throttle",
+              "射擊疊層，最高 +600% 暴擊傷害"
+            ],
+            [
+              "手套",
+              "Exodus：護甲破裂時放煙霧彈並隱形 2 秒；脫戰後護甲與生命完全回復"
+            ],
+            [
+              "槍套",
+              "Salvo Holster：增加射速"
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "影片說明在槍套部分被截斷，其餘內容未能確認。"
+      ],
+      "written": "2026-12-16"
+    },
+    "alqeny": {
+      "points": [
+        "影片介紹（依標題）：《全境封鎖 2》傳奇難度的太空總署總部遊玩影片",
+        "標題指出是與戰隊兄弟一起打，過程穩定",
+        "影片沒有其他說明文字，僅依標題介紹"
+      ],
+      "written": "2026-12-16"
     }
   }
 }
