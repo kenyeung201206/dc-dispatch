@@ -168,6 +168,19 @@
    "status": "fixed",
    "attempts": 1,
    "note": "目前 main 上重複標題檢查（check-duplicate-titles）已通過，np1sdr、z8xh3y 兩則已不在 2026-12-17 版中重複，屬一次性（資料已被後續更新取代）；i18n:check、check、test 全部通過。若再發生會自動重新記錄。"
+  },
+  {
+   "id": "202612162317-13",
+   "workflow": "Daily edition",
+   "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/49929556486",
+   "at": "2026-12-16T23:17:04.573Z",
+   "lastSeen": "2026-12-16T23:17:04.573Z",
+   "seen": 1,
+   "failedSteps": "Report problems",
+   "signature": "NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: duplicate Chinese title in 2026-12-17.json: \"維護警報⚠️\" on np1sdr, z8xh3y",
+   "log": "refresh\tReport problems\t﻿2026-12-16T23:16:47.7071733Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: duplicate Chinese title in 2026-12-17.json: \"維護警報⚠️\" on np1sdr, z8xh3y\n##[error]NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: duplicate Chinese title in 2026-12-17.json: \"維護警報⚠️\" on np1sdr, z8xh3y\n##[error]Process completed with exit code 1.",
+   "status": "open",
+   "attempts": 0
   }
  ]
 }
