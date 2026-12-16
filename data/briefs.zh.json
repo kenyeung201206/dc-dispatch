@@ -26478,6 +26478,325 @@
         "影片沒有其他說明文字，僅依標題介紹"
       ],
       "written": "2026-12-16"
+    },
+    "13wndri": {
+      "points": [
+        "Y8S4.1 更新「冬季極光」（Polar Light）活動於 12/17 至 1/7 舉行，地點回到下曼哈頓；登入即可由遊戲信箱收到 Cold Weave",
+        "活動期間《紐約之主》（Warlords of New York）免費開放，需要 40 級角色參加",
+        "新增 20 個 Polarizer 可每日關閉一次（UTC 08:00 重置）、Frostbite 減益最多 20 層，並有 Drífa、Jökull 兩名活動首領",
+        "《中央公園的迴響》開放傳奇難度，新奇特步槍 Sentinel 通關 Containment 可掉落；另有新 Named 狙擊步槍 Blizzard",
+        "同步調整 Quantum 強化、傳奇獎勵與 Escalation 配對，並新增賽季通行證目錄（Season Pass Catalogue）"
+      ],
+      "tables": [
+        {
+          "title": "活動時程與重點",
+          "columns": [
+            "項目",
+            "內容"
+          ],
+          "rows": [
+            [
+              "冬季極光活動",
+              "12 月 17 日至 1 月 7 日"
+            ],
+            [
+              "參加條件",
+              "40 級角色；《紐約之主》活動期間免費"
+            ],
+            [
+              "Polarizer",
+              "共 20 個，每個每日可關閉一次，UTC 上午 8 點重置，組隊時一人關閉全隊算數"
+            ],
+            [
+              "Frostbite",
+              "每發命中疊 1 層、上限 20 層；每 4 層敵人傷害降低且移動變慢；打爆弱點一次疊滿 20 層；60 秒後消失"
+            ],
+            [
+              "假日專案（Holiday Projects）",
+              "12 月 24 日起，共 5 個，前 5 天每天開放一個，須在 1 月 7 日前依序完成；每完成一個得 Curious Spark 懸賞"
+            ],
+            [
+              "一次性優惠",
+              "12 月 17 日起 $19.99：2000 Premium Credits、加贈 600 Credits，另附 Brumal Mask"
+            ]
+          ]
+        },
+        {
+          "title": "Gear Cache 掉落率",
+          "columns": [
+            "類別",
+            "機率"
+          ],
+          "rows": [
+            [
+              "賽季奇特物品",
+              "25%"
+            ],
+            [
+              "特殊 Named 物品",
+              "20%"
+            ],
+            [
+              "賽季 Named 物品",
+              "30%"
+            ],
+            [
+              "Prototype 裝備套裝",
+              "1%"
+            ],
+            [
+              "Prototype 賽季 Named 物品",
+              "1%"
+            ],
+            [
+              "Prototype Blizzard",
+              "1%"
+            ],
+            [
+              "Blizzard",
+              "7%"
+            ],
+            [
+              "裝備改裝件",
+              "10%"
+            ],
+            [
+              "技能改裝件",
+              "5%"
+            ]
+          ]
+        },
+        {
+          "title": "社群快取與個人里程碑（捐出 Polar Key）",
+          "columns": [
+            "捐出數量",
+            "獎勵"
+          ],
+          "rows": [
+            [
+              "社群 500 萬",
+              "Jökull Unleashed 頭飾"
+            ],
+            [
+              "社群 1000 萬",
+              "Drífa Unleashed VFX 背包獎盃"
+            ],
+            [
+              "社群 2000 萬",
+              "Enforcer Named 霰彈槍（不可升級為 Prototype）"
+            ],
+            [
+              "個人 10",
+              "Jökull 靴子"
+            ],
+            [
+              "個人 20",
+              "Stack Broker Named 武器"
+            ],
+            [
+              "個人 40",
+              "Jökull 手套"
+            ],
+            [
+              "個人 60",
+              "Shroud 奇特武器"
+            ],
+            [
+              "個人 80",
+              "Jökull 頭飾"
+            ],
+            [
+              "個人 100",
+              "Polaris Shroud 武器塗裝"
+            ],
+            [
+              "個人 125",
+              "Jökull 褲子"
+            ],
+            [
+              "個人 150",
+              "Ice Pack Stack Broker 武器塗裝"
+            ],
+            [
+              "個人 175",
+              "Jökull 背心"
+            ],
+            [
+              "個人 200",
+              "Jökull 襯衫"
+            ]
+          ]
+        },
+        {
+          "title": "新武器",
+          "columns": [
+            "武器",
+            "類型",
+            "天賦效果"
+          ],
+          "rows": [
+            [
+              "Blizzard",
+              "Named SRS A1 MMR（精準射手步槍）",
+              "On My Mark：瞄準敵人 1 秒即標記，可在 20 秒（PvP 8 秒）內標記其他敵人；每多標記 1 名敵人武器傷害增幅 10%（PvP 25%），但傷害會平均分給所有被標記目標"
+            ],
+            [
+              "Sentinel",
+              "奇特 UIC15 MOD2 步槍",
+              "Subjugate：部署守護者技能時獲得並刷新 1 層 +15%（PvP +5%）增幅傷害，持續 20 秒（PvP 10 秒），並讓其他守護者技能冷卻縮短 12 秒（PvP 8 秒），最多 2 層；改裝：瞄具 +20% 爆頭傷害、彈匣 +20 發、槍口 +10% 暴擊傷害、下掛 +15% 暴擊機率"
+            ]
+          ]
+        },
+        {
+          "title": "屬性與資源倍率活動",
+          "columns": [
+            "活動",
+            "日期",
+            "效果"
+          ],
+          "rows": [
+            [
+              "Optimization Surge",
+              "12/15–12/22",
+              "所有來源的優化材料雙倍掉落"
+            ],
+            [
+              "SHD XP Boost",
+              "12/22–12/29",
+              "SHD 經驗 3 倍"
+            ],
+            [
+              "Tech Overdrive",
+              "12/29–1/5",
+              "+3 技能階級、技能傷害 +50%、持續時間 +50%、技能生命 +25%、技能急速 +25%"
+            ],
+            [
+              "Prototype Surge",
+              "1/5–1/12",
+              "Prototype Credits 與 Prototype Cores 雙倍"
+            ],
+            [
+              "Expertise Surge",
+              "1/12–1/19",
+              "專精升級材料雙倍"
+            ],
+            [
+              "Season Pass XP Boost",
+              "1/19–1/26",
+              "賽季通行證經驗 3 倍"
+            ],
+            [
+              "Vanguard Overdrive",
+              "1/26–2/2",
+              "換彈速度 +50%、換槍速度 +50%、危害防護 +40%、移動速度 +20%、擊殺回復 15% 護甲"
+            ]
+          ]
+        },
+        {
+          "title": "改善與調整數值",
+          "columns": [
+            "項目",
+            "內容"
+          ],
+          "rows": [
+            [
+              "Quantum（PvE）",
+              "啟動時 65% 傷害抵抗，每件護甲核心再 +5%，上限 95%"
+            ],
+            [
+              "Quantum（PvP）",
+              "起始 30% 傷害抵抗，同樣每件護甲核心 +5%，上限 60%"
+            ],
+            [
+              "傳奇任務／要塞",
+              "完成後獲得 10 Prototype Credits、20 Field Recon Data、8 SHD Calibration"
+            ],
+            [
+              "每日傳奇專案",
+              "15 Prototype Credits"
+            ],
+            [
+              "每週傳奇專案",
+              "40 Prototype Credits"
+            ],
+            [
+              "Escalation 每階首領",
+              "擊敗 Named White Tusk 敵人保證 2 件指定 Prototype 與 2 件隨機 Prototype"
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "活動核心是打 Freeze Followers 累積 Polar Key，到 Haven 的活動商人開 Apparel Cache、Gear Cache，或捐進社群快取解鎖獎勵；Apparel Cache 共 42 件收藏，集滿可得 Drífa 背包獎盃。未用完的 Polar Key 與 Treasury Cache Key 會在活動結束時失效，Polar Apparel Key 則會退回 Premium Credits。",
+        "Treasury Caches 的主打奇特武器為 Ravenous、Steel & Sons、Vindicator、Prima Donna，也可能開出 Prototype Aces & Eights 裝備。",
+        "《中央公園的迴響》方面：傳奇難度現於開放世界、The Hunt 與 Containment 開放，Prototype Apex Protocol 裝備只會在這些傳奇內容掉落；上西區傳奇 White Tusk 管制點改給 2 件指定 Prototype 裝備；中央公園可配對，並移除所有難度下的 Prototype 裝備標準化。",
+        "賽季通行證目錄首批提供 Shades of Red、Burden of Truth、Crossroads、The Pact（僅限付費版），一次只能啟用一本，經驗值全算在啟用中的那本。另有多項錯誤修正，例如 Turmoil 的 Bewildered 天賦、重複排行榜、Inaya 消失等問題。"
+      ],
+      "written": "2026-12-16"
+    },
+    "vr53yw": {
+      "points": [
+        "影片介紹（依標題）：Patrick Wolf 的《全境封鎖 2》單人傳奇難度「核心強度」（Core Strength）配裝影片",
+        "標題宣稱此配裝傷害大、護甲高、技能強；說明文字稱它是目前最強的 PvE 配裝之一，可單人通關所有傳奇內容（為作者說法）",
+        "說明文字附有章節：0:00 簡介與說明、01:06 贊助商、02:06 說明繼續、09:50 額外遊戲畫面"
+      ],
+      "written": "2026-12-16"
+    },
+    "1iml2mz": {
+      "points": [
+        "【巴哈情報】官方公告：12 月 17 日（四）進行關機維護，對應 Y8S4.1 冬季極光活動更新",
+        "維護從 2026 年 12 月 17 日 16:30（台灣時間）開始，預計 5 小時 30 分鐘",
+        "原文公告換算為歐洲 9:30 AM CET、美東 3:30 AM ET、美西 12:30 AM PT；消息來源為官方 X；內容提醒氣溫即將驟降",
+        "發文者附上另一篇板友翻譯的版本更新資訊（snA=32963）及官方英文更新說明連結"
+      ],
+      "tables": [
+        {
+          "title": "維護時間",
+          "columns": [
+            "地區",
+            "開始時間",
+            "預計時長"
+          ],
+          "rows": [
+            [
+              "台灣",
+              "12/17 16:30",
+              "5 小時 30 分鐘"
+            ],
+            [
+              "歐洲（CET）",
+              "12/17 9:30 AM",
+              "5 小時 30 分鐘"
+            ],
+            [
+              "美東（ET）",
+              "12/17 3:30 AM",
+              "5 小時 30 分鐘"
+            ],
+            [
+              "美西（PT）",
+              "12/17 12:30 AM",
+              "5 小時 30 分鐘"
+            ]
+          ]
+        }
+      ],
+      "written": "2026-12-16"
+    },
+    "dfbtkh": {
+      "points": [
+        "影片介紹（依標題）：玩家影片，在《全境封鎖》暗區（Dark Zone）使用「爆破」職業進行 PVP",
+        "標題表示暗區 PVP 很好玩，邀大家一起互炸",
+        "影片沒有其他說明文字，僅依標題介紹"
+      ],
+      "written": "2026-12-16"
+    },
+    "ye9j16": {
+      "points": [
+        "影片介紹（依標題）：玩家影片，內容為《全境封鎖 2》T4 難度的華盛頓大飯店（Grand Washington Hotel）任務",
+        "影片沒有其他說明文字，僅依標題介紹，未提供配裝或成績"
+      ],
+      "written": "2026-12-16"
     }
   }
 }
