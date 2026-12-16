@@ -1,60 +1,60 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "missions": [
   {
    "place": "地下聯通道",
-   "reward": "影子",
-   "kind": "brand"
+   "reward": "裝配工",
+   "kind": "set"
   },
   {
    "place": "白橡木",
-   "reward": "奧提茲 : 修復",
+   "reward": "本影",
    "kind": "set"
   },
   {
    "place": "華盛頓飯店",
-   "reward": "女皇",
+   "reward": "索寇羅夫",
    "kind": "brand"
   },
   {
    "place": "貿易中心",
-   "reward": "核心力量",
+   "reward": "精密組裝",
    "kind": "set"
   },
   {
    "place": "聯邦緊急地堡",
-   "reward": "背包",
-   "kind": "slot"
+   "reward": "冷漠",
+   "kind": "brand"
   }
  ],
  "vendor": [
-  "輕機槍",
-  "槍套"
+  "手槍",
+  "背包"
  ],
  "english": [
   {
    "place": "Pathway Park",
-   "reward": "Grupo Sombra S.A."
+   "reward": "Rigger"
   },
   {
    "place": "Camp White Oak",
-   "reward": "Ortiz: Reficere"
+   "reward": "Umbra Initiative"
   },
   {
    "place": "Grand Washington Hotel",
-   "reward": "Empress International"
+   "reward": "Sokolov Concern"
   },
   {
    "place": "Jefferson Trade Center",
-   "reward": "Core Strength"
+   "reward": "Measured Assembly"
   },
   {
    "place": "Federal Emergency Bunker",
-   "reward": "Backpack"
+   "reward": "Lengmo"
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-15T11:11:06.939Z"
+ "fetchedAt": "2026-12-16T10:11:03.850Z"
 }
