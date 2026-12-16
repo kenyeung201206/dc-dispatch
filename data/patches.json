@@ -1,6 +1,24 @@
 {
   "patches": [
     {
+      "version": "Y8S4.1",
+      "title": "[TUY8S4.1] Polar Light Event, Central Park Updates & More",
+      "url": "https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/3uzDeXIWYA8ppeSIcmr0md/tuy8s41-polar-light-event-central-park-updates-more",
+      "publishedAt": "2026-12-16T03:45:00.000Z",
+      "sections": [
+        "Polar Light Event",
+        "Echoes Of Central Park Update",
+        "Stats And Resources Multiplier Events",
+        "Improvements And Fixes",
+        "One Time Offer",
+        "Season Pass Catalogue"
+      ],
+      "fixes": 11,
+      "knownIssues": 0,
+      "changes": [],
+      "itemId": "13wndri"
+    },
+    {
       "version": "Y8S3.3",
       "title": "[TUY8S3.3] Echoes of Central Park Launch, Crossplay Rollout, Conflict Improvements & More",
       "url": "https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/7L8TlD1Hv0XC1prOD8mdte/tuy8s33-echoes-of-central-park-launch-crossplay-rollout-conflict-improvements-more",

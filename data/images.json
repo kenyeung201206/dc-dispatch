@@ -540,6 +540,24 @@
       "tags": [
         "news"
       ]
+    },
+    {
+      "kind": "image",
+      "url": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/6Yvj5PSKoiavzxzPWotjv1/44dc2ee9a920c83680426cd07e8eaf62/-TD2-_News_-_-TUY8S4.1-_Polar_Light_Event__Central_Park_Updates___More_-_TCTD2_Polar_Light_Keyart.jpg?w=1600",
+      "alt_en": "Official image for \"[TUY8S4.1] Polar Light Event, Central Park Updates & More\"",
+      "alt_zhHant": "官方新聞圖片：[TUY8S4.1] Polar Light Event, Central Park Updates & More",
+      "license": "Official promotional image © Ubisoft Entertainment. Shown unmodified, with credit, on a private non-commercial site.",
+      "attribution": "Ubisoft",
+      "attributionUrl": "https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/3uzDeXIWYA8ppeSIcmr0md/tuy8s41-polar-light-event-central-park-updates-more",
+      "aiGenerated": false,
+      "id": "ubi-3uzDeXIWYA8ppeSIcmr0md",
+      "width": 1600,
+      "height": 900,
+      "urlSmall": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/6Yvj5PSKoiavzxzPWotjv1/44dc2ee9a920c83680426cd07e8eaf62/-TD2-_News_-_-TUY8S4.1-_Polar_Light_Event__Central_Park_Updates___More_-_TCTD2_Polar_Light_Keyart.jpg?w=640",
+      "widthSmall": 640,
+      "tags": [
+        "news"
+      ]
     }
   ],
   "sectionBanners": {
