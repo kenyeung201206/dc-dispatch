@@ -26326,6 +26326,82 @@
         "影片沒有其他說明文字，僅依標題介紹"
       ],
       "written": "2026-12-16"
+    },
+    "1vqdssi": {
+      "points": [
+        "創作者 ROGUE SCORPION 的影片：介紹一套針對傳奇難度 White Tusk 的 DPS 配裝，兼顧輸出與生存",
+        "說明指這套配裝走「打得重又撐得住」路線，不是純玻璃大砲",
+        "說明列出的面板數值見下表",
+        "裝備清單：Hollow Man Mask、Equalizer 胸甲（Obliterate）、Salvo Holster、Overlord Gloves、Fox's Prayer Kneepads、Ceska Backpack"
+      ],
+      "tables": [
+        {
+          "title": "配裝數值（依影片說明）",
+          "columns": [
+            "項目",
+            "數值"
+          ],
+          "rows": [
+            [
+              "護甲",
+              "130 萬"
+            ],
+            [
+              "對掩護外目標傷害",
+              "30% 以上"
+            ],
+            [
+              "對科技（Tech）目標傷害",
+              "+30%"
+            ],
+            [
+              "對生命值傷害",
+              "影片稱「極高」，未給數字"
+            ]
+          ]
+        },
+        {
+          "title": "裝備",
+          "columns": [
+            "部位",
+            "裝備"
+          ],
+          "rows": [
+            [
+              "面具",
+              "Hollow Man Mask"
+            ],
+            [
+              "胸甲",
+              "Equalizer（Obliterate）"
+            ],
+            [
+              "槍套",
+              "Salvo Holster"
+            ],
+            [
+              "手套",
+              "Overlord Gloves"
+            ],
+            [
+              "護膝",
+              "Fox's Prayer Kneepads"
+            ],
+            [
+              "背包",
+              "Ceska Backpack"
+            ]
+          ]
+        }
+      ],
+      "written": "2026-12-16"
+    },
+    "ituno5": {
+      "points": [
+        "影片介紹（依標題）：小豬玩遊戲的《全境封鎖 2》T4 傑佛遜貿易中心（Jefferson Trade Center）遊玩影片",
+        "影片沒有其他說明文字，僅依標題介紹"
+      ],
+      "written": "2026-12-16"
     }
   }
 }
