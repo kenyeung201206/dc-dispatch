@@ -1,60 +1,60 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "missions": [
   {
    "place": "地下聯通道",
-   "reward": "裝配工",
+   "reward": "打破平衡",
    "kind": "set"
   },
   {
    "place": "白橡木",
-   "reward": "本影",
+   "reward": "固線",
    "kind": "set"
   },
   {
    "place": "華盛頓飯店",
+   "reward": "手槍",
+   "kind": "weapon"
+  },
+  {
+   "place": "貿易中心",
    "reward": "索寇羅夫",
    "kind": "brand"
   },
   {
-   "place": "貿易中心",
-   "reward": "精密組裝",
-   "kind": "set"
-  },
-  {
    "place": "聯邦緊急地堡",
-   "reward": "冷漠",
+   "reward": "電力",
    "kind": "brand"
   }
  ],
  "vendor": [
   "手槍",
-  "背包"
+  "Chest Pieces"
  ],
  "english": [
   {
    "place": "Pathway Park",
-   "reward": "Rigger"
+   "reward": "Tipping Scales"
   },
   {
    "place": "Camp White Oak",
-   "reward": "Umbra Initiative"
+   "reward": "Hard Wired"
   },
   {
    "place": "Grand Washington Hotel",
-   "reward": "Sokolov Concern"
+   "reward": "Pistol"
   },
   {
    "place": "Jefferson Trade Center",
-   "reward": "Measured Assembly"
+   "reward": "Sokolov Concern"
   },
   {
    "place": "Federal Emergency Bunker",
-   "reward": "Lengmo"
+   "reward": "Electrique"
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-16T10:11:03.850Z"
+ "fetchedAt": "2026-12-17T08:32:43.346Z"
 }
