@@ -25,7 +25,9 @@
     "UgkxL5XqTm-0mZE4YJP64BZwZLHDOxR_LhoM",
     "Ugkx0SRjbD1TDgQnnERjK5Qtb5QPqUu_Sm4q",
     "UgkxAMWKT23TVPJKwbXvJHt_Y625bOo2O8lJ",
-    "UgkxkJuvnhSQYLIsaS4MLh5SrLNpsjexG_pR"
+    "UgkxkJuvnhSQYLIsaS4MLh5SrLNpsjexG_pR",
+    "UgkxKX2mojhUsMGna2XJhVcPKNi8q5pDnAGK",
+    "UgkxLjVt8KcnaAxkxM1oPbN6nz5tfeOQemrm"
   ],
   "creator": {
     "name": "灰帽特工 Gray Hat Agent",
@@ -289,6 +291,34 @@
     }
   ],
   "posts": [
+    {
+      "id": "post-5tfeoqemrm",
+      "title_zhHant": "維護警報⚠️",
+      "title_en": "維護警報⚠️",
+      "text_zhHant": "為了加載冬季更新，遊戲計劃於12月17日下午4:30分進行停機維護。 預計維護時長:5小時30分",
+      "text_en": "為了加載冬季更新，遊戲計劃於12月17日下午4:30分進行停機維護。 預計維護時長:5小時30分",
+      "category": "updates",
+      "publishedAt": "2026-12-16",
+      "link": "https://www.ubisoft.com/ja-jp/game/the-division/the-division-2/news-updates/3uzDeXIWYA8ppeSIcmr0md",
+      "postUrl": "https://www.youtube.com/post/UgkxLjVt8KcnaAxkxM1oPbN6nz5tfeOQemrm",
+      "seen": "2026-12-17",
+      "until": "2027-01-06",
+      "auto": true
+    },
+    {
+      "id": "post-i8q5pdnagk",
+      "title_zhHant": "維護警報⚠️",
+      "title_en": "維護警報⚠️",
+      "text_zhHant": "為了加載冬季更新，遊戲計劃於12月17日下午4:30分進行停機維護。 預計維護時長:5小時30分",
+      "text_en": "為了加載冬季更新，遊戲計劃於12月17日下午4:30分進行停機維護。 預計維護時長:5小時30分",
+      "category": "updates",
+      "publishedAt": "2026-12-16",
+      "link": "https://www.ubisoft.com/ja-jp/game/the-division/the-division-2/news-updates/3uzDeXIWYA8ppeSIcmr0md",
+      "postUrl": "https://www.youtube.com/post/UgkxKX2mojhUsMGna2XJhVcPKNi8q5pDnAGK",
+      "seen": "2026-12-17",
+      "until": "2027-01-06",
+      "auto": true
+    },
     {
       "id": "post-25boo2o8lj",
       "title_zhHant": "一年一度的全境封鎖生存節開始啦",
