@@ -44,20 +44,6 @@
    "note": "新增題材偏少：巴哈來源今次回傳 HTTP 403（疑似擋掉雲端 IP），影片來源多是只有閒聊、沒有說明的直播，寫手按規則略過（見 skipped-stories.json），這是正確行為。要補量需放寬來源或改巴哈抓取方式（可能要繞過封鎖），我不能自行處理，請在下次對話決定。"
   },
   {
-   "id": "202612031113-8",
-   "workflow": "Daily edition",
-   "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/47093422681",
-   "at": "2026-12-03T11:13:01.541Z",
-   "lastSeen": "2026-12-03T11:13:01.541Z",
-   "seen": 1,
-   "failedSteps": "Report problems",
-   "signature": "Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: duplicate Chinese title in 2026-12-03.json: \"全境封鎖2 新傳奇 觀點博物館\" on xnntqn, lcgu1r",
-   "log": "refresh\tReport problems\t﻿2026-12-03T11:12:45.9637296Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: duplicate Chinese title in 2026-12-03.json: \"全境封鎖2 新傳奇 觀點博物館\" on xnntqn, lcgu1r\n##[error]Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: duplicate Chinese title in 2026-12-03.json: \"全境封鎖2 新傳奇 觀點博物館\" on xnntqn, lcgu1r\n##[error]Process completed with exit code 1.",
-   "status": "fixed",
-   "attempts": 1,
-   "note": "同一頻道同標題的重複影片（lcgu1r 與 xnntqn），已將 lcgu1r 列入 skipped-stories 當重複略過；寫手指引 docs/BRIEF_WRITER.md 已加上此規則，check-duplicate-titles 已通過。"
-  },
-  {
    "id": "202612070112-9",
    "workflow": "Daily edition",
    "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/47727281848",
@@ -196,6 +182,19 @@
    "status": "fixed",
    "attempts": 1,
    "note": "連續三次出現同一個重複標題「維護警報⚠️」（創作者貼文標題相同）。之前只標為已修，其實沒有根治。現在 pipeline/creator-posts.ts 會替重複標題的貼文加上發布日期（例如「維護警報（11/12）」），並新增測試 tests/unit/duplicates.test.ts。若再出現，代表重複來自創作者貼文以外的來源，請再查。"
+  },
+  {
+   "id": "202612171924-15",
+   "workflow": "Daily edition",
+   "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/50137248481",
+   "at": "2026-12-17T19:24:10.194Z",
+   "lastSeen": "2026-12-17T19:24:10.194Z",
+   "seen": 1,
+   "failedSteps": "Report problems",
+   "signature": "NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-t",
+   "log": "refresh\tReport problems\t﻿2026-12-17T19:23:55.7222158Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-to-one\n##[error]NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-to-one\n##[error]Process completed with exit code 1.",
+   "status": "open",
+   "attempts": 0
   }
  ]
 }
