@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "editionNumber": 44,
-  "generatedAt": "2026-12-17T08:32:43.346Z",
+  "generatedAt": "2026-12-17T12:11:34.326Z",
   "meta": {
     "season_en": "Red Horizon",
     "season_zhHant": "Red Horizon 賽季",
@@ -17,7 +17,7 @@
       "title_orig": "[TUY8S4.1] Polar Light Event, Central Park Updates & More",
       "lang_orig": "en",
       "publishedAt": "2026-12-16T03:45:00.000Z",
-      "fetchedAt": "2026-12-17T08:32:43.346Z",
+      "fetchedAt": "2026-12-17T12:11:34.326Z",
       "category": "updates",
       "tags": [
         "title-update",
@@ -205,7 +205,7 @@
       "title_orig": "Winter Event 2026 Livestream",
       "lang_orig": "en",
       "publishedAt": "2026-12-11T17:00:11.000Z",
-      "fetchedAt": "2026-12-17T08:32:43.346Z",
+      "fetchedAt": "2026-12-17T12:11:34.326Z",
       "category": "missions",
       "tags": [
         "event"
@@ -224,6 +224,35 @@
       "status": "new"
     },
     {
+      "id": "wvmruw",
+      "sourceId": "youtube",
+      "sourceName": "Charles",
+      "sourceUrl": "https://www.youtube.com/watch?v=wsmGHVyDPyE",
+      "title_orig": "POLAR LIGHT: LETZTE INFOS & PATCH NOTES! Dazu kommen neue KERN-SCHEMATA! | The Division 2 Deutsch",
+      "lang_orig": "en",
+      "publishedAt": "2026-12-17T08:30:23.000Z",
+      "fetchedAt": "2026-12-17T12:11:34.326Z",
+      "category": "updates",
+      "tags": [
+        "event",
+        "pvp",
+        "video"
+      ],
+      "importance": 63,
+      "confidence": "community",
+      "headline_en": "POLAR LIGHT: LETZTE INFOS & PATCH NOTES! Dazu kommen neue KERN-SCHEMATA! | The Division 2 Deutsch",
+      "headline_zhHant": "pending",
+      "summary_en": "*POLAR LIGHT – LETZTE INFOS, PATCH NOTES & NEUE KERN-SCHEMATA!* Das Polar-Light-Event in The Division 2 steht an!",
+      "summary_zhHant": "pending",
+      "summaryKind": "extract",
+      "alsoReportedBy": [],
+      "media": [],
+      "videoId": "wsmGHVyDPyE",
+      "relatedIds": [],
+      "firstSeenAt": "2026-12-17T12:11:34.326Z",
+      "status": "new"
+    },
+    {
       "id": "1qaqevl",
       "sourceId": "ubisoft-en",
       "sourceName": "Ubisoft",
@@ -231,7 +260,7 @@
       "title_orig": "Survive Fest Returns",
       "lang_orig": "en",
       "publishedAt": "2026-12-08T16:45:00.000Z",
-      "fetchedAt": "2026-12-17T08:32:43.346Z",
+      "fetchedAt": "2026-12-17T12:11:34.326Z",
       "category": "missions",
       "tags": [
         "event"
@@ -366,6 +395,60 @@
       "status": "new"
     },
     {
+      "id": "1g5cfs5",
+      "sourceId": "youtube",
+      "sourceName": "Joker Farina",
+      "sourceUrl": "https://www.youtube.com/watch?v=80clUvDBT3g",
+      "title_orig": "THE DIVISION 2 | PATCH NOTES: EVENTO POLAR CENTRAL PARK + QUANTUM DE VOLTA!?!",
+      "lang_orig": "en",
+      "publishedAt": "2026-12-16T19:09:31.000Z",
+      "fetchedAt": "2026-12-17T12:11:34.326Z",
+      "category": "updates",
+      "tags": [
+        "video"
+      ],
+      "importance": 56,
+      "confidence": "community",
+      "headline_en": "THE DIVISION 2 | PATCH NOTES: EVENTO POLAR CENTRAL PARK + QUANTUM DE VOLTA!?!",
+      "headline_zhHant": "pending",
+      "summary_en": "🔥 THE DIVISION 2 | ARMAS FORTES, BUILDS META E DICAS DE ENDGAME Seja bem-vindo ao canal!",
+      "summary_zhHant": "pending",
+      "summaryKind": "extract",
+      "alsoReportedBy": [],
+      "media": [],
+      "videoId": "80clUvDBT3g",
+      "relatedIds": [],
+      "firstSeenAt": "2026-12-17T12:11:34.326Z",
+      "status": "new"
+    },
+    {
+      "id": "4u87g2",
+      "sourceId": "youtube",
+      "sourceName": "たまねぎ村長",
+      "sourceUrl": "https://www.youtube.com/watch?v=YxsNjdScdG0",
+      "title_orig": "Division 2 お散歩ディビジョン！のんびりと。本日メンテ17時30分～5時間30分程度",
+      "lang_orig": "zh",
+      "publishedAt": "2026-12-17T06:36:53.000Z",
+      "fetchedAt": "2026-12-17T12:11:34.326Z",
+      "category": "community",
+      "tags": [
+        "video"
+      ],
+      "importance": 56,
+      "confidence": "community",
+      "headline_en": "pending",
+      "headline_zhHant": "Division 2 お散歩ディビジョン！のんびりと。本日メンテ17時30分～5時間30分程度",
+      "summary_en": "pending",
+      "summary_zhHant": "Division 2 お散歩ディビジョン！のんびりと。本日メンテ17時30分～5時間30分程度",
+      "summaryKind": "extract",
+      "alsoReportedBy": [],
+      "media": [],
+      "videoId": "YxsNjdScdG0",
+      "relatedIds": [],
+      "firstSeenAt": "2026-12-17T12:11:34.326Z",
+      "status": "new"
+    },
+    {
       "id": "3p9a9k",
       "sourceId": "youtube",
       "sourceName": "B站森牧阳",
@@ -476,30 +559,6 @@
       "status": "new"
     },
     {
-      "id": "1iml2mz",
-      "sourceId": "bahamut",
-      "sourceName": "巴哈姆特 全境封鎖板",
-      "sourceUrl": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32962",
-      "title_orig": "【情報】關機維護公告 - 2026/12/17(四) (Y8S4.1 冬季極光活動)",
-      "lang_orig": "zh",
-      "publishedAt": "2026-12-16T17:32:43.346Z",
-      "fetchedAt": "2026-12-17T08:32:43.346Z",
-      "category": "updates",
-      "tags": [],
-      "importance": 51,
-      "confidence": "community",
-      "headline_en": "pending",
-      "headline_zhHant": "【情報】關機維護公告 - 2026/12/17(四) (Y8S4.1 冬季極光活動)",
-      "summary_en": "pending",
-      "summary_zhHant": "關機維護時間：2026 年 12 月 17 日 16:30 開始維護 預計維護 5 小時 30 分鐘 做好準備，氣溫即將…",
-      "summaryKind": "extract",
-      "alsoReportedBy": [],
-      "media": [],
-      "relatedIds": [],
-      "firstSeenAt": "2026-12-17T08:32:43.346Z",
-      "status": "new"
-    },
-    {
       "id": "ye9j16",
       "sourceId": "youtube",
       "sourceName": "小豬玩遊戲",
@@ -527,6 +586,30 @@
       "status": "new"
     },
     {
+      "id": "1iml2mz",
+      "sourceId": "bahamut",
+      "sourceName": "巴哈姆特 全境封鎖板",
+      "sourceUrl": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32962",
+      "title_orig": "【情報】關機維護公告 - 2026/12/17(四) (Y8S4.1 冬季極光活動)",
+      "lang_orig": "zh",
+      "publishedAt": "2026-12-16T17:11:34.326Z",
+      "fetchedAt": "2026-12-17T12:11:34.326Z",
+      "category": "updates",
+      "tags": [],
+      "importance": 50,
+      "confidence": "community",
+      "headline_en": "pending",
+      "headline_zhHant": "【情報】關機維護公告 - 2026/12/17(四) (Y8S4.1 冬季極光活動)",
+      "summary_en": "pending",
+      "summary_zhHant": "關機維護時間：2026 年 12 月 17 日 16:30 開始維護 預計維護 5 小時 30 分鐘 做好準備，氣溫即將…",
+      "summaryKind": "extract",
+      "alsoReportedBy": [],
+      "media": [],
+      "relatedIds": [],
+      "firstSeenAt": "2026-12-17T08:32:43.346Z",
+      "status": "new"
+    },
+    {
       "id": "10tiq89",
       "sourceId": "bahamut",
       "sourceName": "巴哈姆特 全境封鎖板",
@@ -534,7 +617,7 @@
       "title_orig": "【心得】2026年入坑新手和回鍋特工需要注意的事項 // 老手請直接忽略~~",
       "lang_orig": "zh",
       "publishedAt": "2026-12-16T13:14:00.000Z",
-      "fetchedAt": "2026-12-17T08:32:43.346Z",
+      "fetchedAt": "2026-12-17T12:11:34.326Z",
       "category": "builds",
       "tags": [],
       "importance": 50,
@@ -558,7 +641,7 @@
       "title_orig": "【心得】《全境封鎖2》玩家戰績查詢工具SHD-Audit分享（支援跨平台查詢）",
       "lang_orig": "zh",
       "publishedAt": "2026-12-16T09:52:00.000Z",
-      "fetchedAt": "2026-12-17T08:32:43.346Z",
+      "fetchedAt": "2026-12-17T12:11:34.326Z",
       "category": "builds",
       "tags": [],
       "importance": 50,
@@ -582,7 +665,7 @@
       "title_orig": "維護警報⚠️",
       "lang_orig": "zh",
       "publishedAt": "2026-12-16T00:00:00Z",
-      "fetchedAt": "2026-12-17T08:32:43.346Z",
+      "fetchedAt": "2026-12-17T12:11:34.326Z",
       "category": "updates",
       "tags": [
         "creator"
@@ -608,7 +691,7 @@
       "title_orig": "維護警報⚠️",
       "lang_orig": "zh",
       "publishedAt": "2026-12-16T00:00:00Z",
-      "fetchedAt": "2026-12-17T08:32:43.346Z",
+      "fetchedAt": "2026-12-17T12:11:34.326Z",
       "category": "updates",
       "tags": [
         "creator"
@@ -634,7 +717,7 @@
       "title_orig": "The Division 2: Spearfall Season Launch Twitch Drops",
       "lang_orig": "en",
       "publishedAt": "2026-11-26T17:00:00.000Z",
-      "fetchedAt": "2026-12-17T08:32:43.346Z",
+      "fetchedAt": "2026-12-17T12:11:34.326Z",
       "category": "community",
       "tags": [
         "twitch-drops",
@@ -663,7 +746,7 @@
       "title_orig": "Y8S4 獵捕偵查任務 4",
       "lang_orig": "zh",
       "publishedAt": "2026-12-15T00:00:00Z",
-      "fetchedAt": "2026-12-17T08:32:43.346Z",
+      "fetchedAt": "2026-12-17T12:11:34.326Z",
       "category": "missions",
       "tags": [
         "creator"
@@ -724,7 +807,7 @@
       "title_orig": "【心得】Y8S4 高續戰菁防突襲 配裝分享 單刷傳奇華盛頓飯店 22:27",
       "lang_orig": "zh",
       "publishedAt": "2026-12-13T02:35:00.000Z",
-      "fetchedAt": "2026-12-17T08:32:43.346Z",
+      "fetchedAt": "2026-12-17T12:11:34.326Z",
       "category": "updates",
       "tags": [],
       "importance": 43,
@@ -748,10 +831,10 @@
       "title_orig": "【心得】Y8S4 獲得額外原型天賦熵轉的方法 12/13更新",
       "lang_orig": "zh",
       "publishedAt": "2026-12-12T11:16:00.000Z",
-      "fetchedAt": "2026-12-17T08:32:43.346Z",
+      "fetchedAt": "2026-12-17T12:11:34.326Z",
       "category": "updates",
       "tags": [],
-      "importance": 42,
+      "importance": 41,
       "confidence": "community",
       "headline_en": "pending",
       "headline_zhHant": "【心得】Y8S4 獲得額外原型天賦熵轉的方法 12/13更新",
@@ -772,7 +855,7 @@
       "title_orig": "【心得】Y8S4 單刷傳奇/T4副本 配裝分享 12/10更新 T4副本實戰",
       "lang_orig": "zh",
       "publishedAt": "2026-12-11T01:15:00.000Z",
-      "fetchedAt": "2026-12-17T08:32:43.346Z",
+      "fetchedAt": "2026-12-17T12:11:34.326Z",
       "category": "updates",
       "tags": [],
       "importance": 38,
@@ -786,30 +869,6 @@
       "media": [],
       "relatedIds": [],
       "firstSeenAt": "2026-12-09T11:11:13.052Z",
-      "status": "new"
-    },
-    {
-      "id": "1k0m8lt",
-      "sourceId": "bahamut",
-      "sourceName": "巴哈姆特 全境封鎖板",
-      "sourceUrl": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32955",
-      "title_orig": "【情報】Survive Fest Returns 生存祭回歸 公告翻譯",
-      "lang_orig": "zh",
-      "publishedAt": "2026-12-08T19:18:00.000Z",
-      "fetchedAt": "2026-12-17T08:32:43.346Z",
-      "category": "updates",
-      "tags": [],
-      "importance": 34,
-      "confidence": "community",
-      "headline_en": "pending",
-      "headline_zhHant": "【情報】Survive Fest Returns 生存祭回歸 公告翻譯",
-      "summary_en": "pending",
-      "summary_zhHant": "以下為機翻並由筆者稍微潤飾過 原文公告 生存祭再度回歸生存祭 將於 12 月 10 日至 15 日再度登場。",
-      "summaryKind": "extract",
-      "alsoReportedBy": [],
-      "media": [],
-      "relatedIds": [],
-      "firstSeenAt": "2026-12-09T03:11:13.964Z",
       "status": "new"
     },
     {
@@ -846,6 +905,30 @@
         "riskNote_en": "Known issue listed by Ubisoft. No workaround yet.",
         "riskNote_zhHant": "pending"
       }
+    },
+    {
+      "id": "1k0m8lt",
+      "sourceId": "bahamut",
+      "sourceName": "巴哈姆特 全境封鎖板",
+      "sourceUrl": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32955",
+      "title_orig": "【情報】Survive Fest Returns 生存祭回歸 公告翻譯",
+      "lang_orig": "zh",
+      "publishedAt": "2026-12-08T19:18:00.000Z",
+      "fetchedAt": "2026-12-17T12:11:34.326Z",
+      "category": "updates",
+      "tags": [],
+      "importance": 33,
+      "confidence": "community",
+      "headline_en": "pending",
+      "headline_zhHant": "【情報】Survive Fest Returns 生存祭回歸 公告翻譯",
+      "summary_en": "pending",
+      "summary_zhHant": "以下為機翻並由筆者稍微潤飾過 原文公告 生存祭再度回歸生存祭 將於 12 月 10 日至 15 日再度登場。",
+      "summaryKind": "extract",
+      "alsoReportedBy": [],
+      "media": [],
+      "relatedIds": [],
+      "firstSeenAt": "2026-12-09T03:11:13.964Z",
+      "status": "new"
     },
     {
       "id": "y6mkzc",
@@ -925,7 +1008,7 @@
       "title_orig": "【情報】【已開機】關機維護公告 - 2026/12/07(一)",
       "lang_orig": "zh",
       "publishedAt": "2026-12-07T13:27:00.000Z",
-      "fetchedAt": "2026-12-17T08:32:43.346Z",
+      "fetchedAt": "2026-12-17T12:11:34.326Z",
       "category": "updates",
       "tags": [],
       "importance": 31,
@@ -939,30 +1022,6 @@
       "media": [],
       "relatedIds": [],
       "firstSeenAt": "2026-12-06T21:11:18.956Z",
-      "status": "new"
-    },
-    {
-      "id": "1jqmmwu",
-      "sourceId": "bahamut",
-      "sourceName": "巴哈姆特 全境封鎖板",
-      "sourceUrl": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32954",
-      "title_orig": "【心得】Y8S4 玩一周心得",
-      "lang_orig": "zh",
-      "publishedAt": "2026-12-07T09:28:00.000Z",
-      "fetchedAt": "2026-12-17T08:32:43.346Z",
-      "category": "updates",
-      "tags": [],
-      "importance": 31,
-      "confidence": "community",
-      "headline_en": "pending",
-      "headline_zhHant": "【心得】Y8S4 玩一周心得",
-      "summary_en": "pending",
-      "summary_zhHant": "原型武器裝備 設計圖對已經刷滿裝的玩家.沒太大 影響. 我沒特別收集設計圖 新傳奇/T4 的\"單刷\"難度提高. 全火 跟…",
-      "summaryKind": "extract",
-      "alsoReportedBy": [],
-      "media": [],
-      "relatedIds": [],
-      "firstSeenAt": "2026-12-07T15:35:05.030Z",
       "status": "new"
     },
     {
@@ -999,6 +1058,30 @@
         "riskNote_en": "Known issue listed by Ubisoft. No workaround yet.",
         "riskNote_zhHant": "pending"
       }
+    },
+    {
+      "id": "1jqmmwu",
+      "sourceId": "bahamut",
+      "sourceName": "巴哈姆特 全境封鎖板",
+      "sourceUrl": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32954",
+      "title_orig": "【心得】Y8S4 玩一周心得",
+      "lang_orig": "zh",
+      "publishedAt": "2026-12-07T09:28:00.000Z",
+      "fetchedAt": "2026-12-17T12:11:34.326Z",
+      "category": "updates",
+      "tags": [],
+      "importance": 30,
+      "confidence": "community",
+      "headline_en": "pending",
+      "headline_zhHant": "【心得】Y8S4 玩一周心得",
+      "summary_en": "pending",
+      "summary_zhHant": "原型武器裝備 設計圖對已經刷滿裝的玩家.沒太大 影響. 我沒特別收集設計圖 新傳奇/T4 的\"單刷\"難度提高. 全火 跟…",
+      "summaryKind": "extract",
+      "alsoReportedBy": [],
+      "media": [],
+      "relatedIds": [],
+      "firstSeenAt": "2026-12-07T15:35:05.030Z",
+      "status": "new"
     },
     {
       "id": "1blg61e",
@@ -1183,7 +1266,7 @@
       "title_orig": "【心得】貼臉打傳奇：99%減傷+無限彈藥+5%回甲（更新：野團傳奇動物園）",
       "lang_orig": "zh",
       "publishedAt": "2026-12-04T17:07:00.000Z",
-      "fetchedAt": "2026-12-17T08:32:43.346Z",
+      "fetchedAt": "2026-12-17T12:11:34.326Z",
       "category": "updates",
       "tags": [],
       "importance": 25,
@@ -1312,7 +1395,7 @@
       "title_orig": "【情報】TU30 / Y8S4 Spearfall 戰矛殞落 Patchnote翻譯 | 裝備平衡性更新 | 資深特工獎勵 | 原型設計圖",
       "lang_orig": "zh",
       "publishedAt": "2026-11-28T11:52:00.000Z",
-      "fetchedAt": "2026-12-17T08:32:43.346Z",
+      "fetchedAt": "2026-12-17T12:11:34.326Z",
       "category": "updates",
       "tags": [],
       "importance": 22,
@@ -1326,54 +1409,6 @@
       "media": [],
       "relatedIds": [],
       "firstSeenAt": "2026-11-27T09:07:28.791Z",
-      "status": "new"
-    },
-    {
-      "id": "1id3g1n",
-      "sourceId": "bahamut",
-      "sourceName": "巴哈姆特 全境封鎖板",
-      "sourceUrl": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32913",
-      "title_orig": "【情報】*劇透注意* Y8S4/TU30 獵捕行動 Spearfall 戰矛殞落 偵查任務 每週統整",
-      "lang_orig": "zh",
-      "publishedAt": "2026-11-26T09:59:00.000Z",
-      "fetchedAt": "2026-12-17T08:32:43.346Z",
-      "category": "updates",
-      "tags": [],
-      "importance": 22,
-      "confidence": "community",
-      "headline_en": "pending",
-      "headline_zhHant": "【情報】*劇透注意* Y8S4/TU30 獵捕行動 Spearfall 戰矛殞落 偵查任務 每週統整",
-      "summary_en": "pending",
-      "summary_zhHant": "【情報】*劇透注意* Y8S4/TU30 獵捕行動 Spearfall 戰矛殞落 偵查任務 每週統整",
-      "summaryKind": "extract",
-      "alsoReportedBy": [],
-      "media": [],
-      "relatedIds": [],
-      "firstSeenAt": "2026-11-27T09:07:28.791Z",
-      "status": "new"
-    },
-    {
-      "id": "fsjj4j",
-      "sourceId": "bahamut",
-      "sourceName": "巴哈姆特 全境封鎖板",
-      "sourceUrl": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32926",
-      "title_orig": "【攻略】全境封鎖2_SOLO傳奇華盛頓大飯店_6紅完美效率第一庇護坦_58m31s",
-      "lang_orig": "zh",
-      "publishedAt": "2026-12-01T09:26:00.000Z",
-      "fetchedAt": "2026-12-17T08:32:43.346Z",
-      "category": "builds",
-      "tags": [],
-      "importance": 22,
-      "confidence": "community",
-      "headline_en": "pending",
-      "headline_zhHant": "【攻略】全境封鎖2_SOLO傳奇華盛頓大飯店_6紅完美效率第一庇護坦_58m31s",
-      "summary_en": "pending",
-      "summary_zhHant": "Y8S4套裝操作: 68%準確度 庇護提升了30%生命值&減傷能力容錯率更加提高 此套裝在T10團隊也是能打的團隊向會建…",
-      "summaryKind": "extract",
-      "alsoReportedBy": [],
-      "media": [],
-      "relatedIds": [],
-      "firstSeenAt": "2026-12-01T13:14:23.432Z",
       "status": "new"
     },
     {
@@ -1626,22 +1661,22 @@
     {
       "sourceId": "steam-news",
       "ok": true,
-      "checkedAt": "2026-12-17T08:32:43.346Z"
+      "checkedAt": "2026-12-17T12:11:34.326Z"
     },
     {
       "sourceId": "ubisoft-en",
       "ok": true,
-      "checkedAt": "2026-12-17T08:32:43.346Z"
+      "checkedAt": "2026-12-17T12:11:34.326Z"
     },
     {
       "sourceId": "ubisoft-zh-tw",
       "ok": true,
-      "checkedAt": "2026-12-17T08:32:43.346Z"
+      "checkedAt": "2026-12-17T12:11:34.326Z"
     },
     {
       "sourceId": "bahamut",
       "ok": true,
-      "checkedAt": "2026-12-17T08:32:43.346Z"
+      "checkedAt": "2026-12-17T12:11:34.326Z"
     }
   ]
 }
