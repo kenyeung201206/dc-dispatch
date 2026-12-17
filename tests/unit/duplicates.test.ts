@@ -25,3 +25,16 @@ describe('safe-mode report names the duplicate check', async () => {
     expect(failedChecks('FAIL duplicate Chinese title in 2026-11-16.json: "X" on a, b\nEach story needs its own title')).toEqual(['duplicate Chinese title in 2026-11-16.json: "X" on a, b']);
   });
 });
+
+describe('creator posts that reuse a title get their date (2026-12-17 「維護警報⚠️」)', async () => {
+  const { creatorPostStories } = await import('../../pipeline/creator-posts.ts');
+  it('makes every creator story title unique', () => {
+    const post = (id: string, date: string, title: string) => ({ id, title_zhHant: title, title_en: title, text_zhHant: '內容', text_en: 'x', category: 'updates', publishedAt: date, postUrl: `https://www.youtube.com/post/${id}`, seen: date, until: '2099-01-01' });
+    const raw = { knownPostIds: [], creator: { name: 'x', channelUrl: 'https://www.youtube.com/@x', postsUrl: 'https://www.youtube.com/@x/posts' }, series: [], posts: [post('a1', '2026-12-16', '維護警報⚠️'), post('b2', '2026-12-16', '維護警報⚠️'), post('c3', '2026-12-16', '別的標題')] };
+    const stories = creatorPostStories(raw, new Date('2026-12-17T00:00:00Z'));
+    const titles = stories.map((s) => s.headline_zhHant);
+    expect(new Set(titles).size).toBe(3);
+    expect(titles).toContain('別的標題');
+    expect(duplicateTitles(stories, {})).toEqual([]);
+  });
+});

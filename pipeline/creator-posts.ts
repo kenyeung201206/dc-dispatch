@@ -51,7 +51,7 @@ export function creatorPostStories(raw: unknown, now: Date): Item[] {
         return item;
       }),
   );
-  return [...missions, ...data.posts
+  const posts: Item[] = data.posts
     .filter((p) => p.until >= today && now.getTime() - Date.parse(`${p.publishedAt}T00:00:00Z`) <= FRESH_DAYS * DAY)
     .map((p) => {
       const url = p.postUrl ?? data.creator.postsUrl;
@@ -80,5 +80,25 @@ export function creatorPostStories(raw: unknown, now: Date): Item[] {
       };
       item.importance = score(item, 0, now);
       return item;
-    })];
+    });
+  return [...missions, ...distinctHeadlines(posts)];
+}
+
+/**
+ * Creator posts often reuse a title ("維護警報" for every maintenance). Readers see that as one topic posted twice and
+ * check-duplicate-titles fails (2026-12-17, three robot runs), so repeats get their post date: 「維護警報（11/12）」.
+ */
+export function distinctHeadlines(items: Item[]): Item[] {
+  const count = new Map<string, number>();
+  for (const i of items) count.set(i.headline_zhHant, (count.get(i.headline_zhHant) ?? 0) + 1);
+  const used = new Set<string>();
+  return items.map((i) => {
+    if ((count.get(i.headline_zhHant) ?? 0) < 2) return i;
+    const [, m, d] = i.publishedAt.slice(0, 10).split('-');
+    const base = `${i.headline_zhHant}（${Number(m)}/${Number(d)}）`;
+    let title = base;
+    for (let n = 2; used.has(title); n++) title = `${base.slice(0, -1)} ${n}）`;
+    used.add(title);
+    return { ...i, headline_zhHant: title };
+  });
 }
