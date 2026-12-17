@@ -193,8 +193,9 @@
    "failedSteps": "Report problems",
    "signature": "NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-t",
    "log": "refresh\tReport problems\t﻿2026-12-17T19:23:55.7222158Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-to-one\n##[error]NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-to-one\n##[error]Process completed with exit code 1.",
-   "status": "open",
-   "attempts": 0
+   "status": "fixed",
+   "attempts": 1,
+   "note": "Cannot reproduce on current main: i18n/tests all pass. The failing run held a fresh, unpublished edition (new exotic/patch without Chinese) that was never committed; the site kept the last good edition. Robot restarted by self-repair; if the same check fails again it will be recorded as a new problem."
   }
  ]
 }
