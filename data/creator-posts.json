@@ -27,7 +27,8 @@
     "UgkxAMWKT23TVPJKwbXvJHt_Y625bOo2O8lJ",
     "UgkxkJuvnhSQYLIsaS4MLh5SrLNpsjexG_pR",
     "UgkxKX2mojhUsMGna2XJhVcPKNi8q5pDnAGK",
-    "UgkxLjVt8KcnaAxkxM1oPbN6nz5tfeOQemrm"
+    "UgkxLjVt8KcnaAxkxM1oPbN6nz5tfeOQemrm",
+    "UgkxyQkoRCd52xQv0W-lwnv1MuiMc-lpCsSb"
   ],
   "creator": {
     "name": "灰帽特工 Gray Hat Agent",
@@ -291,6 +292,19 @@
     }
   ],
   "posts": [
+    {
+      "id": "post-imc-lpcssb",
+      "title_zhHant": "「極光活動」（Polar Light Event）Twitch Drops 現已",
+      "title_en": "「極光活動」（Polar Light Event）Twitch Drops 現已",
+      "text_zhHant": "「極光活動」（Polar Light Event）Twitch Drops 現已",
+      "text_en": "「極光活動」（Polar Light Event）Twitch Drops 現已",
+      "category": "community",
+      "publishedAt": "2026-12-17",
+      "postUrl": "https://www.youtube.com/post/UgkxyQkoRCd52xQv0W-lwnv1MuiMc-lpCsSb",
+      "seen": "2026-12-17",
+      "until": "2027-01-07",
+      "auto": true
+    },
     {
       "id": "post-5tfeoqemrm",
       "title_zhHant": "維護警報⚠️",

@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-17T12:11:34.326Z",
+  "updatedAt": "2026-12-17T16:11:17.589Z",
   "topics": [
+    {
+      "id": "32965",
+      "tag": "問題",
+      "title": "【問題】請問現在純電工配裝還有搞頭嗎？",
+      "url": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32965",
+      "replies": 18,
+      "views": 460,
+      "lastReplyAt": "2026-12-17T16:02:17.589Z"
+    },
     {
       "id": "32960",
       "tag": "討論",
@@ -16,17 +25,8 @@
       "title": "【問題】本季探索4的4個項目要怎麼穩定觸發？",
       "url": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32958",
       "replies": 12,
-      "views": 890,
-      "lastReplyAt": "2026-12-17T09:11:34.326Z"
-    },
-    {
-      "id": "32964",
-      "tag": "問題",
-      "title": "【問題】請問全境2是不是在維修？",
-      "url": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32964",
-      "replies": 1,
-      "views": 0,
-      "lastReplyAt": "2026-12-17T12:09:34.326Z"
+      "views": 951,
+      "lastReplyAt": "2026-12-17T08:28:00.000Z"
     }
   ]
 }
