@@ -1,29 +1,29 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "missions": [
   {
    "place": "地下聯通道",
+   "reward": "哈布斯堡",
+   "kind": "brand"
+  },
+  {
+   "place": "白橡木",
    "reward": "打破平衡",
    "kind": "set"
   },
   {
-   "place": "白橡木",
-   "reward": "固線",
-   "kind": "set"
-  },
-  {
    "place": "華盛頓飯店",
-   "reward": "手槍",
-   "kind": "weapon"
+   "reward": "李希特",
+   "kind": "brand"
   },
   {
    "place": "貿易中心",
-   "reward": "索寇羅夫",
+   "reward": "戈蘭",
    "kind": "brand"
   },
   {
    "place": "聯邦緊急地堡",
-   "reward": "電力",
+   "reward": "Legatus S.p.A.",
    "kind": "brand"
   }
  ],
@@ -34,27 +34,27 @@
  "english": [
   {
    "place": "Pathway Park",
-   "reward": "Tipping Scales"
+   "reward": "Habsburg Guard"
   },
   {
    "place": "Camp White Oak",
-   "reward": "Hard Wired"
+   "reward": "Tipping Scales"
   },
   {
    "place": "Grand Washington Hotel",
-   "reward": "Pistol"
+   "reward": "Richter & Kaiser GmbH"
   },
   {
    "place": "Jefferson Trade Center",
-   "reward": "Sokolov Concern"
+   "reward": "Golan Gear Ltd"
   },
   {
    "place": "Federal Emergency Bunker",
-   "reward": "Electrique"
+   "reward": "Legatus S.p.A."
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-17T08:32:43.346Z"
+ "fetchedAt": "2026-12-18T14:58:11.397Z"
 }
