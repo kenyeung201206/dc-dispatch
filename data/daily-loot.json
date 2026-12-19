@@ -1,60 +1,60 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "missions": [
   {
    "place": "地下聯通道",
-   "reward": "哈布斯堡",
-   "kind": "brand"
-  },
-  {
-   "place": "白橡木",
-   "reward": "打破平衡",
+   "reward": "未來主動權",
    "kind": "set"
   },
   {
+   "place": "白橡木",
+   "reward": "步槍",
+   "kind": "weapon"
+  },
+  {
    "place": "華盛頓飯店",
-   "reward": "李希特",
+   "reward": "Legatus S.p.A.",
    "kind": "brand"
   },
   {
    "place": "貿易中心",
-   "reward": "戈蘭",
-   "kind": "brand"
+   "reward": "臨界點",
+   "kind": "set"
   },
   {
    "place": "聯邦緊急地堡",
-   "reward": "Legatus S.p.A.",
-   "kind": "brand"
+   "reward": "突擊步槍",
+   "kind": "weapon"
   }
  ],
  "vendor": [
   "手槍",
-  "Chest Pieces"
+  "護膝"
  ],
  "english": [
   {
    "place": "Pathway Park",
-   "reward": "Habsburg Guard"
+   "reward": "Future Initiative"
   },
   {
    "place": "Camp White Oak",
-   "reward": "Tipping Scales"
+   "reward": "Rifle"
   },
   {
    "place": "Grand Washington Hotel",
-   "reward": "Richter & Kaiser GmbH"
+   "reward": "Legatus S.p.A."
   },
   {
    "place": "Jefferson Trade Center",
-   "reward": "Golan Gear Ltd"
+   "reward": "Breaking Point"
   },
   {
    "place": "Federal Emergency Bunker",
-   "reward": "Legatus S.p.A."
+   "reward": "Assault Rifle"
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-18T14:58:11.397Z"
+ "fetchedAt": "2026-12-19T14:04:47.814Z"
 }
