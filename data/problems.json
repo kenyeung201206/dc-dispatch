@@ -214,13 +214,13 @@
   {
    "id": "202612172117-16",
    "workflow": "Daily edition",
-   "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/50693020338",
+   "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/50695865994",
    "at": "2026-12-17T21:17:58.851Z",
-   "lastSeen": "2026-12-20T23:12:48.164Z",
-   "seen": 69,
+   "lastSeen": "2026-12-20T23:41:18.346Z",
+   "seen": 70,
    "failedSteps": "Report problems",
    "signature": "NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-t",
-   "log": "refresh\tReport problems\t﻿2026-12-20T23:12:29.9193417Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-to-one\n##[error]NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-to-one\n##[error]Process completed with exit code 1.",
+   "log": "refresh\tReport problems\t﻿2026-12-20T23:40:42.7380163Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-to-one\n##[error]NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-to-one\n##[error]Process completed with exit code 1.",
    "status": "needs-owner",
    "attempts": 1,
    "note": "同一個檢查（zh.test.ts：新的特殊裝備／更新檔缺少中文名或更新條目數不一致）已是第三次在機械人運行時失敗，每次現行 main 都通過，所以失敗的是機械人當時抓到、尚未發布的新資料。我無法憑空猜中文名（規則禁止），請在下次工作時於機械人日誌找出是哪個新特殊裝備／更新檔，確認官方繁中或巴哈名稱後加入 data/translations.zh.json。網站仍保留上一個良好版本。"
