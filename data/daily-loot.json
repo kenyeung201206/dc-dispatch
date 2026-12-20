@@ -1,60 +1,60 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "missions": [
   {
    "place": "地下聯通道",
-   "reward": "未來主動權",
+   "reward": "Concentrated Company",
    "kind": "set"
   },
   {
    "place": "白橡木",
-   "reward": "步槍",
-   "kind": "weapon"
+   "reward": "獵人怒火",
+   "kind": "set"
   },
   {
    "place": "華盛頓飯店",
-   "reward": "Legatus S.p.A.",
+   "reward": "冷漠",
    "kind": "brand"
   },
   {
    "place": "貿易中心",
-   "reward": "臨界點",
-   "kind": "set"
+   "reward": "特種合金",
+   "kind": "brand"
   },
   {
    "place": "聯邦緊急地堡",
-   "reward": "突擊步槍",
-   "kind": "weapon"
+   "reward": "護膝",
+   "kind": "slot"
   }
  ],
  "vendor": [
-  "手槍",
-  "護膝"
+  "霰彈槍",
+  "Chest Pieces"
  ],
  "english": [
   {
    "place": "Pathway Park",
-   "reward": "Future Initiative"
+   "reward": "Concentrated Company"
   },
   {
    "place": "Camp White Oak",
-   "reward": "Rifle"
+   "reward": "Hunters Fury"
   },
   {
    "place": "Grand Washington Hotel",
-   "reward": "Legatus S.p.A."
+   "reward": "Lengmo"
   },
   {
    "place": "Jefferson Trade Center",
-   "reward": "Breaking Point"
+   "reward": "Unit Alloys"
   },
   {
    "place": "Federal Emergency Bunker",
-   "reward": "Assault Rifle"
+   "reward": "Kneepad"
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-19T14:04:47.814Z"
+ "fetchedAt": "2026-12-20T14:27:27.569Z"
 }
