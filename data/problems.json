@@ -44,34 +44,6 @@
    "note": "新增題材偏少：巴哈來源今次回傳 HTTP 403（疑似擋掉雲端 IP），影片來源多是只有閒聊、沒有說明的直播，寫手按規則略過（見 skipped-stories.json），這是正確行為。要補量需放寬來源或改巴哈抓取方式（可能要繞過封鎖），我不能自行處理，請在下次對話決定。"
   },
   {
-   "id": "202612070112-9",
-   "workflow": "Daily edition",
-   "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/47727281848",
-   "at": "2026-12-07T01:12:21.786Z",
-   "lastSeen": "2026-12-07T01:12:21.786Z",
-   "seen": 1,
-   "failedSteps": "Report problems",
-   "signature": "NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: unknown check (see the run log)",
-   "log": "refresh\tReport problems\t﻿2026-12-07T01:12:08.0293886Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: unknown check (see the run log)\n##[error]NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: unknown check (see the run log)\n##[error]Process completed with exit code 1.",
-   "status": "fixed",
-   "attempts": 1,
-   "note": "無法重現：目前 main 上 i18n:check、check、test 全部通過（189 項測試），失敗原因不明（日誌只寫「unknown check」），疑為一次性故障；網站仍保留上一個良好版本。若再發生會自動重新記錄。"
-  },
-  {
-   "id": "202612070115-10",
-   "workflow": "Daily edition",
-   "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/47727643860",
-   "at": "2026-12-07T01:15:31.807Z",
-   "lastSeen": "2026-12-07T01:15:31.807Z",
-   "seen": 1,
-   "failedSteps": "Report problems",
-   "signature": "NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: unknown check (see the run log)",
-   "log": "refresh\tReport problems\t﻿2026-12-07T01:15:15.6302258Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: unknown check (see the run log)\n##[error]NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: unknown check (see the run log)\n##[error]Process completed with exit code 1.",
-   "status": "fixed",
-   "attempts": 1,
-   "note": "現行 main 上 i18n:check、check、test 全部通過，無法重現；日誌沒有指出具體失敗的檢查，屬一次性失敗（與前次相同），下次機械人運行會重新驗證。"
-  },
-  {
    "id": "202612070312-11",
    "workflow": "Daily edition",
    "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/47740581714",
@@ -214,13 +186,13 @@
   {
    "id": "202612172117-16",
    "workflow": "Daily edition",
-   "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/50700590444",
+   "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/50712433431",
    "at": "2026-12-17T21:17:58.851Z",
-   "lastSeen": "2026-12-21T00:25:48.711Z",
-   "seen": 72,
+   "lastSeen": "2026-12-21T02:12:31.766Z",
+   "seen": 73,
    "failedSteps": "Report problems",
    "signature": "NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-t",
-   "log": "refresh\tReport problems\t﻿2026-12-21T00:25:30.6398478Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-to-one\n##[error]NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-to-one\n##[error]Process completed with exit code 1.",
+   "log": "refresh\tReport problems\t﻿2026-12-21T02:12:14.3250135Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-to-one\n##[error]NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-to-one\n##[error]Process completed with exit code 1.",
    "status": "needs-owner",
    "attempts": 1,
    "note": "同一個檢查（zh.test.ts：新的特殊裝備／更新檔缺少中文名或更新條目數不一致）已是第三次在機械人運行時失敗，每次現行 main 都通過，所以失敗的是機械人當時抓到、尚未發布的新資料。我無法憑空猜中文名（規則禁止），請在下次工作時於機械人日誌找出是哪個新特殊裝備／更新檔，確認官方繁中或巴哈名稱後加入 data/translations.zh.json。網站仍保留上一個良好版本。"
