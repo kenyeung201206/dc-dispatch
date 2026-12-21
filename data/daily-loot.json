@@ -1,60 +1,60 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "missions": [
   {
    "place": "地下聯通道",
-   "reward": "Concentrated Company",
+   "reward": "Aegis",
    "kind": "set"
   },
   {
    "place": "白橡木",
-   "reward": "獵人怒火",
+   "reward": "日蝕",
    "kind": "set"
   },
   {
    "place": "華盛頓飯店",
-   "reward": "冷漠",
+   "reward": "飛龍",
    "kind": "brand"
   },
   {
    "place": "貿易中心",
-   "reward": "特種合金",
+   "reward": "貝爾斯通",
    "kind": "brand"
   },
   {
    "place": "聯邦緊急地堡",
-   "reward": "護膝",
-   "kind": "slot"
+   "reward": "精密組裝",
+   "kind": "set"
   }
  ],
  "vendor": [
-  "霰彈槍",
-  "Chest Pieces"
+  "突擊步槍",
+  "面罩"
  ],
  "english": [
   {
    "place": "Pathway Park",
-   "reward": "Concentrated Company"
+   "reward": "Aegis"
   },
   {
    "place": "Camp White Oak",
-   "reward": "Hunters Fury"
+   "reward": "Eclipse Protocol"
   },
   {
    "place": "Grand Washington Hotel",
-   "reward": "Lengmo"
+   "reward": "Wyvern Wear"
   },
   {
    "place": "Jefferson Trade Center",
-   "reward": "Unit Alloys"
+   "reward": "Belstone Armory"
   },
   {
    "place": "Federal Emergency Bunker",
-   "reward": "Kneepad"
+   "reward": "Measured Assembly"
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-20T14:27:27.569Z"
+ "fetchedAt": "2026-12-21T17:52:38.642Z"
 }
