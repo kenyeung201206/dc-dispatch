@@ -1,60 +1,60 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "missions": [
   {
-   "place": "地下聯通道",
-   "reward": "Aegis",
-   "kind": "set"
-  },
-  {
-   "place": "白橡木",
-   "reward": "日蝕",
-   "kind": "set"
-  },
-  {
-   "place": "華盛頓飯店",
-   "reward": "飛龍",
+   "place": "Liberty Island",
+   "reward": "中國光能",
    "kind": "brand"
   },
   {
-   "place": "貿易中心",
-   "reward": "貝爾斯通",
+   "place": "Potomac Event Center",
+   "reward": "面罩",
+   "kind": "slot"
+  },
+  {
+   "place": "歷史博物館",
+   "reward": "道格&哈定",
    "kind": "brand"
   },
   {
-   "place": "聯邦緊急地堡",
-   "reward": "精密組裝",
+   "place": "傑佛遜廣場",
+   "reward": "真實愛國者",
    "kind": "set"
+  },
+  {
+   "place": "太空博物館",
+   "reward": "戈蘭",
+   "kind": "brand"
   }
  ],
  "vendor": [
-  "突擊步槍",
-  "面罩"
+  "衝鋒槍",
+  "護膝"
  ],
  "english": [
   {
-   "place": "Pathway Park",
-   "reward": "Aegis"
+   "place": "Liberty Island",
+   "reward": "China Light Industries"
   },
   {
-   "place": "Camp White Oak",
-   "reward": "Eclipse Protocol"
+   "place": "Potomac Event Center",
+   "reward": "Mask"
   },
   {
-   "place": "Grand Washington Hotel",
-   "reward": "Wyvern Wear"
+   "place": "American History Museum",
+   "reward": "Douglas & Harding"
   },
   {
-   "place": "Jefferson Trade Center",
-   "reward": "Belstone Armory"
+   "place": "Jefferson Plaza",
+   "reward": "True Patriot"
   },
   {
-   "place": "Federal Emergency Bunker",
-   "reward": "Measured Assembly"
+   "place": "Air & Space Museum",
+   "reward": "Golan Gear Ltd"
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-21T17:52:38.642Z"
+ "fetchedAt": "2026-12-22T15:50:34.389Z"
 }
