@@ -19,9 +19,20 @@ test('public site: no password, no sign-out link, a privacy page and a link prev
   await expect(page.locator('.privacy a[href*="youtube.com/channel/"]')).toHaveCount(1);
 });
 
+// The button only shows after ~1.5 screens of scrolling, so the page must be longer than ~2.5 screens. A short
+// day (few videos on a tall phone) is not a bug, so the tests make the page long enough instead of trusting the data.
+async function makePageLong(page: import('@playwright/test').Page) {
+  await page.evaluate(() => {
+    const pad = document.createElement('div');
+    pad.style.height = `${innerHeight * 3}px`;
+    document.querySelector('footer')?.before(pad);
+  });
+}
+
 test('floating back-to-top button appears after scrolling and returns to the top', async ({ page }) => {
   await page.goto('/zh-hant/watch/');
   await page.keyboard.press('Shift'); // a reader is here: the page's start-at-top step stands down
+  await makePageLong(page);
   const btn = page.locator('[data-to-top]');
   await expect(btn).toBeHidden();
   await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
@@ -91,6 +102,7 @@ test('返回 and 頭版 float at the bottom left and stay on screen while scroll
   await page.keyboard.press('Shift'); // a reader is here: the page's start-at-top step stands down
   const back = page.locator('.floatnav').getByRole('link', { name: '返回' });
   const home = page.locator('.floatnav').getByRole('link', { name: '頭版' });
+  await makePageLong(page);
   // Far enough for 頂端 to appear (it shows after ~1.5 screens), whatever the page length that day.
   await page.evaluate(() => window.scrollTo(0, Math.max(document.body.scrollHeight / 2, innerHeight * 2)));
   await expect(back).toBeInViewport();
