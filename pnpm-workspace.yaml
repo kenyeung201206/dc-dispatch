@@ -1,3 +1,7 @@
 allowBuilds:
   esbuild: true
   workerd: true
+# Security fixes for packages that come in through Astro (CI's audit, 2026-12-24).
+overrides:
+  vite: ^8.3.7
+  domutils: ^4.1.0

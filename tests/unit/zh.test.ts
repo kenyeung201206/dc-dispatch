@@ -36,8 +36,13 @@ describe('Chinese-only pages', () => {
     expect(vids.filter((v) => videoTitleZh(v)).length).toBeGreaterThan(0);
   });
 
-  it('exotics and patches have Chinese, and change lines line up one-to-one', () => {
-    for (const e of ExoticLogSchema.parse(read('data/exotics.json')).exotics) expect(exoticZh(e).name ?? '').toMatch(CJK);
+  it('exotic Chinese names are Chinese, and patch change lines line up one-to-one', () => {
+    // A brand-new exotic may have no confirmed Chinese name yet: the page shows the English name with 「中文名待確認」
+    // and the writer routine looks it up. It must never stop the paper (2026-12-17: "Sentinel" blocked it for 7 days).
+    for (const e of ExoticLogSchema.parse(read('data/exotics.json')).exotics) {
+      const name = exoticZh(e).name;
+      if (name !== undefined) expect(name).toMatch(CJK);
+    }
     for (const p of PatchLogSchema.parse(read('data/patches.json')).patches) {
       const z = patchZh(p);
       if (z.title) expect(z.changes?.length ?? 0).toBe(p.changes.length);

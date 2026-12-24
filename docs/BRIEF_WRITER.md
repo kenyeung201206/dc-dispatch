@@ -69,6 +69,10 @@ Chinese 「重點整理」 for stories that don't have one yet, then pushes. A p
    Events already over: say 「已結束」.
 5. If the story's `headline_zhHant` or `summary_zhHant` is `"pending"` and `data/translations.zh.json` has no
    entry for it, add one: `{ "headline": "≤30 字", "summary": "≤120 字", "summaryKind": "original" }`.
+5a. **New exotics without a Chinese name** (`data/exotics.json` entries whose `name` has no key in
+   `data/translations.zh.json` → `exotics`): their page shows the English name with 「中文名待確認」. Look up the
+   name players use with the same sources and limits as 5b; when found, add
+   `"<English name>": { "name": "中文名" }` to `exotics` and the pair to `data/term-names.json`. Never guess one.
 5b. **Chinese names for English game terms** (`data/term-names.json`). On Chinese pages, a known English term is shown
    with its Chinese name: `Forward Observer（前進觀測員）`. Readers often don't know the English names, so keep this
    list growing. For English game terms (gear, exotics, talents, gear sets, brands, modes, seasons, places — not

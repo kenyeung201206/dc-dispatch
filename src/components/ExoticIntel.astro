@@ -13,9 +13,9 @@ const { locale, limit } = Astro.props;
 const en = locale === 'en';
 // Chinese pages: our Chinese names/text; English talent and quotes are dropped when there's no translation.
 const list = (limit ? exotics.slice(0, limit) : exotics).map((e) => {
-  if (en) return { ...e, ours: false };
+  if (en) return { ...e, ours: false, pending: false };
   const z = exoticZh(e);
-  return { ...e, name: z.name ?? e.name, talent: z.talent, text: z.text, ours: Boolean(z.name) };
+  return { ...e, name: z.name ?? e.name, talent: z.talent, text: z.text, ours: Boolean(z.name), pending: !z.name };
 });
 const day = (iso: string) =>
   new Intl.DateTimeFormat(locale === 'en' ? 'en' : 'zh-Hant-TW', { month: 'short', day: 'numeric', timeZone: 'Asia/Taipei' }).format(new Date(iso));
@@ -34,6 +34,7 @@ const day = (iso: string) =>
           <p class="name">
             <strong lang={en ? 'en' : undefined}>{e.name}</strong>
             {e.ours && <span class="ours" title={t(locale, 'exotic.ourName')}>＊</span>}
+            {!en && e.pending && <span class="pending">{t(locale, 'exotic.namePending')}</span>}
             {e.type && <span class="type"> · {exoticType(e.type, locale)}</span>}
           </p>
           {e.talent && (
@@ -117,6 +118,14 @@ const day = (iso: string) =>
   .ours {
     color: var(--shd-ink);
     font-weight: 700;
+  }
+  .pending {
+    margin-left: 6px;
+    padding: 0 5px;
+    border: 1px solid currentColor;
+    border-radius: 3px;
+    font-size: 0.75rem;
+    opacity: 0.85;
   }
   .note {
     margin: 4px 0 0;

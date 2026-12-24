@@ -16,6 +16,11 @@ what you did. The owner reads Chinese and wants the site to fix itself; they don
 2. For each open problem (oldest first, at most 3 per run):
    1. Read `signature`, `failedSteps` and `log`. Work out the cause. Reproduce it locally when you can
       (`pnpm install --frozen-lockfile`, then `pnpm run test`, `pnpm run check`, `pnpm run build`).
+      **If the reason says "this code has not passed CI"**, the paper is blocked until CI passes again: look at the
+      latest `ci.yml` run (`gh run list --workflow ci.yml -L 3`) and fix whatever fails there first (2026-12-17:
+      the dependency audit found a new Vite vulnerability, CI failed, and safe mode stayed off for 7 days while
+      every repair said "main passes"). Updating a dependency for a security fix (a `pnpm-workspace.yaml`
+      override, then `pnpm install`) counts as a small, safe change.
    2. If it no longer happens on the current `main` (a later commit fixed it, or it was a one-off network/service
       blip that the auto-retry already got past), set `"status": "fixed"` with a `note` saying so.
    3. Otherwise fix the cause with the smallest change, and add or adjust a test so the same thing fails CI
