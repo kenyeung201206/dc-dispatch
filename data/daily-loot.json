@@ -1,60 +1,60 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "missions": [
   {
    "place": "Liberty Island",
-   "reward": "裝備模組",
-   "kind": "other"
+   "reward": "裝配工",
+   "kind": "set"
   },
   {
    "place": "Potomac Event Center",
-   "reward": "火繩槍",
+   "reward": "哈布斯堡",
    "kind": "brand"
   },
   {
    "place": "歷史博物館",
-   "reward": "Aegis",
-   "kind": "set"
+   "reward": "索寇羅夫",
+   "kind": "brand"
   },
   {
    "place": "傑佛遜廣場",
-   "reward": "特種合金",
-   "kind": "brand"
+   "reward": "手套",
+   "kind": "slot"
   },
   {
    "place": "太空博物館",
-   "reward": "索寇羅夫",
-   "kind": "brand"
+   "reward": "王牌",
+   "kind": "set"
   }
  ],
  "vendor": [
-  "步槍",
+  "霰彈槍",
   "Chest Pieces"
  ],
  "english": [
   {
    "place": "Liberty Island",
-   "reward": "Gear Mods"
+   "reward": "Rigger"
   },
   {
    "place": "Potomac Event Center",
-   "reward": "Brazos de Arcabuz"
+   "reward": "Habsburg Guard"
   },
   {
    "place": "American History Museum",
-   "reward": "Aegis"
+   "reward": "Sokolov Concern"
   },
   {
    "place": "Jefferson Plaza",
-   "reward": "Unit Alloys"
+   "reward": "Gloves"
   },
   {
    "place": "Air & Space Museum",
-   "reward": "Sokolov Concern"
+   "reward": "Aces & Eights"
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-23T15:45:56.489Z"
+ "fetchedAt": "2026-12-24T08:57:59.062Z"
 }
