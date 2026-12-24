@@ -119,36 +119,6 @@
           "url": "https://thedivision.fandom.com/wiki/Sarru"
         }
       ]
-    },
-    {
-      "name": "Fafnir",
-      "type": "Shotgun",
-      "talent": "Dragon's Breath",
-      "text": "This weapon fires Dragon's Breath shells. Each shot has a 40% chance of applying Burn to the enemy.",
-      "status": "announced",
-      "confidence": "official",
-      "firstSeen": "2026-08-26T16:45:00.000Z",
-      "sources": [
-        {
-          "name": "Ubisoft",
-          "url": "https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/4mrYiFPIyKpzpoqshDQk80/the-division-2-red-horizon"
-        }
-      ]
-    },
-    {
-      "name": "Iron Will",
-      "type": "Chest",
-      "talent": "Resolved",
-      "text": "PvE version: Your next body shot will be considered a headshot. Cooldown: 2s PvP version: Your next body shot will be considered a headshot.",
-      "status": "announced",
-      "confidence": "official",
-      "firstSeen": "2026-08-26T16:45:00.000Z",
-      "sources": [
-        {
-          "name": "Ubisoft",
-          "url": "https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/4mrYiFPIyKpzpoqshDQk80/the-division-2-red-horizon"
-        }
-      ]
     }
   ]
 }
