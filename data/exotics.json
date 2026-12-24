@@ -1,6 +1,20 @@
 {
   "exotics": [
     {
+      "name": "Sentinel",
+      "type": "Rifle",
+      "text": "Sentinel is an Exotic Rifle in Tom Clancy's The Division 2.",
+      "status": "spotted",
+      "confidence": "community",
+      "firstSeen": "2026-12-17T18:09:49.000Z",
+      "sources": [
+        {
+          "name": "The Division Wiki (CC BY-SA)",
+          "url": "https://thedivision.fandom.com/wiki/Sentinel"
+        }
+      ]
+    },
+    {
       "name": "August",
       "type": "Assault Rifle",
       "text": "August is an Exotic Assault Rifle in Tom Clancy's The Division 2.",

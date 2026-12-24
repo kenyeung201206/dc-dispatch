@@ -28,7 +28,9 @@
     "UgkxkJuvnhSQYLIsaS4MLh5SrLNpsjexG_pR",
     "UgkxKX2mojhUsMGna2XJhVcPKNi8q5pDnAGK",
     "UgkxLjVt8KcnaAxkxM1oPbN6nz5tfeOQemrm",
-    "UgkxyQkoRCd52xQv0W-lwnv1MuiMc-lpCsSb"
+    "UgkxyQkoRCd52xQv0W-lwnv1MuiMc-lpCsSb",
+    "UgkxWOjkrdZmAR0gS0IVTBhCbk1WXUbuOdDF",
+    "Ugkxu8PiLVNWTN3LO-H3yGaDDabe334b1Hob"
   ],
   "creator": {
     "name": "灰帽特工 Gray Hat Agent",
@@ -107,6 +109,22 @@
           "postUrl": "https://www.youtube.com/post/UgkxkJuvnhSQYLIsaS4MLh5SrLNpsjexG_pR",
           "seen": "2026-12-15",
           "publishedAt": "2026-12-15"
+        },
+        {
+          "n": 5,
+          "steps_zhHant": [
+            "在校區聚落出售十件裝備",
+            "完成兩個人質救援白區活動(綠色手銬)",
+            "給任意區域的友軍控制點捐贈100物資"
+          ],
+          "steps_en": [
+            "在校區聚落出售十件裝備",
+            "完成兩個人質救援白區活動(綠色手銬)",
+            "給任意區域的友軍控制點捐贈100物資"
+          ],
+          "postUrl": "https://www.youtube.com/post/Ugkxu8PiLVNWTN3LO-H3yGaDDabe334b1Hob",
+          "seen": "2026-12-24",
+          "publishedAt": "2026-12-23"
         }
       ]
     },
@@ -292,6 +310,19 @@
     }
   ],
   "posts": [
+    {
+      "id": "post-1wxubuoddf",
+      "title_zhHant": "維護公告",
+      "title_en": "維護公告",
+      "text_zhHant": "📅 12 月 19 日（週六） 🕐 下午4:30分 ⏳ 預計停機時間：3 小時 🔸本次維護將修復以下問題： - 在啟用「指令」(Directives) 的情況下，無論難度為何，都會掉落非預期的「原型」(Prototype) 裝備 - 「極光」(Polar Light) 活動的鑰匙，以及社群挑戰中的個人捐獻進度，無法在不同角色間共用 - 透過 GeForce Now 或 Steam Deck 啟動遊戲時遇到的問題 關於「核心屬性設計圖」(Core Attribute Schematics) 的問題 (TCTD2-10715)，將需要另行安排維護來處理，預計於明年初完成修復；屆時受影響的「原型」裝備，其屬性將會還原為原始狀態。",
+      "text_en": "📅 12 月 19 日（週六） 🕐 下午4:30分 ⏳ 預計停機時間：3 小時 🔸本次維護將修復以下問題： - 在啟用「指令」(Directives) 的情況下，無論難度為何，都會掉落非預期的「原型」(Prototype) 裝備 - 「極光」(Polar Light) 活動的鑰匙，以及社群挑戰中的個人捐獻進度，無法在不同角色間共用 - 透過 GeForce Now 或 Steam Deck 啟動遊戲時遇到的問題 關於「核心屬性設計圖」(Core Attribute Schematics) 的問題 (TCTD2-10715)，將需要另行安排維護來處理，預計於明年初完成修復；屆時受影響的「原型」裝備，其屬性將會還原為原始狀態。",
+      "category": "updates",
+      "publishedAt": "2026-12-20",
+      "postUrl": "https://www.youtube.com/post/UgkxWOjkrdZmAR0gS0IVTBhCbk1WXUbuOdDF",
+      "seen": "2026-12-24",
+      "until": "2027-01-10",
+      "auto": true
+    },
     {
       "id": "post-imc-lpcssb",
       "title_zhHant": "「極光活動」（Polar Light Event）Twitch Drops 現已",

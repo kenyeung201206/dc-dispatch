@@ -1,17 +1,17 @@
 {
-  "lastRun": "2026-12-17T16:11:59.688Z",
-  "durationMs": 42099,
+  "lastRun": "2026-12-24T03:12:03.214Z",
+  "durationMs": 36000,
   "edition": {
-    "date": "2026-12-18",
-    "number": 45,
-    "items": 45,
-    "zhPending": 28
+    "date": "2026-12-24",
+    "number": 46,
+    "items": 17,
+    "zhPending": 0
   },
   "sources": [
     {
       "id": "steam-news",
       "ok": true,
-      "items": 20
+      "items": 21
     },
     {
       "id": "ubisoft-en",
@@ -26,12 +26,12 @@
     {
       "id": "bahamut",
       "ok": true,
-      "items": 15
+      "items": 18
     },
     {
       "id": "bahamut-hot",
       "ok": true,
-      "items": 3
+      "items": 5
     }
   ],
   "videos": {
@@ -42,13 +42,13 @@
     "youtubeQuotaUnits": 677,
     "costUsd": 0
   },
-  "newTopics": 6,
+  "newTopics": 9,
   "recentNewTopics": [
-    5,
     6,
     3,
     4,
     3,
-    6
+    6,
+    9
   ]
 }

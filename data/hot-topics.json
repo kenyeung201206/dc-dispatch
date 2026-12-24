@@ -1,32 +1,50 @@
 {
-  "updatedAt": "2026-12-17T16:11:17.589Z",
+  "updatedAt": "2026-12-24T03:11:27.214Z",
   "topics": [
     {
       "id": "32965",
       "tag": "問題",
       "title": "【問題】請問現在純電工配裝還有搞頭嗎？",
       "url": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32965",
-      "replies": 18,
-      "views": 460,
-      "lastReplyAt": "2026-12-17T16:02:17.589Z"
-    },
-    {
-      "id": "32960",
-      "tag": "討論",
-      "title": "【討論】有人分享3電3火 火力裝打戰鬥升級嗎~~~~~",
-      "url": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32960",
-      "replies": 17,
-      "views": 1249,
-      "lastReplyAt": "2026-12-14T02:48:00.000Z"
+      "replies": 28,
+      "views": 1345,
+      "lastReplyAt": "2026-12-17T16:02:00.000Z"
     },
     {
       "id": "32958",
       "tag": "問題",
       "title": "【問題】本季探索4的4個項目要怎麼穩定觸發？",
       "url": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32958",
-      "replies": 12,
-      "views": 951,
+      "replies": 13,
+      "views": 1376,
       "lastReplyAt": "2026-12-17T08:28:00.000Z"
+    },
+    {
+      "id": "32972",
+      "tag": "問題",
+      "title": "【問題】極光活動-冰雪密藏點拿到的都沒有紫裝",
+      "url": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32972",
+      "replies": 9,
+      "views": 1199,
+      "lastReplyAt": "2026-12-24T02:31:27.214Z"
+    },
+    {
+      "id": "32973",
+      "tag": "問題",
+      "title": "【問題】怎沒提示",
+      "url": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32973",
+      "replies": 3,
+      "views": 298,
+      "lastReplyAt": "2026-12-23T15:11:00.000Z"
+    },
+    {
+      "id": "32968",
+      "tag": "問題",
+      "title": "【問題】紐約DLC目前免費",
+      "url": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32968",
+      "replies": 1,
+      "views": 856,
+      "lastReplyAt": "2026-12-17T21:18:00.000Z"
     }
   ]
 }
