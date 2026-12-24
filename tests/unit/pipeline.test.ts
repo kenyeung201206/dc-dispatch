@@ -7,6 +7,7 @@ import { applyOverrides, assembleEdition } from '../../pipeline/edition.ts';
 import { assertAllowedUrl } from '../../pipeline/http.ts';
 import { storyToItems } from '../../pipeline/normalize.ts';
 import { score } from '../../pipeline/score.ts';
+import { parseBahamutBoard } from '../../pipeline/sources/bahamut.ts';
 import { parseSteamNews } from '../../pipeline/sources/steam.ts';
 import { extractPreloadedState, parseUbisoftNews } from '../../pipeline/sources/ubisoft.ts';
 import { parseKnownIssues, summarize } from '../../pipeline/summarize.ts';
@@ -20,6 +21,7 @@ const steam = parseSteamNews(fx('steam-news.json'));
 const ubiEn = parseUbisoftNews(fx('ubisoft-en.html'), 'ubisoft-en');
 const ubiZh = parseUbisoftNews(fx('ubisoft-zh-tw.html'), 'ubisoft-zh-tw');
 const NOW = new Date('2026-11-04T06:00:00+09:00');
+const baha = parseBahamutBoard(fx('bahamut.html'), NOW);
 
 describe('text', () => {
   it('strips HTML/BBCode/Markdown but keeps bracketed titles', () => {
@@ -114,30 +116,31 @@ describe('summaries and known issues', () => {
   });
 });
 
-function buildItems(): Item[] {
+function buildItems(raw: RawItem[] = [...steam, ...ubiEn]): Item[] {
   const lib = ImageLibrarySchema.parse(structuredClone(images));
   const zhById = new Map(ubiZh.map((z) => [z.externalId, z]));
-  return dedupe([...steam, ...ubiEn]).flatMap((s) => storyToItems(s, { now: NOW, zhById, images: lib }));
+  return dedupe(raw).flatMap((s) => storyToItems(s, { now: NOW, zhById, images: lib }));
 }
-const ok = (['steam-news', 'ubisoft-en', 'ubisoft-zh-tw'] as const).map((sourceId) => ({ sourceId, ok: true, items: [] }));
+const ok = (['bahamut', 'steam-news', 'ubisoft-en', 'ubisoft-zh-tw'] as const).map((sourceId) => ({ sourceId, ok: true, items: [] }));
 
 describe('edition assembly', () => {
-  it('builds a valid edition from fixtures with a Glitch Watch item', () => {
-    const e = assembleEdition({ date: '2026-11-04', now: NOW, fresh: buildItems(), results: ok, overrides: {} });
+  it('builds a valid edition from fixtures, Chinese stories only (owner 2026-12-24)', () => {
+    const e = assembleEdition({ date: '2026-11-04', now: NOW, fresh: buildItems([...steam, ...ubiEn, ...baha]), results: ok, overrides: {} });
     expect(EditionSchema.safeParse(e).success).toBe(true);
-    expect(e.items.some((i) => i.category === 'glitch-watch' && i.glitch?.state === 'active')).toBe(true);
+    expect(e.items.length).toBeGreaterThan(0);
+    expect(e.items.every((i) => i.lang_orig === 'zh')).toBe(true);
     expect(e.items.every((i) => i.sourceUrl.startsWith('https://'))).toBe(true);
   });
   it('never publishes an empty edition', () => {
     expect(() => assembleEdition({ date: '2026-11-04', now: NOW, fresh: [], results: ok, overrides: {} })).toThrow(/empty/);
   });
   it("keeps yesterday's items for a source that failed today", () => {
-    const yesterday = assembleEdition({ date: '2026-11-03', now: NOW, fresh: buildItems(), results: ok, overrides: {} });
-    const steamOnly = buildItems().filter((i) => i.sourceId === 'steam-news');
-    const results = ok.map((r) => (r.sourceId === 'ubisoft-en' ? { ...r, ok: false } : r));
-    const today = assembleEdition({ date: '2026-11-04', now: NOW, fresh: steamOnly, results, previous: yesterday, overrides: {} });
-    expect(today.items.some((i) => i.sourceId === 'ubisoft-en')).toBe(true);
-    expect(today.sources.find((s) => s.sourceId === 'ubisoft-en')?.ok).toBe(false);
+    const all = buildItems(baha);
+    const yesterday = assembleEdition({ date: '2026-11-03', now: NOW, fresh: all, results: ok, overrides: {} });
+    const results = ok.map((r) => (r.sourceId === 'bahamut' ? { ...r, ok: false } : r));
+    const today = assembleEdition({ date: '2026-11-04', now: NOW, fresh: all.slice(0, 1), results, previous: yesterday, overrides: {} });
+    expect(today.items.length).toBe(yesterday.items.length);
+    expect(today.sources.find((s) => s.sourceId === 'bahamut')?.ok).toBe(false);
     expect(today.editionNumber).toBe(yesterday.editionNumber + 1);
   });
   it('applies editor overrides and can hide items', () => {
@@ -174,10 +177,10 @@ describe('patch tracker', () => {
 
 describe('first-seen time (新 badge)', () => {
   it('keeps the first time a story was published across runs; new stories get the run time', () => {
-    const base = assembleEdition({ date: '2026-11-04', now: NOW, fresh: buildItems(), results: ok, overrides: {} });
+    const base = assembleEdition({ date: '2026-11-04', now: NOW, fresh: buildItems(baha), results: ok, overrides: {} });
     const [a, b] = base.items;
     const known = new Map([[a!.id, '2026-11-01T00:00:00.000Z']]);
-    const e = assembleEdition({ date: '2026-11-04', now: NOW, fresh: buildItems(), results: ok, overrides: {}, firstSeen: known });
+    const e = assembleEdition({ date: '2026-11-04', now: NOW, fresh: buildItems(baha), results: ok, overrides: {}, firstSeen: known });
     expect(e.items.find((i) => i.id === a!.id)!.firstSeenAt).toBe('2026-11-01T00:00:00.000Z');
     expect(e.items.find((i) => i.id === b!.id)!.firstSeenAt).toBe(NOW.toISOString());
   });

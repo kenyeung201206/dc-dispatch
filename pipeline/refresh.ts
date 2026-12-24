@@ -19,7 +19,7 @@ import { mergeFeed, parsePostsPage } from './creator-feed.ts';
 import { exoticsFromArticle, mergeExotics, wikiExotics } from './exotics.ts';
 import { eventsFromArticle, guidesFromPicks, guidesFromVideos, liveGuides, mergeEvents, mergeGuides, type Pick } from './guides.ts';
 import { checkEmbeddable, fetchChannelVideos } from './video/youtube.ts';
-import { SOURCES, TIMEZONE, type SourceId } from './config.ts';
+import { DATA_ONLY_SOURCES, SOURCES, TIMEZONE, type SourceId } from './config.ts';
 import { dedupe } from './dedupe.ts';
 import { assembleEdition, OverridesSchema, scrubOldYoutube } from './edition.ts';
 import { politeGet } from './http.ts';
@@ -132,13 +132,14 @@ async function main() {
   }
   const zhById = new Map(results.find((r) => r.sourceId === 'ubisoft-zh-tw')!.items.map((i) => [i.externalId, i]));
   // 巴哈's daily 戰鬥升級 thread feeds the loot box above; it isn't a news story (the owner asked, 2026-11-15).
-  const english = results
-    .filter((r) => r.sourceId !== 'ubisoft-zh-tw')
+  // Stories only from Chinese sources (巴哈 here; Chinese YouTube and creator posts are added below).
+  const pool = results
+    .filter((r) => !DATA_ONLY_SOURCES.has(r.sourceId))
     .flatMap((r) => r.items)
     .filter((i) => !(i.sourceId === 'bahamut' && /每日戰鬥升級/.test(i.title)));
 
   const images = ImageLibrarySchema.parse(await readJson('data/images.json', {}));
-  const stories = dedupe(english);
+  const stories = dedupe(pool);
   // Source text per story, kept in memory for the optional AI step.
   const sourceText = new Map<string, string>();
   const fresh: Item[] = stories.flatMap((s) => {
@@ -146,13 +147,12 @@ async function main() {
     if (items[0]) sourceText.set(items[0].id, [s.primary.abstract, s.primary.text].filter(Boolean).join(' \n'));
     return items;
   });
-  log('info', 'processed', { raw: english.length, stories: stories.length, items: fresh.length });
+  log('info', 'processed', { raw: pool.length, stories: stories.length, items: fresh.length });
 
   // Patch Notes Tracker: every title update seen on Ubisoft's page, kept across editions.
   const patchLog = PatchLogSchema.parse(await readJson('data/patches.json', { patches: [] }));
-  const foundPatches = stories
-    .filter((s) => s.primary.sourceId === 'ubisoft-en')
-    .map((s) => parsePatch(s.primary, fresh.find((i) => i.title_orig === s.primary.title)?.id))
+  const foundPatches = (results.find((r) => r.sourceId === 'ubisoft-en')?.items ?? [])
+    .map((raw) => parsePatch(raw))
     .filter((p) => p !== null);
   const patches = { patches: upsertPatches(patchLog.patches, foundPatches) };
 

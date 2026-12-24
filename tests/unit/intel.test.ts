@@ -124,7 +124,7 @@ describe('YouTube creator scan (mocked API)', () => {
   });
 
   it('turns leak videos into RUMOUR stories with the video attached', () => {
-    const v: VideoCandidate = { id: 'aaaaaaaaaaa', title: 'Division 2 LEAKED exotic coming next season!', publishedAt: '2026-11-03T00:00:00.000Z', official: false, via: 'youtube-search', search: true, views: 5000, channelName: 'Creator', description: 'New exotic leaked.\n#division2' };
+    const v: VideoCandidate = { id: 'aaaaaaaaaaa', title: '全境封鎖2 爆料：下季新奇特武器', publishedAt: '2026-11-03T00:00:00.000Z', official: false, via: 'youtube-search', search: true, views: 5000, channelName: 'Creator', description: '新奇特武器爆料。\n#division2' };
     const zh: VideoCandidate = { ...v, id: 'ddddddddddd', title: '全境封鎖2 新奇特武器實測', views: 100, channelName: 'Another creator' };
     const items = videoStories([v, zh], NOW);
     expect(items[0]).toMatchObject({ confidence: 'rumour', videoId: 'aaaaaaaaaaa', sourceId: 'youtube', summaryKind: 'extract' });
@@ -134,12 +134,11 @@ describe('YouTube creator scan (mocked API)', () => {
     for (const i of items) expect(ItemSchema.safeParse(i).success).toBe(true);
   });
 
-  it('keeps room for Chinese-speaking creators even when English videos are bigger', () => {
+  it('picks only Chinese videos, even when English videos are bigger (owner 2026-12-24)', () => {
     const en = Array.from({ length: 16 }, (_, n): VideoCandidate => ({ id: `e${n}`.padEnd(11, 'x'), title: `Division 2 new exotic build ${n}`, channelUrl: `https://www.youtube.com/channel/c${n}`, publishedAt: '2026-11-03T00:00:00.000Z', official: false, via: 'youtube-search', search: true, views: 50_000 }));
     const zh: VideoCandidate = { ...en[0]!, id: 'zzzzzzzzzzz', title: '全境封鎖2 蜜獾怎麼拿', channelUrl: 'https://www.youtube.com/channel/zh', views: 10 };
     const ids = videoStories([...en, zh], NOW).map((i) => i.videoId);
-    expect(ids).toHaveLength(3); // 1 Chinese + English topped up to 3 (80/20 rule, owner 2026-11-25)
-    expect(ids).toContain('zzzzzzzzzzz');
+    expect(ids).toEqual(['zzzzzzzzzzz']); // Chinese only, never topped up with English
   });
 
   it('leaves out videos whose title is only the game name and that have no description', () => {
@@ -152,7 +151,7 @@ describe('YouTube creator scan (mocked API)', () => {
   });
 
   it('takes at most 1 video from one creator per update', () => {
-    const same = Array.from({ length: 5 }, (_, n): VideoCandidate => ({ id: `s${n}`.padEnd(11, 'x'), title: `Division 2 build ${n}`, channelUrl: 'https://www.youtube.com/channel/one', publishedAt: '2026-11-03T00:00:00.000Z', official: false, via: 'youtube-api', search: true, views: 100 - n }));
+    const same = Array.from({ length: 5 }, (_, n): VideoCandidate => ({ id: `s${n}`.padEnd(11, 'x'), title: `全境封鎖2 配裝 ${n}`, channelUrl: 'https://www.youtube.com/channel/one', publishedAt: '2026-11-03T00:00:00.000Z', official: false, via: 'youtube-api', search: true, views: 100 - n, description: '今天實測新的奇特武器，順便講一下配裝思路和天賦搭配。' }));
     expect(videoStories(same, NOW).map((i) => i.videoId)).toEqual(['s0xxxxxxxxx']);
   });
 });

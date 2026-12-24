@@ -189,9 +189,11 @@ Find and summarise (with links): Ubisoft's current **fan site / fan content / br
 - A picked story must not silently disappear: if the writer can't summarise it, it still gets a Chinese title and a
   short honest introduction from its title; it is dropped only when there is truly nothing to say.
 - The daily 戰鬥升級 post is **not** a topic (it has its own box).
-- **Language mix (2026-11-25): aim for 80% Chinese / 20% English** — most readers are in Asia. Per update: up to 5
-  Chinese videos and at most 1 English; when there are too few Chinese ones, English tops it up to 3 (the 3–6 rule).
-  Chinese creators are found and followed first. Every story shows its source language (中文 / 英文).
+- **Chinese sources only (2026-12-24, replaces the 80/20 mix of 11-25)** — all stories come from Chinese forums
+  (巴哈), Chinese creators' posts and Chinese YouTube videos (up to 5 per update), never topped up with English.
+  Ubisoft (English/台灣) and Steam are read only as data (patch tracker, exotics, loot, official Chinese wording),
+  never shown as stories; official news reaches readers through 巴哈's 【情報】 translation posts
+  (`DATA_ONLY_SOURCES` in `pipeline/config.ts`). Chinese creators are found and followed first.
 - If updates keep bringing fewer than 3 new topics, treat it as a bug to fix (find more sources or fix selection),
   not as "there was no news".
 

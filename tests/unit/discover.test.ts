@@ -52,16 +52,16 @@ describe('only the best 3–6 new videos per update (owner request 2026-11-14)',
   });
   it('picks at most 6, one per creator, interesting topics and real descriptions first', () => {
     const pool = [
-      ...Array.from({ length: 10 }, (_, i) => v(String(i), i, `Division 2 new exotic build ${i}`, 1000 + i)),
-      v('dup', 0, 'Division 2 another build from the same creator', 99999),
-      v('nodesc', 50, 'Division 2 exotic build with no description', 99999, ''),
+      ...Array.from({ length: 10 }, (_, i) => v(String(i), i, `全境封鎖2 新奇特配裝 ${i}`, 1000 + i)),
+      v('dup', 0, '全境封鎖2 同一位創作者的另一個配裝', 99999),
+      v('nodesc', 50, '全境封鎖2 奇特配裝 沒有說明', 99999, ''),
     ];
     const picked = videoStories(pool as never, new Date('2026-11-14T05:00:00Z'));
     expect(MAX_VIDEO_STORIES).toBe(6);
-    // All English: 1 English, topped up to 3 (80% Chinese rule, owner 2026-11-25).
-    expect(picked).toHaveLength(3);
-    expect(new Set(picked.map((p) => p.sourceName)).size).toBe(3);
-    expect(picked.map((p) => p.title_orig)).not.toContain('Division 2 exotic build with no description');
+    // At most 5 Chinese videos per update (MAX_ZH), each from a different creator.
+    expect(picked).toHaveLength(5);
+    expect(new Set(picked.map((p) => p.sourceName)).size).toBe(5);
+    expect(picked.map((p) => p.title_orig)).not.toContain('全境封鎖2 奇特配裝 沒有說明');
   });
 });
 
@@ -87,7 +87,7 @@ describe('favourites and readable titles (owner request 2026-11-15)', async () =
   });
 });
 
-describe('80% Chinese, 20% English (owner request 2026-11-25)', async () => {
+describe('Chinese videos only (owner request 2026-12-24, replaces the 80/20 mix)', async () => {
   const { videoStories } = await import('../../pipeline/video/intel-items.ts');
   const long = 'Full walkthrough: gear, talents, attributes, rotation, and how to farm every piece in Heroic and Legendary difficulty.';
   const v = (id: string, title: string, views: number) => ({
@@ -98,12 +98,12 @@ describe('80% Chinese, 20% English (owner request 2026-11-25)', async () => {
   const zh = (n: number) => Array.from({ length: n }, (_, i) => v(`zh${i}`, `全境封鎖2 奇特配裝攻略 ${i}`, 100 + i));
   const en = (n: number) => Array.from({ length: n }, (_, i) => v(`en${i}`, `Division 2 exotic build guide ${i}`, 90_000 + i));
   const langs = (items: { lang_orig: string }[]) => items.map((i) => (i.lang_orig.startsWith('zh') ? 'zh' : 'en')).sort().join('');
-  it('plenty of Chinese: 5 Chinese + 1 English, even when English videos have far more views', () => {
-    expect(langs(videoStories([...zh(8), ...en(8)] as never, now))).toBe('enzhzhzhzhzh');
+  it('plenty of Chinese: 5 Chinese, no English even when English videos have far more views', () => {
+    expect(langs(videoStories([...zh(8), ...en(8)] as never, now))).toBe('zhzhzhzhzh');
   });
-  it('few Chinese: English tops it up to 3, never more than needed', () => {
-    expect(langs(videoStories([...zh(1), ...en(8)] as never, now))).toBe('enenzh');
-    expect(langs(videoStories([...zh(3), ...en(8)] as never, now))).toBe('enzhzhzh');
+  it('few Chinese: never topped up with English', () => {
+    expect(langs(videoStories([...zh(1), ...en(8)] as never, now))).toBe('zh');
+    expect(langs(videoStories(en(8) as never, now))).toBe('');
   });
 });
 

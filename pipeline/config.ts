@@ -40,6 +40,12 @@ export const SOURCES = {
 } as const;
 export type SourceId = keyof typeof SOURCES;
 
+/**
+ * Sources read only as data (patch tracker, exotics, loot, Chinese text), never turned into stories: the owner wants
+ * all news from Chinese forums or YouTube (2026-12-24). Official news still reaches readers via 巴哈's 【情報】 posts.
+ */
+export const DATA_ONLY_SOURCES = new Set<SourceId>(['ubisoft-en', 'ubisoft-zh-tw', 'steam-news']);
+
 /** Steam feeds treated as official; other English feeds count as press ("reported"). */
 export const STEAM_OFFICIAL_FEEDS = new Set(['steam_community_announcements']);
 

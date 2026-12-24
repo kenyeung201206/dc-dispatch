@@ -92,6 +92,9 @@ export function assembleEdition({ date, now, fresh, results, previous, overrides
 
   const cutoff = now.getTime() - WINDOW_DAYS * DAY;
   const items = applyOverrides([...byId.values()], overrides)
+    // Chinese sources only: 巴哈, Chinese creators' posts and Chinese YouTube (owner, 2026-12-24: "all the news from
+    // Chinese forum or YouTube"). Ubisoft/Steam stay as data for patches, exotics and loot, never as stories.
+    .filter((i) => i.lang_orig === 'zh')
     .filter((i) => Date.parse(i.publishedAt) >= cutoff || i.glitch?.state === 'active')
     .sort((a, b) => b.importance - a.importance)
     .slice(0, MAX_ITEMS)
