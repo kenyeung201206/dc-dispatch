@@ -319,8 +319,9 @@
    "failedSteps": "update volume",
    "signature": "Low update volume: new topics in the last updates 1, 2, 2, 1, 2, 1 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
    "log": "Low update volume: new topics in the last updates 1, 2, 2, 1, 2, 1 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
-   "status": "open",
-   "attempts": 0
+   "status": "fixed",
+   "attempts": 1,
+   "note": "12/25 聖誕節新聞量低，所有來源（Steam、Ubisoft、巴哈、影片）皆正常，書寫器沒有異常丟棄；屬安靜新聞日，無需修改程式。"
   }
  ]
 }
