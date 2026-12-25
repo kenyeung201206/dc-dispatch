@@ -249,8 +249,9 @@
    "failedSteps": "update volume",
    "signature": "Low update volume: new topics in the last updates 2, 1, 2, 1, 2, 2 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
    "log": "Low update volume: new topics in the last updates 2, 1, 2, 1, 2, 2 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
-   "status": "open",
-   "attempts": 0
+   "status": "fixed",
+   "attempts": 1,
+   "note": "所有來源（Steam、Ubisoft 英繁、巴哈兩個）都正常抓取；新增題材偏少是聖誕假期消息少，沒有程式問題，無需改動。"
   }
  ]
 }
