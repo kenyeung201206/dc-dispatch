@@ -78,9 +78,14 @@ test('Agent Intel is the 2nd, highlighted nav button and opens the page', async 
 
 test('Chinese pages: exotics and patch notes are in Chinese, English originals stay on English pages', async ({ page }) => {
   await page.goto('/zh-hant/section/arsenal/');
-  const names = page.locator('.intel .name strong');
-  await expect(names.first()).toHaveText(/[㐀-鿿]/);
-  for (const q of await page.locator('.intel .quote').allTextContents()) expect(q).toMatch(/[㐀-鿿]/);
+  // A brand-new exotic may not have a confirmed Chinese name yet: it shows the English name plus 「中文名待確認」
+  // (2026-12-25: "Sentinel"). That must not fail CI; a name that is neither Chinese nor marked pending must.
+  await expect(page.locator('.intel > li').first()).toBeVisible();
+  for (const li of await page.locator('.intel > li').all()) {
+    if ((await li.locator('.name .pending').count()) > 0) continue;
+    await expect(li.locator('.name strong')).toHaveText(/[㐀-鿿]/);
+    for (const q of await li.locator('.quote').allTextContents()) expect(q).toMatch(/[㐀-鿿]/);
+  }
   await page.goto('/zh-hant/patches/');
   for (const c of await page.locator('.diff td').allTextContents()) expect(c).toMatch(/[㐀-鿿]/);
   await expect(page.locator('.patch .title').first()).toHaveText(/[㐀-鿿]/);

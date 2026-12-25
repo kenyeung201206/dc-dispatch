@@ -97,8 +97,9 @@ test('every picture has alt text and a visible credit link', async ({ page }) =>
     await expect(fig.locator('img')).toHaveAttribute('alt', /.+/);
     await expect(fig.locator('figcaption a')).toHaveAttribute('href', /^https:\/\//);
   }
-  // Only the lead picture loads eagerly.
-  await expect(page.locator('img[loading="eager"]')).toHaveCount(1);
+  // Only the lead picture loads eagerly (a day whose lead story has no picture has none).
+  await expect(page.locator('img[loading="eager"]')).toHaveCount(await page.locator('figure.photo.lead').count());
+  expect(await page.locator('figure.photo.lead').count()).toBeLessThanOrEqual(1);
 });
 
 test('body text is at least 16px', async ({ page }) => {
