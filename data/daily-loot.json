@@ -1,60 +1,60 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "missions": [
   {
    "place": "Liberty Island",
-   "reward": "裝配工",
+   "reward": "Concentrated Company",
    "kind": "set"
   },
   {
    "place": "Potomac Event Center",
-   "reward": "哈布斯堡",
-   "kind": "brand"
+   "reward": "核心力量",
+   "kind": "set"
   },
   {
    "place": "歷史博物館",
-   "reward": "索寇羅夫",
+   "reward": "烏茲娜 ‧ 蓋蒂卡",
    "kind": "brand"
   },
   {
    "place": "傑佛遜廣場",
-   "reward": "手套",
-   "kind": "slot"
+   "reward": "冷漠",
+   "kind": "brand"
   },
   {
    "place": "太空博物館",
-   "reward": "王牌",
+   "reward": "碎心者",
    "kind": "set"
   }
  ],
  "vendor": [
   "霰彈槍",
-  "Chest Pieces"
+  "護膝"
  ],
  "english": [
   {
    "place": "Liberty Island",
-   "reward": "Rigger"
+   "reward": "Concentrated Company"
   },
   {
    "place": "Potomac Event Center",
-   "reward": "Habsburg Guard"
+   "reward": "Core Strength"
   },
   {
    "place": "American History Museum",
-   "reward": "Sokolov Concern"
+   "reward": "Uzina Getica"
   },
   {
    "place": "Jefferson Plaza",
-   "reward": "Gloves"
+   "reward": "Lengmo"
   },
   {
    "place": "Air & Space Museum",
-   "reward": "Aces & Eights"
+   "reward": "Heartbreaker"
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-24T08:57:59.062Z"
+ "fetchedAt": "2026-12-25T10:11:30.801Z"
 }
