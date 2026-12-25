@@ -1,10 +1,10 @@
 {
-  "lastRun": "2026-12-25T16:00:22.940Z",
-  "durationMs": 40915,
+  "lastRun": "2026-12-25T19:12:34.866Z",
+  "durationMs": 40501,
   "edition": {
-    "date": "2026-12-25",
-    "number": 47,
-    "items": 28,
+    "date": "2026-12-26",
+    "number": 48,
+    "items": 17,
     "zhPending": 0
   },
   "sources": [
@@ -42,19 +42,13 @@
     "youtubeQuotaUnits": 677,
     "costUsd": 0
   },
-  "newTopics": 1,
+  "newTopics": 2,
   "recentNewTopics": [
-    1,
     2,
     1,
     2,
     2,
-    1
-  ],
-  "degraded": {
-    "at": "2026-12-25T16:00:27.536Z",
-    "failed": [
-      "duplicate Chinese title in 2026-12-25.json: \"全境封鎖2刷活動鑰匙\" on 87sod2, 12xfh72"
-    ]
-  }
+    1,
+    2
+  ]
 }
