@@ -38,3 +38,13 @@ describe('creator posts that reuse a title get their date (2026-12-17 「維護�
     expect(duplicateTitles(stories, {})).toEqual([]);
   });
 });
+
+describe('same-title videos get distinct headlines (2026-12-25 「全境封鎖2刷活動鑰匙」 twice)', async () => {
+  const { distinctHeadlines } = await import('../../pipeline/creator-posts.ts');
+  it('dates repeats, leaves unique and pending ones alone', () => {
+    const v = (id: string, h: string, publishedAt: string) => ({ id, headline_zhHant: h, publishedAt });
+    const out = distinctHeadlines([v('a', '刷活動鑰匙', '2026-12-25T10:33:08.000Z'), v('b', '刷活動鑰匙', '2026-12-25T14:36:54.000Z'), v('c', '別的', '2026-12-25T10:00:00.000Z'), v('d', 'pending', '2026-12-25T10:00:00.000Z'), v('e', 'pending', '2026-12-25T10:00:00.000Z')]);
+    expect(duplicateTitles(out, {})).toEqual([]);
+    expect(out.map((i) => i.headline_zhHant).slice(2)).toEqual(['別的', 'pending', 'pending']);
+  });
+});

@@ -88,9 +88,10 @@ export function creatorPostStories(raw: unknown, now: Date): Item[] {
  * Creator posts often reuse a title ("維護警報" for every maintenance). Readers see that as one topic posted twice and
  * check-duplicate-titles fails (2026-12-17, three robot runs), so repeats get their post date: 「維護警報（11/12）」.
  */
-export function distinctHeadlines(items: Item[]): Item[] {
+export function distinctHeadlines<T extends Pick<Item, 'headline_zhHant' | 'publishedAt'>>(items: T[]): T[] {
   const count = new Map<string, number>();
   for (const i of items) count.set(i.headline_zhHant, (count.get(i.headline_zhHant) ?? 0) + 1);
+  count.delete('pending'); // untranslated stories are not duplicates (check-duplicate-titles skips them too)
   const used = new Set<string>();
   return items.map((i) => {
     if ((count.get(i.headline_zhHant) ?? 0) < 2) return i;

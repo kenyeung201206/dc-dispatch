@@ -14,7 +14,7 @@ import { buildVideos } from './video/build.ts';
 import { searchVideos } from './video/youtube.ts';
 import { videoStories } from './video/intel-items.ts';
 import { trackCreators } from './video/discover.ts';
-import { creatorPostStories } from './creator-posts.ts';
+import { creatorPostStories, distinctHeadlines } from './creator-posts.ts';
 import { mergeFeed, parsePostsPage } from './creator-feed.ts';
 import { exoticsFromArticle, mergeExotics, wikiExotics } from './exotics.ts';
 import { eventsFromArticle, guidesFromPicks, guidesFromVideos, liveGuides, mergeEvents, mergeGuides, type Pick } from './guides.ts';
@@ -302,6 +302,8 @@ async function main() {
 
   const overrides = OverridesSchema.parse(await readJson('data/overrides.json', {}));
   const edition = assembleEdition({ date, now, fresh, results, previous: await previousEdition(date), overrides, firstSeen: dryRun ? new Map() : await firstSeenIndex() });
+  // Same-title uploads (2026-12-25: one channel posted 「全境封鎖2刷活動鑰匙」 twice) get their date so readers don't see one topic twice.
+  edition.items = distinctHeadlines(edition.items);
   // Stories the 重點整理 writer found nothing to summarise from leave the edition (data/skipped-stories.json).
   const skippedIds = (await readJson<{ items?: Record<string, unknown> }>('data/skipped-stories.json', {})).items ?? {};
   edition.items = edition.items.filter((i) => !(i.id in skippedIds));
