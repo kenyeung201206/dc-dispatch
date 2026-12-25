@@ -263,9 +263,21 @@
    "failedSteps": "update volume",
    "signature": "Low update volume: new topics in the last updates 1, 2, 1, 2, 2, 1 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
    "log": "Low update volume: new topics in the last updates 1, 2, 1, 2, 2, 1 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
-   "status": "fixed",
-   "attempts": 1,
-   "note": "All 5 sources fetched OK in the 2026-12-25 run (incl. bahamut); no code or selection fault found. Low count is the Christmas holiday news lull and creators posting only chat streams (skipped by the writer rules). Nothing to fix; the watchdog will re-open if it continues."
+   "status": "open",
+   "attempts": 0
+  },
+  {
+   "id": "202612251601-20",
+   "workflow": "Daily edition",
+   "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/51810928817",
+   "at": "2026-12-25T16:01:32.383Z",
+   "lastSeen": "2026-12-25T16:01:32.383Z",
+   "seen": 1,
+   "failedSteps": "Report problems",
+   "signature": "Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: duplicate Chinese title in 2026-12-25.json: \"全境封鎖2刷活動鑰匙\" on 87sod2, 12xfh72",
+   "log": "refresh\tReport problems\t﻿2026-12-25T16:00:56.7382898Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: duplicate Chinese title in 2026-12-25.json: \"全境封鎖2刷活動鑰匙\" on 87sod2, 12xfh72\n##[error]Published in safe mode. A check failed, but this code passed CI, so the cause is today's data: duplicate Chinese title in 2026-12-25.json: \"全境封鎖2刷活動鑰匙\" on 87sod2, 12xfh72\n##[error]Process completed with exit code 1.",
+   "status": "open",
+   "attempts": 0
   }
  ]
 }
