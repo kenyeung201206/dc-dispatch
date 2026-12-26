@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-26T20:11:55.880Z",
-  "durationMs": 37584,
+  "lastRun": "2026-12-26T21:59:06.188Z",
+  "durationMs": 45820,
   "edition": {
     "date": "2026-12-27",
     "number": 49,
@@ -42,13 +42,19 @@
     "youtubeQuotaUnits": 677,
     "costUsd": 0
   },
-  "newTopics": 1,
+  "newTopics": 0,
   "recentNewTopics": [
-    2,
     2,
     0,
     2,
     2,
-    1
-  ]
+    1,
+    0
+  ],
+  "degraded": {
+    "at": "2026-12-26T21:59:10.361Z",
+    "failed": [
+      "zh.test.ts > Chinese-only pages > videos: regional title, then Chinese original title, then our translation, else none"
+    ]
+  }
 }
