@@ -364,6 +364,19 @@
    "status": "fixed",
    "attempts": 1,
    "note": "Quiet holiday news (Dec 24-26): all sources ok, the only skipped stories were genuinely empty/off-topic/duplicate videos, no selection or writer fault found. Nothing to change."
+  },
+  {
+   "id": "202612260906-27",
+   "workflow": "Daily edition",
+   "url": "",
+   "at": "2026-12-26T09:06:58.910Z",
+   "lastSeen": "2026-12-26T09:06:58.910Z",
+   "seen": 1,
+   "failedSteps": "update volume",
+   "signature": "Low update volume: new topics in the last updates 2, 1, 2, 0, 2, 2 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
+   "log": "Low update volume: new topics in the last updates 2, 1, 2, 0, 2, 2 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
+   "status": "open",
+   "attempts": 0
   }
  ]
 }
