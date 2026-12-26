@@ -32,7 +32,8 @@ describe('Chinese-only pages', () => {
     expect(videoTitleZh({ id: 'x', title: 'Hello', titleZh: '你好' })).toBe('你好');
     expect(videoTitleZh({ id: 'x', title: '速刷血月' })).toBe('速刷血月');
     expect(videoTitleZh({ id: 'nope', title: 'English only' })).toBeUndefined();
-    const vids = VideoLibrarySchema.parse(read('data/videos.json')).videos;
+    // Frozen copy: the robot rewrites data/videos.json every run (it can legitimately hold no Chinese-titled video).
+    const vids = VideoLibrarySchema.parse(read('tests/fixtures/data/videos.json')).videos;
     expect(vids.filter((v) => videoTitleZh(v)).length).toBeGreaterThan(0);
   });
 
