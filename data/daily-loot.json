@@ -1,60 +1,60 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "missions": [
   {
    "place": "Liberty Island",
-   "reward": "阿爾拉蒂",
+   "reward": "飛龍",
    "kind": "brand"
   },
   {
    "place": "Potomac Event Center",
-   "reward": "貝哲陶夫",
-   "kind": "brand"
+   "reward": "手槍",
+   "kind": "weapon"
   },
   {
    "place": "歷史博物館",
-   "reward": "李希特",
-   "kind": "brand"
+   "reward": "臨界點",
+   "kind": "set"
   },
   {
    "place": "傑佛遜廣場",
-   "reward": "裝備模組",
-   "kind": "other"
+   "reward": "冷漠",
+   "kind": "brand"
   },
   {
    "place": "太空博物館",
-   "reward": "核心力量",
-   "kind": "set"
+   "reward": "Legatus S.p.A.",
+   "kind": "brand"
   }
  ],
  "vendor": [
-  "步槍",
+  "輕機槍",
   "面罩"
  ],
  "english": [
   {
    "place": "Liberty Island",
-   "reward": "Airaldi Holdings"
+   "reward": "Wyvern Wear"
   },
   {
    "place": "Potomac Event Center",
-   "reward": "Badger Tuff"
+   "reward": "Pistol"
   },
   {
    "place": "American History Museum",
-   "reward": "Richter & Kaiser GmbH"
+   "reward": "Breaking Point"
   },
   {
    "place": "Jefferson Plaza",
-   "reward": "Gear Mods"
+   "reward": "Lengmo"
   },
   {
    "place": "Air & Space Museum",
-   "reward": "Core Strength"
+   "reward": "Legatus S.p.A."
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-26T09:06:58.910Z"
+ "fetchedAt": "2026-12-27T08:57:06.592Z"
 }
