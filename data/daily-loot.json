@@ -2,12 +2,12 @@
  "date": "2026-12-28",
  "missions": [
   {
-   "place": "Liberty Island",
+   "place": "自由島",
    "reward": "背包",
    "kind": "slot"
   },
   {
-   "place": "Potomac Event Center",
+   "place": "活動中心",
    "reward": "碎心者",
    "kind": "set"
   },
