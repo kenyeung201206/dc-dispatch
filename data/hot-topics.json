@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T14:11:27.039Z",
+  "updatedAt": "2026-12-28T18:11:24.926Z",
   "topics": [
     {
       "id": "32972",
@@ -18,6 +18,15 @@
       "replies": 3,
       "views": 812,
       "lastReplyAt": "2026-12-23T15:11:00.000Z"
+    },
+    {
+      "id": "32977",
+      "tag": "問題",
+      "title": "【問題】德莉法背包掛飾",
+      "url": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32977",
+      "replies": 3,
+      "views": 42,
+      "lastReplyAt": "2026-12-28T14:36:00.000Z"
     }
   ]
 }
