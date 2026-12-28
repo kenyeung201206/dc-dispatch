@@ -546,6 +546,19 @@
    "status": "fixed",
    "attempts": 1,
    "note": "新增題材偏少主要是年末假期消息少；今次巴哈兩個來源剛好回 HTTP 403（failingSince 即本次，之前都正常），屬暫時性封鎖，並非程式問題。Steam、Ubisoft 英繁正常，寫手沒有異常丟棄。無需改動；若巴哈連續多次 403 再由下一次檢查處理。"
+  },
+  {
+   "id": "202612280411-40",
+   "workflow": "Daily edition",
+   "url": "",
+   "at": "2026-12-28T04:11:52.109Z",
+   "lastSeen": "2026-12-28T04:11:52.109Z",
+   "seen": 1,
+   "failedSteps": "update volume",
+   "signature": "Low update volume: new topics in the last updates 3, 0, 1, 1, 0, 1 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
+   "log": "Low update volume: new topics in the last updates 3, 0, 1, 1, 0, 1 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
+   "status": "open",
+   "attempts": 0
   }
  ]
 }
