@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-28T04:12:24.849Z",
-  "durationMs": 32740,
+  "lastRun": "2026-12-28T06:51:45.618Z",
+  "durationMs": 38508,
   "edition": {
     "date": "2026-12-28",
     "number": 50,
@@ -42,13 +42,13 @@
     "youtubeQuotaUnits": 677,
     "costUsd": 0
   },
-  "newTopics": 1,
+  "newTopics": 0,
   "recentNewTopics": [
-    3,
     0,
     1,
     1,
     0,
-    1
+    1,
+    0
   ]
 }
