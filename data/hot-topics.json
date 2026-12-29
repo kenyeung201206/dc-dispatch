@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-28T23:11:31.658Z",
+  "updatedAt": "2026-12-29T03:01:54.175Z",
   "topics": [
+    {
+      "id": "32978",
+      "tag": "問題",
+      "title": "【問題】請問2026年 輕機槍流怎麼配?????",
+      "url": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32978",
+      "replies": 12,
+      "views": 297,
+      "lastReplyAt": "2026-12-29T02:54:54.175Z"
+    },
     {
       "id": "32972",
       "tag": "問題",
@@ -27,15 +36,6 @@
       "replies": 3,
       "views": 42,
       "lastReplyAt": "2026-12-28T14:36:00.000Z"
-    },
-    {
-      "id": "32978",
-      "tag": "問題",
-      "title": "【問題】請問2026年 輕機槍流怎麼配?????",
-      "url": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32978",
-      "replies": 1,
-      "views": 26,
-      "lastReplyAt": "2026-12-28T19:11:31.658Z"
     }
   ]
 }

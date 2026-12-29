@@ -574,6 +574,19 @@
    "status": "fixed",
    "attempts": 1,
    "note": "Quiet holiday news day: all 5 sources ok (steam 21, ubisoft-en 7, ubisoft-zh-tw 6, bahamut 18), no stories dropped by the writer, nothing new anywhere. No code change needed."
+  },
+  {
+   "id": "202612290301-42",
+   "workflow": "Daily edition",
+   "url": "",
+   "at": "2026-12-29T03:01:54.175Z",
+   "lastSeen": "2026-12-29T03:01:54.175Z",
+   "seen": 1,
+   "failedSteps": "update volume",
+   "signature": "Low update volume: new topics in the last updates 5, 1, 3, 1, 1, 2 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
+   "log": "Low update volume: new topics in the last updates 5, 1, 3, 1, 1, 2 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
+   "status": "open",
+   "attempts": 0
   }
  ]
 }
