@@ -1,60 +1,60 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "missions": [
   {
-   "place": "自由島",
-   "reward": "背包",
-   "kind": "slot"
-  },
-  {
-   "place": "活動中心",
-   "reward": "碎心者",
-   "kind": "set"
-  },
-  {
-   "place": "歷史博物館",
+   "place": "五角",
    "reward": "面罩",
    "kind": "slot"
   },
   {
-   "place": "傑佛遜廣場",
-   "reward": "突襲者",
+   "place": "國防實驗室",
+   "reward": "餘燼引擎",
    "kind": "set"
   },
   {
-   "place": "太空博物館",
-   "reward": "女皇",
+   "place": "區域聯盟體育館",
+   "reward": "索寇羅夫",
    "kind": "brand"
+  },
+  {
+   "place": "羅斯福島",
+   "reward": "毒蜥",
+   "kind": "brand"
+  },
+  {
+   "place": "太空總署",
+   "reward": "護甲",
+   "kind": "slot"
   }
  ],
  "vendor": [
-  "霰彈槍",
+  "突擊步槍",
   "槍套"
  ],
  "english": [
   {
-   "place": "Liberty Island",
-   "reward": "Backpack"
-  },
-  {
-   "place": "Potomac Event Center",
-   "reward": "Heartbreaker"
-  },
-  {
-   "place": "American History Museum",
+   "place": "The Pentagon",
    "reward": "Mask"
   },
   {
-   "place": "Jefferson Plaza",
-   "reward": "Strikers Battlegear"
+   "place": "DARPA Research Labs",
+   "reward": "Ember Engine"
   },
   {
-   "place": "Air & Space Museum",
-   "reward": "Empress International"
+   "place": "District Union Arena",
+   "reward": "Sokolov Concern"
+  },
+  {
+   "place": "Roosevelt Island",
+   "reward": "Gila Guard"
+  },
+  {
+   "place": "Space Administration HQ",
+   "reward": "Body Armor"
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-28T10:11:27.519Z"
+ "fetchedAt": "2026-12-29T10:11:17.250Z"
 }

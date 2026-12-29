@@ -30,7 +30,8 @@
     "UgkxLjVt8KcnaAxkxM1oPbN6nz5tfeOQemrm",
     "UgkxyQkoRCd52xQv0W-lwnv1MuiMc-lpCsSb",
     "UgkxWOjkrdZmAR0gS0IVTBhCbk1WXUbuOdDF",
-    "Ugkxu8PiLVNWTN3LO-H3yGaDDabe334b1Hob"
+    "Ugkxu8PiLVNWTN3LO-H3yGaDDabe334b1Hob",
+    "UgkxrC8AvRClzKsEMJhbPTcOe_3O27p5MZ34"
   ],
   "creator": {
     "name": "灰帽特工 Gray Hat Agent",
@@ -125,6 +126,22 @@
           "postUrl": "https://www.youtube.com/post/Ugkxu8PiLVNWTN3LO-H3yGaDDabe334b1Hob",
           "seen": "2026-12-24",
           "publishedAt": "2026-12-23"
+        },
+        {
+          "n": 6,
+          "steps_zhHant": [
+            "完成兩個鬣狗陣營控制點",
+            "消滅五名具名或精英鬣狗",
+            "完成傑弗遜貿易中心副本"
+          ],
+          "steps_en": [
+            "完成兩個鬣狗陣營控制點",
+            "消滅五名具名或精英鬣狗",
+            "完成傑弗遜貿易中心副本"
+          ],
+          "postUrl": "https://www.youtube.com/post/UgkxrC8AvRClzKsEMJhbPTcOe_3O27p5MZ34",
+          "seen": "2026-12-29",
+          "publishedAt": "2026-12-29"
         }
       ]
     },
