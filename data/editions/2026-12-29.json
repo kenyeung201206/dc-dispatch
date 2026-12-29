@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "editionNumber": 51,
-  "generatedAt": "2026-12-29T10:11:17.250Z",
+  "generatedAt": "2026-12-29T12:43:13.808Z",
   "meta": {
     "season_en": "Red Horizon",
     "season_zhHant": "Red Horizon 賽季",
@@ -61,6 +61,33 @@
       "videoId": "JEVckrtvZug",
       "relatedIds": [],
       "firstSeenAt": "2026-12-29T06:11:23.882Z",
+      "status": "new"
+    },
+    {
+      "id": "18z2ixj",
+      "sourceId": "youtube",
+      "sourceName": "珞雪嵐 RakuSetsu_Ran Ch.",
+      "sourceUrl": "https://www.youtube.com/watch?v=nF46lHEvyaI",
+      "title_orig": "【全境封鎖2/Tom Clancy's The Division 2】閒閒亂打，OK的話把活動懸賞清一清？ YT訂閱累積中 歡迎聊天【珞雪嵐 Rakusetsu Ran】",
+      "lang_orig": "zh",
+      "publishedAt": "2026-12-29T11:48:21.000Z",
+      "fetchedAt": "2026-12-29T12:43:13.808Z",
+      "category": "missions",
+      "tags": [
+        "video"
+      ],
+      "importance": 54,
+      "confidence": "community",
+      "headline_en": "pending",
+      "headline_zhHant": "【全境封鎖2/Tom Clancy's The Division 2】閒閒亂打，OK的話把活動懸賞清一清？ YT訂閱累積中 歡迎聊天【珞雪嵐 Rakusetsu Ran】",
+      "summary_en": "pending",
+      "summary_zhHant": "回來華盛頓當特工啦！ 如果願意支持一下主播會很感謝的！",
+      "summaryKind": "extract",
+      "alsoReportedBy": [],
+      "media": [],
+      "videoId": "nF46lHEvyaI",
+      "relatedIds": [],
+      "firstSeenAt": "2026-12-29T12:43:13.808Z",
       "status": "new"
     },
     {
@@ -151,8 +178,8 @@
       "sourceUrl": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32979",
       "title_orig": "【心得】全境封鎖2_5政令傳奇觀點博物館_9m09s",
       "lang_orig": "zh",
-      "publishedAt": "2026-12-29T09:11:17.250Z",
-      "fetchedAt": "2026-12-29T10:11:17.250Z",
+      "publishedAt": "2026-12-29T09:43:13.808Z",
+      "fetchedAt": "2026-12-29T12:43:13.808Z",
       "category": "builds",
       "tags": [],
       "importance": 52,
@@ -175,8 +202,8 @@
       "sourceUrl": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32961",
       "title_orig": "【心得】《全境封鎖2》玩家戰績查詢工具SHD-Audit分享（支援跨平台查詢）",
       "lang_orig": "zh",
-      "publishedAt": "2026-12-29T08:11:17.250Z",
-      "fetchedAt": "2026-12-29T10:11:17.250Z",
+      "publishedAt": "2026-12-29T07:43:13.808Z",
+      "fetchedAt": "2026-12-29T12:43:13.808Z",
       "category": "builds",
       "tags": [],
       "importance": 52,
@@ -190,6 +217,33 @@
       "media": [],
       "relatedIds": [],
       "firstSeenAt": "2026-12-14T10:15:22.011Z",
+      "status": "new"
+    },
+    {
+      "id": "uyk19",
+      "sourceId": "youtube",
+      "sourceName": "立華",
+      "sourceUrl": "https://www.youtube.com/watch?v=S85UuI296sM",
+      "title_orig": "立華打機空間: 真．特工派對！ft.第六次偵察 || 季度獵捕 || 全境封鎖2 || The Division 2 ||",
+      "lang_orig": "zh",
+      "publishedAt": "2026-12-29T10:09:58.000Z",
+      "fetchedAt": "2026-12-29T12:43:13.808Z",
+      "category": "missions",
+      "tags": [
+        "video"
+      ],
+      "importance": 52,
+      "confidence": "community",
+      "headline_en": "pending",
+      "headline_zhHant": "立華打機空間: 真．特工派對！ft.第六次偵察 || 季度獵捕 || 全境封鎖2 || The Division 2 ||",
+      "summary_en": "pending",
+      "summary_zhHant": "2026 - 12 - 29 Twitch 傳送門: 如有更改 請留意Facebook Group 及此時間表 加入成為…",
+      "summaryKind": "extract",
+      "alsoReportedBy": [],
+      "media": [],
+      "videoId": "S85UuI296sM",
+      "relatedIds": [],
+      "firstSeenAt": "2026-12-29T12:43:13.808Z",
       "status": "new"
     },
     {
@@ -281,7 +335,7 @@
       "title_orig": "Y8S4 獵捕偵查任務 6",
       "lang_orig": "zh",
       "publishedAt": "2026-12-29T00:00:00Z",
-      "fetchedAt": "2026-12-29T10:11:17.250Z",
+      "fetchedAt": "2026-12-29T12:43:13.808Z",
       "category": "missions",
       "tags": [
         "creator"
@@ -307,7 +361,7 @@
       "title_orig": "【心得】6電全能頂峰：坦補打三位一體，輸出10M+80%菁防+18%回甲",
       "lang_orig": "zh",
       "publishedAt": "2026-12-28T09:35:00.000Z",
-      "fetchedAt": "2026-12-29T10:11:17.250Z",
+      "fetchedAt": "2026-12-29T12:43:13.808Z",
       "category": "builds",
       "tags": [],
       "importance": 50,
@@ -331,10 +385,10 @@
       "title_orig": "【心得】Y8S4 無冷卻控場技+手榴彈特化 配裝分享 12/26更新 4人傳奇控場參考",
       "lang_orig": "zh",
       "publishedAt": "2026-12-25T01:18:00.000Z",
-      "fetchedAt": "2026-12-29T10:11:17.250Z",
+      "fetchedAt": "2026-12-29T12:43:13.808Z",
       "category": "updates",
       "tags": [],
-      "importance": 43,
+      "importance": 42,
       "confidence": "community",
       "headline_en": "pending",
       "headline_zhHant": "【心得】Y8S4 無冷卻控場技+手榴彈特化 配裝分享 12/26更新 4人傳奇控場參考",
@@ -355,7 +409,7 @@
       "title_orig": "【情報】TU30.1 / Y8S4.1 公告翻譯 | 極光活動、中央公園更新與更多內容 | 2F 全冷卻裝置點位",
       "lang_orig": "zh",
       "publishedAt": "2026-12-24T09:49:00.000Z",
-      "fetchedAt": "2026-12-29T10:11:17.250Z",
+      "fetchedAt": "2026-12-29T12:43:13.808Z",
       "category": "updates",
       "tags": [],
       "importance": 41,
@@ -379,7 +433,7 @@
       "title_orig": "【心得】Y8S4 單刷傳奇/T4副本 高生命鑄造廠配裝分享 12/22更新 危防坦配裝/傳奇中央公園實戰",
       "lang_orig": "zh",
       "publishedAt": "2026-12-22T03:34:00.000Z",
-      "fetchedAt": "2026-12-29T10:11:17.250Z",
+      "fetchedAt": "2026-12-29T12:43:13.808Z",
       "category": "updates",
       "tags": [],
       "importance": 36,
@@ -403,7 +457,7 @@
       "title_orig": "【心得】廢裝 3超載遺愛藍甲四分衛_傳奇航空及太空博物館_8m33s",
       "lang_orig": "zh",
       "publishedAt": "2026-12-21T03:17:00.000Z",
-      "fetchedAt": "2026-12-29T10:11:17.250Z",
+      "fetchedAt": "2026-12-29T12:43:13.808Z",
       "category": "builds",
       "tags": [],
       "importance": 34,
@@ -427,10 +481,10 @@
       "title_orig": "【情報】【已開機】關機維護公告 - 2026/12/19(六)",
       "lang_orig": "zh",
       "publishedAt": "2026-12-19T00:40:00.000Z",
-      "fetchedAt": "2026-12-29T10:11:17.250Z",
+      "fetchedAt": "2026-12-29T12:43:13.808Z",
       "category": "updates",
       "tags": [],
-      "importance": 30,
+      "importance": 29,
       "confidence": "community",
       "headline_en": "pending",
       "headline_zhHant": "【情報】【已開機】關機維護公告 - 2026/12/19(六)",
@@ -451,7 +505,7 @@
       "title_orig": "【心得】Y8S4.1 首日心得 機密任務掉原型 / 主屬設計圖故障 / 傳奇守護者獎勵",
       "lang_orig": "zh",
       "publishedAt": "2026-12-18T16:03:00.000Z",
-      "fetchedAt": "2026-12-29T10:11:17.250Z",
+      "fetchedAt": "2026-12-29T12:43:13.808Z",
       "category": "updates",
       "tags": [],
       "importance": 29,
@@ -475,7 +529,7 @@
       "title_orig": "【心得】Y8S4.1 單刷 傳奇 中央公園守護者 配裝分享 12/18更新",
       "lang_orig": "zh",
       "publishedAt": "2026-12-18T10:19:00.000Z",
-      "fetchedAt": "2026-12-29T10:11:17.250Z",
+      "fetchedAt": "2026-12-29T12:43:13.808Z",
       "category": "updates",
       "tags": [],
       "importance": 28,
@@ -499,7 +553,7 @@
       "title_orig": "【心得】無原型SOLO完美重新補給大盾傳奇華盛頓大飯店",
       "lang_orig": "zh",
       "publishedAt": "2026-12-18T09:57:00.000Z",
-      "fetchedAt": "2026-12-29T10:11:17.250Z",
+      "fetchedAt": "2026-12-29T12:43:13.808Z",
       "category": "builds",
       "tags": [],
       "importance": 28,
@@ -523,7 +577,7 @@
       "title_orig": "【情報】Twitch掉寶 12/17 - 12/24",
       "lang_orig": "zh",
       "publishedAt": "2026-12-17T15:12:00.000Z",
-      "fetchedAt": "2026-12-29T10:11:17.250Z",
+      "fetchedAt": "2026-12-29T12:43:13.808Z",
       "category": "community",
       "tags": [],
       "importance": 27,
@@ -547,7 +601,7 @@
       "title_orig": "【情報】【已開機】關機維護公告 - 2026/12/17(四) (Y8S4.1 冬季極光活動)，延長 2 小時",
       "lang_orig": "zh",
       "publishedAt": "2026-12-16T16:46:00.000Z",
-      "fetchedAt": "2026-12-29T10:11:17.250Z",
+      "fetchedAt": "2026-12-29T12:43:13.808Z",
       "category": "updates",
       "tags": [],
       "importance": 25,
@@ -571,7 +625,7 @@
       "title_orig": "【心得】2026年入坑新手和回鍋特工需要注意的事項 // 老手請直接忽略~~",
       "lang_orig": "zh",
       "publishedAt": "2026-12-16T13:14:00.000Z",
-      "fetchedAt": "2026-12-29T10:11:17.250Z",
+      "fetchedAt": "2026-12-29T12:43:13.808Z",
       "category": "builds",
       "tags": [],
       "importance": 24,
@@ -592,22 +646,22 @@
     {
       "sourceId": "steam-news",
       "ok": true,
-      "checkedAt": "2026-12-29T10:11:17.250Z"
+      "checkedAt": "2026-12-29T12:43:13.808Z"
     },
     {
       "sourceId": "ubisoft-en",
       "ok": true,
-      "checkedAt": "2026-12-29T10:11:17.250Z"
+      "checkedAt": "2026-12-29T12:43:13.808Z"
     },
     {
       "sourceId": "ubisoft-zh-tw",
       "ok": true,
-      "checkedAt": "2026-12-29T10:11:17.250Z"
+      "checkedAt": "2026-12-29T12:43:13.808Z"
     },
     {
       "sourceId": "bahamut",
       "ok": true,
-      "checkedAt": "2026-12-29T10:11:17.250Z"
+      "checkedAt": "2026-12-29T12:43:13.808Z"
     }
   ]
 }
