@@ -1,60 +1,60 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "missions": [
   {
    "place": "五角",
-   "reward": "面罩",
-   "kind": "slot"
-  },
-  {
-   "place": "國防實驗室",
-   "reward": "餘燼引擎",
-   "kind": "set"
-  },
-  {
-   "place": "區域聯盟體育館",
-   "reward": "索寇羅夫",
+   "reward": "道格&哈定",
    "kind": "brand"
   },
   {
+   "place": "國防實驗室",
+   "reward": "Royal Works",
+   "kind": "brand"
+  },
+  {
+   "place": "區域聯盟體育館",
+   "reward": "烈焰",
+   "kind": "set"
+  },
+  {
    "place": "羅斯福島",
-   "reward": "毒蜥",
+   "reward": "火繩槍",
    "kind": "brand"
   },
   {
    "place": "太空總署",
-   "reward": "護甲",
-   "kind": "slot"
+   "reward": "戍衛",
+   "kind": "brand"
   }
  ],
  "vendor": [
-  "突擊步槍",
-  "槍套"
+  "手槍",
+  "面罩"
  ],
  "english": [
   {
    "place": "The Pentagon",
-   "reward": "Mask"
+   "reward": "Douglas & Harding"
   },
   {
    "place": "DARPA Research Labs",
-   "reward": "Ember Engine"
+   "reward": "Royal Works"
   },
   {
    "place": "District Union Arena",
-   "reward": "Sokolov Concern"
+   "reward": "Hotshot"
   },
   {
    "place": "Roosevelt Island",
-   "reward": "Gila Guard"
+   "reward": "Brazos de Arcabuz"
   },
   {
    "place": "Space Administration HQ",
-   "reward": "Body Armor"
+   "reward": "Palisade Steelworks"
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-29T10:11:17.250Z"
+ "fetchedAt": "2026-12-30T10:11:26.892Z"
 }
