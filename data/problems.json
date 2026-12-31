@@ -72,20 +72,6 @@
    "note": "新增題材偏少（最近幾次 3、3、3、2、2、2），與先前 202611290411-5 同一原因：巴哈兩個來源持續回傳 HTTP 403／未能抓取（疑似擋掉雲端 IP），其餘來源（Steam、Ubisoft 英文及繁中）正常。補量需要改巴哈抓取方式（可能涉及繞過封鎖）或放寬來源，我不能自行處理，請在下次對話決定。"
   },
   {
-   "id": "202612170112-14",
-   "workflow": "Daily edition",
-   "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/49948246009",
-   "at": "2026-12-17T01:12:35.063Z",
-   "lastSeen": "2026-12-17T01:12:35.063Z",
-   "seen": 1,
-   "failedSteps": "Report problems",
-   "signature": "NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: duplicate Chinese title in 2026-12-17.json: \"維護警報⚠️\" on np1sdr, z8xh3y",
-   "log": "refresh\tReport problems\t﻿2026-12-17T01:12:15.5754541Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: duplicate Chinese title in 2026-12-17.json: \"維護警報⚠️\" on np1sdr, z8xh3y\n##[error]NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: duplicate Chinese title in 2026-12-17.json: \"維護警報⚠️\" on np1sdr, z8xh3y\n##[error]Process completed with exit code 1.",
-   "status": "fixed",
-   "attempts": 1,
-   "note": "連續三次出現同一個重複標題「維護警報⚠️」（創作者貼文標題相同）。之前只標為已修，其實沒有根治。現在 pipeline/creator-posts.ts 會替重複標題的貼文加上發布日期（例如「維護警報（11/12）」），並新增測試 tests/unit/duplicates.test.ts。若再出現，代表重複來自創作者貼文以外的來源，請再查。"
-  },
-  {
    "id": "202612171924-15",
    "workflow": "Daily edition",
    "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/50137248481",
@@ -686,6 +672,19 @@
    "status": "fixed",
    "attempts": 1,
    "note": "Holiday news lull (2026-12-31): all 5 sources OK, nothing new anywhere; no code fault. Same cause as 202612302311-50."
+  },
+  {
+   "id": "202612310411-50",
+   "workflow": "Daily edition",
+   "url": "",
+   "at": "2026-12-31T04:11:24.103Z",
+   "lastSeen": "2026-12-31T04:11:24.103Z",
+   "seen": 1,
+   "failedSteps": "update volume",
+   "signature": "Low update volume: new topics in the last updates 1, 2, 1, 0, 0, 1 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
+   "log": "Low update volume: new topics in the last updates 1, 2, 1, 0, 0, 1 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
+   "status": "open",
+   "attempts": 0
   }
  ]
 }

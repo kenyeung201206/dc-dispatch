@@ -1,10 +1,10 @@
 {
-  "lastRun": "2026-12-31T01:07:22.805Z",
-  "durationMs": 44457,
+  "lastRun": "2026-12-31T04:12:02.342Z",
+  "durationMs": 38239,
   "edition": {
     "date": "2026-12-31",
     "number": 53,
-    "items": 16,
+    "items": 17,
     "zhPending": 0
   },
   "sources": [
@@ -42,13 +42,13 @@
     "youtubeQuotaUnits": 677,
     "costUsd": 0
   },
-  "newTopics": 0,
+  "newTopics": 1,
   "recentNewTopics": [
-    4,
     1,
     2,
     1,
     0,
-    0
+    0,
+    1
   ]
 }
