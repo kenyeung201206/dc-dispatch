@@ -686,6 +686,19 @@
    "status": "fixed",
    "attempts": 1,
    "note": "Holiday news lull (2026-12-31): all 5 sources OK, nothing new anywhere; no code fault. Same cause as 202612302311-50."
+  },
+  {
+   "id": "202612310932-50",
+   "workflow": "Daily edition",
+   "url": "",
+   "at": "2026-12-31T09:32:31.701Z",
+   "lastSeen": "2026-12-31T09:32:31.701Z",
+   "seen": 1,
+   "failedSteps": "update volume",
+   "signature": "Low update volume: new topics in the last updates 2, 1, 0, 0, 1, 1 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
+   "log": "Low update volume: new topics in the last updates 2, 1, 0, 0, 1, 1 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
+   "status": "open",
+   "attempts": 0
   }
  ]
 }

@@ -1,29 +1,29 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "missions": [
   {
    "place": "五角",
-   "reward": "道格&哈定",
+   "reward": "毒蜥",
    "kind": "brand"
   },
   {
    "place": "國防實驗室",
-   "reward": "Royal Works",
+   "reward": "電力",
    "kind": "brand"
   },
   {
    "place": "區域聯盟體育館",
-   "reward": "烈焰",
-   "kind": "set"
-  },
-  {
-   "place": "羅斯福島",
-   "reward": "火繩槍",
+   "reward": "中國光能",
    "kind": "brand"
   },
   {
+   "place": "羅斯福島",
+   "reward": "精準步槍",
+   "kind": "weapon"
+  },
+  {
    "place": "太空總署",
-   "reward": "戍衛",
+   "reward": "沃克",
    "kind": "brand"
   }
  ],
@@ -34,27 +34,27 @@
  "english": [
   {
    "place": "The Pentagon",
-   "reward": "Douglas & Harding"
+   "reward": "Gila Guard"
   },
   {
    "place": "DARPA Research Labs",
-   "reward": "Royal Works"
+   "reward": "Electrique"
   },
   {
    "place": "District Union Arena",
-   "reward": "Hotshot"
+   "reward": "China Light Industries"
   },
   {
    "place": "Roosevelt Island",
-   "reward": "Brazos de Arcabuz"
+   "reward": "Marksman Rifle"
   },
   {
    "place": "Space Administration HQ",
-   "reward": "Palisade Steelworks"
+   "reward": "Walker, Harris & Co"
   }
  ],
  "title": "",
  "url": "https://prototrack.gg/target-loot/target-loot.php",
  "source": "prototrack",
- "fetchedAt": "2026-12-30T10:11:26.892Z"
+ "fetchedAt": "2026-12-31T09:32:31.701Z"
 }
