@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
   "editionNumber": 55,
-  "generatedAt": "2027-01-01T20:11:24.983Z",
+  "generatedAt": "2027-01-01T23:48:17.573Z",
   "meta": {
     "season_en": "Red Horizon",
     "season_zhHant": "Red Horizon 賽季",
@@ -91,6 +91,33 @@
       "status": "new"
     },
     {
+      "id": "k7u41a",
+      "sourceId": "youtube",
+      "sourceName": "小豬玩遊戲",
+      "sourceUrl": "https://www.youtube.com/watch?v=BSag5B1P56w",
+      "title_orig": "全境封鎖2 傳奇 航空及太空博物館 4個拿頂峰殺進殺出速刷",
+      "lang_orig": "zh",
+      "publishedAt": "2027-01-01T14:23:52.000Z",
+      "fetchedAt": "2027-01-01T23:48:17.573Z",
+      "category": "community",
+      "tags": [
+        "video"
+      ],
+      "importance": 52,
+      "confidence": "community",
+      "headline_en": "pending",
+      "headline_zhHant": "全境封鎖2 傳奇 航空及太空博物館 4個拿頂峰殺進殺出速刷",
+      "summary_en": "pending",
+      "summary_zhHant": "全境封鎖2 傳奇 航空及太空博物館 4個拿頂峰殺進殺出速刷",
+      "summaryKind": "extract",
+      "alsoReportedBy": [],
+      "media": [],
+      "videoId": "BSag5B1P56w",
+      "relatedIds": [],
+      "firstSeenAt": "2027-01-01T23:48:17.573Z",
+      "status": "new"
+    },
+    {
       "id": "1kjs4fi",
       "sourceId": "youtube",
       "sourceName": "電玩天堂 Game Play",
@@ -125,7 +152,7 @@
       "title_orig": "【心得】自己做了一個全境封鎖2 繁中資料庫",
       "lang_orig": "zh",
       "publishedAt": "2027-01-01T07:15:00.000Z",
-      "fetchedAt": "2027-01-01T20:11:24.983Z",
+      "fetchedAt": "2027-01-01T23:48:17.573Z",
       "category": "builds",
       "tags": [],
       "importance": 51,
@@ -149,7 +176,7 @@
       "title_orig": "【心得】《全境封鎖2》玩家戰績查詢工具SHD-Audit分享（支援跨平台查詢）",
       "lang_orig": "zh",
       "publishedAt": "2026-12-29T04:00:00.000Z",
-      "fetchedAt": "2027-01-01T20:11:24.983Z",
+      "fetchedAt": "2027-01-01T23:48:17.573Z",
       "category": "builds",
       "tags": [],
       "importance": 44,
@@ -173,7 +200,7 @@
       "title_orig": "【心得】6電全能頂峰：坦補打三位一體，輸出10M+80%菁防+18%回甲",
       "lang_orig": "zh",
       "publishedAt": "2026-12-28T04:00:00.000Z",
-      "fetchedAt": "2027-01-01T20:11:24.983Z",
+      "fetchedAt": "2027-01-01T23:48:17.573Z",
       "category": "builds",
       "tags": [],
       "importance": 42,
@@ -197,10 +224,10 @@
       "title_orig": "【心得】Y8S4 無冷卻控場技+手榴彈特化 配裝分享 12/26更新 4人傳奇控場參考",
       "lang_orig": "zh",
       "publishedAt": "2026-12-25T04:00:00.000Z",
-      "fetchedAt": "2027-01-01T20:11:24.983Z",
+      "fetchedAt": "2027-01-01T23:48:17.573Z",
       "category": "updates",
       "tags": [],
-      "importance": 36,
+      "importance": 35,
       "confidence": "community",
       "headline_en": "pending",
       "headline_zhHant": "【心得】Y8S4 無冷卻控場技+手榴彈特化 配裝分享 12/26更新 4人傳奇控場參考",
@@ -221,7 +248,7 @@
       "title_orig": "【情報】TU30.1 / Y8S4.1 公告翻譯 | 極光活動、中央公園更新與更多內容 | 2F 全冷卻裝置點位",
       "lang_orig": "zh",
       "publishedAt": "2026-12-24T04:00:00.000Z",
-      "fetchedAt": "2027-01-01T20:11:24.983Z",
+      "fetchedAt": "2027-01-01T23:48:17.573Z",
       "category": "updates",
       "tags": [],
       "importance": 33,
@@ -245,7 +272,7 @@
       "title_orig": "【心得】Y8S4 單刷傳奇/T4副本 高生命鑄造廠配裝分享 12/22更新 危防坦配裝/傳奇中央公園實戰",
       "lang_orig": "zh",
       "publishedAt": "2026-12-22T04:00:00.000Z",
-      "fetchedAt": "2027-01-01T20:11:24.983Z",
+      "fetchedAt": "2027-01-01T23:48:17.573Z",
       "category": "updates",
       "tags": [],
       "importance": 29,
@@ -269,10 +296,10 @@
       "title_orig": "【情報】【已開機】關機維護公告 - 2026/12/19(六)",
       "lang_orig": "zh",
       "publishedAt": "2026-12-19T04:00:00.000Z",
-      "fetchedAt": "2027-01-01T20:11:24.983Z",
+      "fetchedAt": "2027-01-01T23:48:17.573Z",
       "category": "updates",
       "tags": [],
-      "importance": 23,
+      "importance": 22,
       "confidence": "community",
       "headline_en": "pending",
       "headline_zhHant": "【情報】【已開機】關機維護公告 - 2026/12/19(六)",
@@ -293,10 +320,10 @@
       "title_orig": "【心得】Y8S4.1 首日心得 機密任務掉原型 / 主屬設計圖故障 / 傳奇守護者獎勵",
       "lang_orig": "zh",
       "publishedAt": "2026-12-19T04:00:00.000Z",
-      "fetchedAt": "2027-01-01T20:11:24.983Z",
+      "fetchedAt": "2027-01-01T23:48:17.573Z",
       "category": "updates",
       "tags": [],
-      "importance": 23,
+      "importance": 22,
       "confidence": "community",
       "headline_en": "pending",
       "headline_zhHant": "【心得】Y8S4.1 首日心得 機密任務掉原型 / 主屬設計圖故障 / 傳奇守護者獎勵",
@@ -317,7 +344,7 @@
       "title_orig": "【心得】Y8S4.1 單刷 傳奇 中央公園守護者 配裝分享 12/18更新",
       "lang_orig": "zh",
       "publishedAt": "2026-12-18T04:00:00.000Z",
-      "fetchedAt": "2027-01-01T20:11:24.983Z",
+      "fetchedAt": "2027-01-01T23:48:17.573Z",
       "category": "updates",
       "tags": [],
       "importance": 22,
@@ -341,7 +368,7 @@
       "title_orig": "【情報】Twitch掉寶 12/17 - 12/24",
       "lang_orig": "zh",
       "publishedAt": "2026-12-17T04:00:00.000Z",
-      "fetchedAt": "2027-01-01T20:11:24.983Z",
+      "fetchedAt": "2027-01-01T23:48:17.573Z",
       "category": "community",
       "tags": [],
       "importance": 22,
@@ -365,7 +392,7 @@
       "title_orig": "【情報】【已開機】關機維護公告 - 2026/12/17(四) (Y8S4.1 冬季極光活動)，延長 2 小時",
       "lang_orig": "zh",
       "publishedAt": "2026-12-17T04:00:00.000Z",
-      "fetchedAt": "2027-01-01T20:11:24.983Z",
+      "fetchedAt": "2027-01-01T23:48:17.573Z",
       "category": "updates",
       "tags": [],
       "importance": 22,
@@ -389,7 +416,7 @@
       "title_orig": "【心得】2026年入坑新手和回鍋特工需要注意的事項 // 老手請直接忽略~~",
       "lang_orig": "zh",
       "publishedAt": "2026-12-16T04:00:00.000Z",
-      "fetchedAt": "2027-01-01T20:11:24.983Z",
+      "fetchedAt": "2027-01-01T23:48:17.573Z",
       "category": "builds",
       "tags": [],
       "importance": 22,
@@ -410,22 +437,22 @@
     {
       "sourceId": "steam-news",
       "ok": true,
-      "checkedAt": "2027-01-01T20:11:24.983Z"
+      "checkedAt": "2027-01-01T23:48:17.573Z"
     },
     {
       "sourceId": "ubisoft-en",
       "ok": true,
-      "checkedAt": "2027-01-01T20:11:24.983Z"
+      "checkedAt": "2027-01-01T23:48:17.573Z"
     },
     {
       "sourceId": "ubisoft-zh-tw",
       "ok": true,
-      "checkedAt": "2027-01-01T20:11:24.983Z"
+      "checkedAt": "2027-01-01T23:48:17.573Z"
     },
     {
       "sourceId": "bahamut",
       "ok": true,
-      "checkedAt": "2027-01-01T20:11:24.983Z"
+      "checkedAt": "2027-01-01T23:48:17.573Z"
     }
   ]
 }

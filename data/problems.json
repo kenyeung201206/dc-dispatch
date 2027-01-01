@@ -72,34 +72,6 @@
    "note": "新增題材偏少（最近幾次 3、3、3、2、2、2），與先前 202611290411-5 同一原因：巴哈兩個來源持續回傳 HTTP 403／未能抓取（疑似擋掉雲端 IP），其餘來源（Steam、Ubisoft 英文及繁中）正常。補量需要改巴哈抓取方式（可能涉及繞過封鎖）或放寬來源，我不能自行處理，請在下次對話決定。"
   },
   {
-   "id": "202612171924-15",
-   "workflow": "Daily edition",
-   "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/50137248481",
-   "at": "2026-12-17T19:24:10.194Z",
-   "lastSeen": "2026-12-17T19:24:10.194Z",
-   "seen": 1,
-   "failedSteps": "Report problems",
-   "signature": "NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-t",
-   "log": "refresh\tReport problems\t﻿2026-12-17T19:23:55.7222158Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-to-one\n##[error]NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-to-one\n##[error]Process completed with exit code 1.",
-   "status": "fixed",
-   "attempts": 1,
-   "note": "Cannot reproduce on current main: i18n/tests all pass. The failing run held a fresh, unpublished edition (new exotic/patch without Chinese) that was never committed; the site kept the last good edition. Robot restarted by self-repair; if the same check fails again it will be recorded as a new problem."
-  },
-  {
-   "id": "202612171926-15",
-   "workflow": "Daily edition",
-   "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/50137686409",
-   "at": "2026-12-17T19:26:09.872Z",
-   "lastSeen": "2026-12-17T19:26:09.872Z",
-   "seen": 1,
-   "failedSteps": "Report problems",
-   "signature": "NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-t",
-   "log": "refresh\tReport problems\t﻿2026-12-17T19:25:49.8590938Z ##[group]Run echo \"::error::$REASON\"\necho \"::error::$REASON\"\nexit 1\nshell: /usr/bin/bash -e {0}\nenv:\n  ASTRO_TELEMETRY_DISABLED: 1\n  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n  REASON: NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-to-one\n##[error]NOT published (the site keeps the last good edition). A check failed and this code has not passed CI: zh.test.ts > Chinese-only pages > exotics and patches have Chinese, and change lines line up one-to-one\n##[error]Process completed with exit code 1.",
-   "status": "fixed",
-   "attempts": 1,
-   "note": "現行 main 上 i18n:check、check、test 全部通過（190 項），無法重現；失敗來自當時未發布的版面資料（與前一則 202612171924-15 相同），網站仍保留上一個良好版本，下次機械人運行會重新驗證。"
-  },
-  {
    "id": "202612172117-16",
    "workflow": "Daily edition",
    "url": "https://github.com/kenyeung201206/dc-dispatch/actions/runs/51482807349",
@@ -700,6 +672,19 @@
    "status": "fixed",
    "attempts": 1,
    "note": "Year-end holiday lull: nothing new anywhere (Steam/Ubisoft sources healthy; skipped videos were correctly dropped as non-zh/en). Latest updates recovered to 6, 3, 5 new topics. Bahamut 403 is tracked in 202611290411-5 (needs-owner)."
+  },
+  {
+   "id": "202701012348-51",
+   "workflow": "Daily edition",
+   "url": "",
+   "at": "2027-01-01T23:48:17.573Z",
+   "lastSeen": "2027-01-01T23:48:17.573Z",
+   "seen": 1,
+   "failedSteps": "update volume",
+   "signature": "Low update volume: new topics in the last updates 5, 5, 5, 2, 2, 1 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
+   "log": "Low update volume: new topics in the last updates 5, 5, 5, 2, 2, 1 (owner requires 3–6 per update, DIVISION2_SITE_BRIEF.md §4.3a)",
+   "status": "open",
+   "attempts": 0
   }
  ]
 }
