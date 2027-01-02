@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
   "editionNumber": 55,
-  "generatedAt": "2027-01-02T03:11:07.523Z",
+  "generatedAt": "2027-01-02T06:38:31.665Z",
   "meta": {
     "season_en": "Red Horizon",
     "season_zhHant": "Red Horizon 賽季",
@@ -91,6 +91,33 @@
       "status": "new"
     },
     {
+      "id": "18178dv",
+      "sourceId": "youtube",
+      "sourceName": "FerrariZEROF1",
+      "sourceUrl": "https://www.youtube.com/watch?v=K_QosOLUrq0",
+      "title_orig": "全境封鎖2-（Y8S4） Solo傳奇 華盛頓大飯店-頂峰菁防｜2027/1/2",
+      "lang_orig": "zh",
+      "publishedAt": "2027-01-02T05:44:10.000Z",
+      "fetchedAt": "2027-01-02T06:38:31.665Z",
+      "category": "updates",
+      "tags": [
+        "video"
+      ],
+      "importance": 54,
+      "confidence": "community",
+      "headline_en": "pending",
+      "headline_zhHant": "全境封鎖2-（Y8S4） Solo傳奇 華盛頓大飯店-頂峰菁防｜2027/1/2",
+      "summary_en": "pending",
+      "summary_zhHant": "此攻略有活動”裝備過載”加成",
+      "summaryKind": "extract",
+      "alsoReportedBy": [],
+      "media": [],
+      "videoId": "K_QosOLUrq0",
+      "relatedIds": [],
+      "firstSeenAt": "2027-01-02T06:38:31.665Z",
+      "status": "new"
+    },
+    {
       "id": "1kv264r",
       "sourceId": "youtube",
       "sourceName": "韋德Wade",
@@ -151,8 +178,8 @@
       "sourceUrl": "https://forum.gamer.com.tw/C.php?bsn=24460&snA=32982",
       "title_orig": "【心得】自己做了一個全境封鎖2 繁中資料庫",
       "lang_orig": "zh",
-      "publishedAt": "2027-01-02T02:13:07.523Z",
-      "fetchedAt": "2027-01-02T03:11:07.523Z",
+      "publishedAt": "2027-01-02T02:38:31.665Z",
+      "fetchedAt": "2027-01-02T06:38:31.665Z",
       "category": "builds",
       "tags": [],
       "importance": 52,
@@ -250,6 +277,33 @@
       "status": "new"
     },
     {
+      "id": "15urmb2",
+      "sourceId": "youtube",
+      "sourceName": "小豬玩遊戲",
+      "sourceUrl": "https://www.youtube.com/watch?v=54OfC_jSk8w",
+      "title_orig": "全境封鎖2 傳奇 國會大厦",
+      "lang_orig": "zh",
+      "publishedAt": "2027-01-01T12:50:40.000Z",
+      "fetchedAt": "2027-01-02T06:38:31.665Z",
+      "category": "community",
+      "tags": [
+        "video"
+      ],
+      "importance": 51,
+      "confidence": "community",
+      "headline_en": "pending",
+      "headline_zhHant": "全境封鎖2 傳奇 國會大厦",
+      "summary_en": "pending",
+      "summary_zhHant": "全境封鎖2 傳奇 國會大厦",
+      "summaryKind": "extract",
+      "alsoReportedBy": [],
+      "media": [],
+      "videoId": "54OfC_jSk8w",
+      "relatedIds": [],
+      "firstSeenAt": "2027-01-02T06:38:31.665Z",
+      "status": "new"
+    },
+    {
       "id": "1iwkoby",
       "sourceId": "bahamut",
       "sourceName": "巴哈姆特 全境封鎖板",
@@ -257,10 +311,10 @@
       "title_orig": "【心得】《全境封鎖2》玩家戰績查詢工具SHD-Audit分享（支援跨平台查詢）",
       "lang_orig": "zh",
       "publishedAt": "2026-12-29T04:00:00.000Z",
-      "fetchedAt": "2027-01-02T03:11:07.523Z",
+      "fetchedAt": "2027-01-02T06:38:31.665Z",
       "category": "builds",
       "tags": [],
-      "importance": 44,
+      "importance": 43,
       "confidence": "community",
       "headline_en": "pending",
       "headline_zhHant": "【心得】《全境封鎖2》玩家戰績查詢工具SHD-Audit分享（支援跨平台查詢）",
@@ -281,7 +335,7 @@
       "title_orig": "【心得】6電全能頂峰：坦補打三位一體，輸出10M+80%菁防+18%回甲",
       "lang_orig": "zh",
       "publishedAt": "2026-12-28T04:00:00.000Z",
-      "fetchedAt": "2027-01-02T03:11:07.523Z",
+      "fetchedAt": "2027-01-02T06:38:31.665Z",
       "category": "builds",
       "tags": [],
       "importance": 41,
@@ -305,7 +359,7 @@
       "title_orig": "【心得】Y8S4 無冷卻控場技+手榴彈特化 配裝分享 12/26更新 4人傳奇控場參考",
       "lang_orig": "zh",
       "publishedAt": "2026-12-25T04:00:00.000Z",
-      "fetchedAt": "2027-01-02T03:11:07.523Z",
+      "fetchedAt": "2027-01-02T06:38:31.665Z",
       "category": "updates",
       "tags": [],
       "importance": 35,
@@ -329,10 +383,10 @@
       "title_orig": "【情報】TU30.1 / Y8S4.1 公告翻譯 | 極光活動、中央公園更新與更多內容 | 2F 全冷卻裝置點位",
       "lang_orig": "zh",
       "publishedAt": "2026-12-24T04:00:00.000Z",
-      "fetchedAt": "2027-01-02T03:11:07.523Z",
+      "fetchedAt": "2027-01-02T06:38:31.665Z",
       "category": "updates",
       "tags": [],
-      "importance": 33,
+      "importance": 32,
       "confidence": "community",
       "headline_en": "pending",
       "headline_zhHant": "【情報】TU30.1 / Y8S4.1 公告翻譯 | 極光活動、中央公園更新與更多內容 | 2F 全冷卻裝置點位",
@@ -353,10 +407,10 @@
       "title_orig": "【心得】Y8S4 單刷傳奇/T4副本 高生命鑄造廠配裝分享 12/22更新 危防坦配裝/傳奇中央公園實戰",
       "lang_orig": "zh",
       "publishedAt": "2026-12-22T04:00:00.000Z",
-      "fetchedAt": "2027-01-02T03:11:07.523Z",
+      "fetchedAt": "2027-01-02T06:38:31.665Z",
       "category": "updates",
       "tags": [],
-      "importance": 29,
+      "importance": 28,
       "confidence": "community",
       "headline_en": "pending",
       "headline_zhHant": "【心得】Y8S4 單刷傳奇/T4副本 高生命鑄造廠配裝分享 12/22更新 危防坦配裝/傳奇中央公園實戰",
@@ -377,7 +431,7 @@
       "title_orig": "【情報】【已開機】關機維護公告 - 2026/12/19(六)",
       "lang_orig": "zh",
       "publishedAt": "2026-12-19T04:00:00.000Z",
-      "fetchedAt": "2027-01-02T03:11:07.523Z",
+      "fetchedAt": "2027-01-02T06:38:31.665Z",
       "category": "updates",
       "tags": [],
       "importance": 22,
@@ -401,7 +455,7 @@
       "title_orig": "【心得】Y8S4.1 首日心得 機密任務掉原型 / 主屬設計圖故障 / 傳奇守護者獎勵",
       "lang_orig": "zh",
       "publishedAt": "2026-12-19T04:00:00.000Z",
-      "fetchedAt": "2027-01-02T03:11:07.523Z",
+      "fetchedAt": "2027-01-02T06:38:31.665Z",
       "category": "updates",
       "tags": [],
       "importance": 22,
@@ -425,7 +479,7 @@
       "title_orig": "【心得】Y8S4.1 單刷 傳奇 中央公園守護者 配裝分享 12/18更新",
       "lang_orig": "zh",
       "publishedAt": "2026-12-18T04:00:00.000Z",
-      "fetchedAt": "2027-01-02T03:11:07.523Z",
+      "fetchedAt": "2027-01-02T06:38:31.665Z",
       "category": "updates",
       "tags": [],
       "importance": 22,
@@ -449,7 +503,7 @@
       "title_orig": "【情報】Twitch掉寶 12/17 - 12/24",
       "lang_orig": "zh",
       "publishedAt": "2026-12-17T04:00:00.000Z",
-      "fetchedAt": "2027-01-02T03:11:07.523Z",
+      "fetchedAt": "2027-01-02T06:38:31.665Z",
       "category": "community",
       "tags": [],
       "importance": 22,
@@ -473,7 +527,7 @@
       "title_orig": "【情報】【已開機】關機維護公告 - 2026/12/17(四) (Y8S4.1 冬季極光活動)，延長 2 小時",
       "lang_orig": "zh",
       "publishedAt": "2026-12-17T04:00:00.000Z",
-      "fetchedAt": "2027-01-02T03:11:07.523Z",
+      "fetchedAt": "2027-01-02T06:38:31.665Z",
       "category": "updates",
       "tags": [],
       "importance": 22,
@@ -497,7 +551,7 @@
       "title_orig": "【心得】2026年入坑新手和回鍋特工需要注意的事項 // 老手請直接忽略~~",
       "lang_orig": "zh",
       "publishedAt": "2026-12-16T04:00:00.000Z",
-      "fetchedAt": "2027-01-02T03:11:07.523Z",
+      "fetchedAt": "2027-01-02T06:38:31.665Z",
       "category": "builds",
       "tags": [],
       "importance": 22,
@@ -518,22 +572,22 @@
     {
       "sourceId": "steam-news",
       "ok": true,
-      "checkedAt": "2027-01-02T03:11:07.523Z"
+      "checkedAt": "2027-01-02T06:38:31.665Z"
     },
     {
       "sourceId": "ubisoft-en",
       "ok": true,
-      "checkedAt": "2027-01-02T03:11:07.523Z"
+      "checkedAt": "2027-01-02T06:38:31.665Z"
     },
     {
       "sourceId": "ubisoft-zh-tw",
       "ok": true,
-      "checkedAt": "2027-01-02T03:11:07.523Z"
+      "checkedAt": "2027-01-02T06:38:31.665Z"
     },
     {
       "sourceId": "bahamut",
       "ok": true,
-      "checkedAt": "2027-01-02T03:11:07.523Z"
+      "checkedAt": "2027-01-02T06:38:31.665Z"
     }
   ]
 }
